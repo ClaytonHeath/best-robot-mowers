@@ -58,15 +58,15 @@ Only models with a published listing on this site are listed. Prices are from th
 ### 80% AWD LiDAR (no RTK on these SKUs)
 
 #### [Dreame A3 AWD 1000](/mowers/dreame-a3-awd-1000/)
-- **Slope:** 80% · **Coverage:** 0.25 acre · **Cut:** 7.9 in · **Price:** $1,399.99 official sale (ends 11 Dec 2026)
+- **Slope:** 80% · **Coverage:** 0.25 acre · **Cut:** 7.9 in · **Price:** $1,399.99 official sale (ends 12 Dec 2026)
 - Small-yard AWD card. Not the 2000 or Pro 3500.
 
 #### [Dreame A3 AWD 2000](/mowers/dreame-a3-awd-2000/)
-- **Slope:** 80% · **Coverage:** 0.5 acre · **Cut:** 7.9 in · **Price:** $1,699.99 official sale (ends 11 Dec 2026)
+- **Slope:** 80% · **Coverage:** 0.5 acre · **Cut:** 7.9 in · **Price:** $1,699.99 official sale (ends 12 Dec 2026)
 - Mid-yard non-Pro AWD. Hard limit is coverage and deck width vs Pro dual-disc.
 
 #### [Dreame A3 AWD Pro 3500](/mowers/dreame-a3-awd-pro-3500/)
-- **Slope:** 80% · **Coverage:** 0.87 acre · **Cut:** 15.8 in dual-disc · **Price:** $2,279.99 official sale (ends 11 Dec 2026)
+- **Slope:** 80% · **Coverage:** 0.87 acre · **Cut:** 15.8 in dual-disc · **Price:** $2,279.99 official sale (ends 12 Dec 2026)
 - Closest Dreame Pro SKU under an acre in the catalog. Not the 1.20-acre Pro 5000; no RTK on this platform.
 
 #### [Mammotion LUBA 3 AWD 1500](/mowers/mammotion-luba-3-awd-1500/)
@@ -90,7 +90,7 @@ Only models with a published listing on this site are listed. Prices are from th
 #### [Yarbo Lawn Mower Pro](/mowers/yarbo-lawn-mower-pro/)
 - **Slope:** 70% (35°) max climbing ability · **Coverage:** 6 acres max
 - **Nav:** RTK + vision · wire-free · **Drive:** Dual drive motors (modular Core + deck)
-- **Price (listing):** $5,099 against a $5,999 compare-at (2 Dec 2026; official sale ends 11 Dec 2026, schema.org priceValidUntil 2026-12-11; it was $4,899 against $5,999 on 20 Nov 2026, $5,999 with no compare-at on 4 Nov 2026, and $5,399 on sale on 23 Oct 2026)
+- **Price (listing):** $5,099 against a $5,999 compare-at (3 Dec 2026; official sale ends 12 Dec 2026, schema.org priceValidUntil 2026-12-12; it was $4,899 against $5,999 on 20 Nov 2026, $5,999 with no compare-at on 4 Nov 2026, and $5,399 on sale on 23 Oct 2026)
 - Estate / very large lawn fit. Modular system weight (~216 lb) and Core-plus-module purchase model are the other gates.
 
 ### High slope without AWD (weaker hillside match)

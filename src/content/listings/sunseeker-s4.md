@@ -4,20 +4,20 @@ brand: Sunseeker
 slug: sunseeker-s4
 model: S4 (SKU SKRMS4)
 status: published
-priceUsd: 999.99
-priceNote: "Official Sunseeker US store on 15 Nov 2026 (AWST), Shopify product 10220181815613, variant 51334659866941 (the only variant), SKU SKRMS4, barcode 850060195723: sale $999.99, compare-at $1,799.99. A guest cart/add.js returned $999.99 USD for quantity 1 with no discount, and products.json reports the variant available. It was $1,279.99 on 17 Oct 2026 and $999.99 on 13 Oct 2026. Tax is excluded; shipping is free on orders over $99. The page's cost calculator lists an S4 'MSRP' of $1,799, $0.99 off the compare-at."
+priceUsd: 1299.99
+priceNote: "Official Sunseeker US store / product.js and schema.org Offer price on 3 Dec 2026 (AWST), Shopify product 10220181815613, variant 51334659866941 (the only variant), SKU SKRMS4, barcode 850060195723: $1,299.99 against a $1,799.99 compare-at (schema.org Offer $1,299.99 InStock; product.js available=true). Official guest cart/add.js was HTTP 429 after a warm (not treated as a stock change; no schema.org priceValidUntil, so no sale-end date is recorded). It was $999.99 against a $1,799.99 compare-at on 15 Nov 2026, $1,279.99 on 17 Oct 2026, and $999.99 on 13 Oct 2026. Tax is excluded; shipping is free on orders over $99. The page's cost calculator lists an S4 'MSRP' of $1,799, $0.99 off the compare-at."
 coverageAcres: 0.25
 slopePercent: 42
 navigation:
   - lidar
   - vision
 wireFree: true
-whoItsFor: "Quarter-acre yards that are shaded, cluttered or split into zones, where you want wire-free navigation with no RTK antenna for about $1,000. Check the fit first: grass must not be Zoysia or St. Augustine, slopes must be under 42% (22°), and LiDAR needs fences, walls or trees around the lawn, with no single run longer than about 50 m."
-verdict: "At $999.99 (on sale from $1,799.99 on 15 Nov 2026; it was $1,279.99 on 17 Oct 2026 and $999.99 on 13 Oct 2026), the S4 is a quarter-acre 3D-LiDAR + vision mower. It has no wire and no antenna, handles 100 zones, and has an edge blade. The catches are a 7 in cut, rear-wheel drive limited to 42%, no mowing in rain or fog, and a US page that doesn't publish weight, noise or IP rating."
+whoItsFor: "Quarter-acre yards that are shaded, cluttered or split into zones, where you want wire-free navigation with no RTK antenna at the official $1,299.99 price. Check the fit first: grass must not be Zoysia or St. Augustine, slopes must be under 42% (22°), and LiDAR needs fences, walls or trees around the lawn, with no single run longer than about 50 m."
+verdict: "At $1,299.99 against a $1,799.99 compare-at (3 Dec 2026 official US store / product.js; it was $999.99 against $1,799.99 on 15 Nov 2026, $1,279.99 on 17 Oct 2026, and $999.99 on 13 Oct 2026), the S4 is a quarter-acre 3D-LiDAR + vision mower. It has no wire and no antenna, handles 100 zones, and has an edge blade. The catches are a 7 in cut, rear-wheel drive limited to 42%, no mowing in rain or fog, and a US page that doesn't publish weight, noise or IP rating."
 affiliateUrl: ""
 officialUrl: https://shopsunseekertech.com/products/sunseeker-s4-wireless-robot-lawn-mower-l-0-25-acre?variant=51334659866941
 image: /mowers/sunseeker-s4.webp
-updated: 2026-11-15
+updated: 2026-12-03
 cuttingWidthIn: 7
 cuttingHeight: "1.6–3.2 in"
 driveType: Rear-wheel drive
@@ -56,10 +56,10 @@ Check these limits from Sunseeker's FAQ before buying:
 
 **Page conflicts:** The FAQ still says the centrally mounted blade leaves 110 mm (about 4.3 in) uncut at the housing edge. The feature section says the micro-blade edge deck cuts to 1.2 in. The cost calculator gives an S4 "MSRP" of $1,799, while the compare-at price is $1,799.99.
 
-Sources: [Sunseeker S4 US product page](https://shopsunseekertech.com/products/sunseeker-s4-wireless-robot-lawn-mower-l-0-25-acre?variant=51334659866941), including the headline specs, feature copy, comparison table, FAQ, "What's in The Box" section and gallery images, plus products.json and a guest cart/add.js on that store, checked 15 Nov 2026 (AWST).
+Sources: [Sunseeker S4 US product page](https://shopsunseekertech.com/products/sunseeker-s4-wireless-robot-lawn-mower-l-0-25-acre?variant=51334659866941), including the headline specs, feature copy, comparison table, FAQ, "What's in The Box" section and gallery images, plus products.json and a guest cart/add.js on that store, checked 15 Nov 2026 and re-checked 3 Dec 2026 (AWST).
 
 ## Honest verdict
 
-For a shaded, cluttered quarter acre, the S4 is a 3D-LiDAR + vision option at **$999.99** (15 Nov 2026; it was $1,279.99 on 17 Oct 2026 and $999.99 on 13 Oct 2026). The [ecovacs-goat-o1000-lidar-pro](https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-o1000-lidar-pro) costs $1,499.99. The [mova-lidax-ultra-1000](https://us.mova.tech/products/mova-lidax-ultra-1000-robot-lawn-mower?variant=47255944626412) is $1,049 (30 Oct 2026; it was $999 on 16 Oct 2026) and rated for 45%. The [dreame-a3-awd-1000](https://yardcare.dreametech.com/products/a3-awd-robot-lawn-mower?variant=48479673352449) adds AWD and an 80% rating for $1,399.99 (16 Oct 2026; it was $1,599.99). If your yard has open sky and steeper ground, Sunseeker's [sunseeker-x5](https://shopsunseekertech.com/products/x5-wireless-robot-lawn-mower-0-5-acres?variant=50356347830589) uses RTK + vision with AWD for $1,399.99 (15 Nov 2026; it was $1,499.99 on 17 Oct 2026).
+For a shaded, cluttered quarter acre, the S4 is a 3D-LiDAR + vision option at **$1,299.99** against a $1,799.99 compare-at (3 Dec 2026; it was $999.99 against $1,799.99 on 15 Nov 2026, $1,279.99 on 17 Oct 2026, and $999.99 on 13 Oct 2026). The [ecovacs-goat-o1000-lidar-pro](https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-o1000-lidar-pro) costs $1,499.99. The [mova-lidax-ultra-1000](https://us.mova.tech/products/mova-lidax-ultra-1000-robot-lawn-mower?variant=47255944626412) is $1,049 (30 Oct 2026; it was $999 on 16 Oct 2026) and rated for 45%. The [dreame-a3-awd-1000](https://yardcare.dreametech.com/products/a3-awd-robot-lawn-mower?variant=48479673352449) adds AWD and an 80% rating for $1,399.99 (16 Oct 2026; it was $1,599.99). If your yard has open sky and steeper ground, Sunseeker's [sunseeker-x5](https://shopsunseekertech.com/products/x5-wireless-robot-lawn-mower-0-5-acres?variant=50356347830589) uses RTK + vision with AWD for $1,399.99 (15 Nov 2026; it was $1,499.99 on 17 Oct 2026).
 
-The limits are real. The 7 in cut is narrow, the S4 is rear-wheel drive and rated for 42%, and it can't mow in rain or fog. Warm-season Zoysia and St. Augustine lawns are excluded, and open yards without fences or trees don't suit LiDAR. Returns are limited once the box is opened. Buy it if your lawn is a fenced or tree-lined quarter acre of cool-season grass. Otherwise, look at the Mova for a lower price or the Dreame for hills.
+The limits are real. The 7 in cut is narrow, the S4 is rear-wheel drive and rated for 42%, and it can't mow in rain or fog. Warm-season Zoysia and St. Augustine lawns are excluded, and open yards without fences or trees don't suit LiDAR. Returns are limited once the box is opened. Buy it if your lawn is a fenced or tree-lined quarter acre of cool-season grass. Otherwise, look at the listed Mova Ultra 1000 ($1,299 official list on 2 Dec 2026; it was $1,049 on 30 Oct 2026) or the Dreame for hills.
