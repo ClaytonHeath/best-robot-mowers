@@ -35,7 +35,7 @@ Fits compact suburban and townhouse lawns when the published coverage is at or u
 | Quarter-acre Navimow | [Segway Navimow i110](/mowers/segway-navimow-i110/) | 0.25 acre | 30% | RTK + vision | Wire-free | $1,099 (guest cart accepted 20 Nov 2026; product.js unavailable) |
 | Vision + cloud RTK | [Worx Landroid Vision Cloud WR310.1](/mowers/worx-landroid-vision-cloud-wr310/) | 0.25 acre | 30% | Vision + RTK | Wire-free | $1,199.99 |
 | RTK + vision RWD | [Roborock RockNeo Q1](/mowers/roborock-rockneo-q1/) | 0.25 acre | 45% | RTK + vision | Wire-free | $1,299 |
-| Small AWD / steep patches | [Dreame A3 AWD 1000](/mowers/dreame-a3-awd-1000/) | 0.25 acre | 80% | LiDAR + vision | Wire-free | $1,399.99 official sale (ends 12 Dec 2026, schema.org priceValidUntil 2026-12-12) |
+| Small AWD / steep patches | [Dreame A3 AWD 1000](/mowers/dreame-a3-awd-1000/) | 0.25 acre | 80% | LiDAR + vision | Wire-free | $1,399.99 official sale (ends 13 Dec 2026, schema.org priceValidUntil 2026-12-13) |
 | Mid Genie (rec. 1/4 acre) | [Anthbot Genie 1000](/mowers/anthbot-genie-1000/) | 0.25 acre recommended (variant markets 0.49) | 45% | RTK + vision | Wire-free | $799 (30 Oct 2026; was $669 on sale 23 Oct) |
 
 **Yard-fit note:** If the lawn is truly ≤0.125 acre and relatively flat, i105 or M5 / Genie 600e are the catalog’s small end. If you need AWD toward 80% inside a quarter acre, Dreame A3 AWD 1000 is the small-yard AWD card — not the larger Pro or 2000 SKUs.
@@ -46,11 +46,11 @@ Fits compact suburban and townhouse lawns when the published coverage is at or u
 
 | Fit | Listing | Coverage | Slope | Nav | Wire | Price (listing) |
 | --- | --- | --- | --- | --- | --- | --- |
-| Half-acre AWD LiDAR | [Dreame A3 AWD 2000](/mowers/dreame-a3-awd-2000/) | 0.5 acre | 80% | LiDAR + vision | Wire-free | $1,699.99 official sale (ends 12 Dec 2026, schema.org priceValidUntil 2026-12-12) |
+| Half-acre AWD LiDAR | [Dreame A3 AWD 2000](/mowers/dreame-a3-awd-2000/) | 0.5 acre | 80% | LiDAR + vision | Wire-free | $1,699.99 official sale (ends 13 Dec 2026, schema.org priceValidUntil 2026-12-13) |
 | Half-acre EPOS | [Husqvarna Automower 410 iQ](/mowers/husqvarna-automower-410-iq/) | 0.5 acre systematic / 0.25 irregular | 45% | RTK (EPOS) | Wire-free | $2,599.99 official list / MSRP (husqvarna.com guest cart, 30 Nov 2026; $1,999.99 campaign ended on the official PDP and cart; PDP OutOfStock that morning) |
 | ~3/4-acre Genie | [Anthbot Genie 3000](/mowers/anthbot-genie-3000/) | 0.75 acre recommended (variant markets 0.89) | 45% | RTK + vision | Wire-free | $899 (guest cart accepted 20 Nov 2026; product.js unavailable) |
 | ~3/4-acre LiDAR + trimmer | [ECOVACS GOAT A3000 LiDAR PRO](/mowers/ecovacs-goat-a3000-lidar-pro/) | 0.75 acre | 50% (virtual boundary 20%) | LiDAR + vision | Wire-free | $2,499.99 official list |
-| ~0.87-acre AWD Pro | [Dreame A3 AWD Pro 3500](/mowers/dreame-a3-awd-pro-3500/) | 0.87 acre | 80% | LiDAR + vision | Wire-free | $2,279.99 official sale (ends 12 Dec 2026, schema.org priceValidUntil 2026-12-12) |
+| ~0.87-acre AWD Pro | [Dreame A3 AWD Pro 3500](/mowers/dreame-a3-awd-pro-3500/) | 0.87 acre | 80% | LiDAR + vision | Wire-free | $2,279.99 official sale (ends 13 Dec 2026, schema.org priceValidUntil 2026-12-13) |
 | ~0.37-acre AWD LiDAR | [Mammotion LUBA 3 AWD 1500](/mowers/mammotion-luba-3-awd-1500/) | 0.37 acre | 80% | LiDAR + vision | Wire-free | $2,399 (guest cart accepted 20 Nov 2026; product.js unavailable) |
 
 **Yard-fit note:** Genie 3000’s $899 cart is low relative to acreage peers (a guest cart accepted it on 20 Nov 2026; it was sold out on 22 Oct 2026), but use the **0.75-acre recommended** figure — not the 0.89-acre marketing label — the same way Genie 1000 uses 0.25 recommended vs 0.49 marketed. Husqvarna 410 iQ’s irregular capacity is half the systematic figure; messy layouts should size to 0.25 acre on that card.
@@ -68,7 +68,7 @@ Manufacturer slope % is **max inside the work area** unless the listing splits b
 | AWD LiDAR small yard | [Mammotion LUBA 3 AWD 1500](/mowers/mammotion-luba-3-awd-1500/) | 80% | 0.37 acre | AWD | $2,399 (guest cart accepted 20 Nov 2026; product.js unavailable) |
 | EPOS AWD | [Husqvarna Automower 435 iQ AWD](/mowers/husqvarna-automower-435-iq-awd/) | 70% in-lawn / 50% boundary | 1.3 systematic / 0.9 irregular | AWD | $4,999.99 (husqvarna.com) |
 | Wire AWD | [Husqvarna Automower 435X AWD](/mowers/husqvarna-automower-435x-awd/) | 70% in-lawn / 50% at wire | 0.9 acre | AWD | $2,999.99 (husqvarna.com, in-store only) |
-| Modular large / tracked core | [Yarbo Lawn Mower Pro](/mowers/yarbo-lawn-mower-pro/) | 70% | 6 acres max | Dual drive motors | $5,099 official sale (ends 12 Dec 2026, schema.org priceValidUntil 2026-12-12) |
+| Modular large / tracked core | [Yarbo Lawn Mower Pro](/mowers/yarbo-lawn-mower-pro/) | 70% | 6 acres max | Dual drive motors | $5,099 official sale (ends 13 Dec 2026, schema.org priceValidUntil 2026-12-13) |
 
 **Yard-fit note:** A published 80% or 84% is not a promise on wet turf or at a cliff edge. Prefer AWD cards when grade is the reason you are shopping; rear- or front-wheel machines with 30–50% caps are weaker matches for real hills.
 
@@ -113,8 +113,8 @@ Catalog support above ~1 acre is real but thinner than the small-yard shelf.
 | ~1.3-acre EPOS AWD | [Husqvarna Automower 435 iQ AWD](/mowers/husqvarna-automower-435-iq-awd/) | 1.3 systematic / 0.9 irregular | 70% | Wire-free | $4,999.99 (husqvarna.com) |
 | ~2-acre EPOS | [Husqvarna Automower 440 iQ](/mowers/husqvarna-automower-440-iq/) | 2 systematic / 1 irregular | 45% | Wire-free | $4,299.99 official list / MSRP (husqvarna.com guest cart, 1 Dec 2026; $3,399.99 campaign ended on the official PDP and cart; PDP OutOfStock that morning) |
 | 2.5-acre RTK | [Segway Navimow X390](/mowers/segway-navimow-x390/) | 2.5 acres | 50% | Wire-free | $4,499 ($4,999 MSRP) |
-| Estate modular | [Yarbo Lawn Mower Pro](/mowers/yarbo-lawn-mower-pro/) | 6 acres max | 70% | Wire-free | $5,099 official sale (ends 12 Dec 2026, schema.org priceValidUntil 2026-12-12) |
-| Estate modular, faster Core | [Yarbo Y40P Lawn Mower Pro](/mowers/yarbo-y40p-lawn-mower-pro/) | 7 acres per week | 70% | Wire-free | $6,499 official sale (ends 12 Dec 2026, schema.org priceValidUntil 2026-12-12) |
+| Estate modular | [Yarbo Lawn Mower Pro](/mowers/yarbo-lawn-mower-pro/) | 6 acres max | 70% | Wire-free | $5,099 official sale (ends 13 Dec 2026, schema.org priceValidUntil 2026-12-13) |
+| Estate modular, faster Core | [Yarbo Y40P Lawn Mower Pro](/mowers/yarbo-y40p-lawn-mower-pro/) | 7 acres per week | 70% | Wire-free | $6,499 official sale (ends 13 Dec 2026, schema.org priceValidUntil 2026-12-13) |
 
 **Yard-fit note:** Husqvarna publishes separate **systematic** vs **irregular** capacities — size to the irregular number if beds, trees, and islands dominate. Yarbo is a Core + Lawn Mower Pro module system, not a one-piece suburban robot. For a dedicated 1-acre framing, see [best robot mower for 1 acre](/best-robot-mower-for-1-acre/).
 
