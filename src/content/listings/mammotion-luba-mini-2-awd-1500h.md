@@ -5,7 +5,7 @@ slug: mammotion-luba-mini-2-awd-1500h
 model: LUBA mini 2 AWD 1500H (High Version)
 status: published
 priceUsd: 1699
-priceNote: "Official US store / product.js price on 4 Dec 2026 (AWST) for variant 51222244819242 (SKU MTLA25LUM215HHNA, LUBA mini 2 AWD 1500 | 0.37 acre / High Version 2.2–4.0 in): $1,699.00 sale, $1,999.00 compare-at (schema.org Offer $1,699.00 InStock; official sale ends 13 Dec 2026, schema.org priceValidUntil 2026-12-13); tax and shipping excluded (the page advertises free shipping). Official guest cart/add.js was HTTP 429 after a warm (not treated as a stock change). This was $1,599.00 sale / $1,999.00 compare-at on 11 Nov 2026, $1,799 on 9 Oct 2026 and $1,699 on 27 Sep 2026. It is the only US-store listing of this SKU; the Standard Version (0.8–2.6 in) is $1,999 and the official schema.org Offer for that SKU read OutOfStock on 2 Dec 2026."
+priceNote: "Official US store / product.js price on 5 Dec 2026 (AWST) for variant 51222244819242 (SKU MTLA25LUM215HHNA, LUBA mini 2 AWD 1500 | 0.37 acre / High Version 2.2–4.0 in): $1,699.00 sale, $1,999.00 compare-at (schema.org Offer $1,699.00 InStock; sale price as of 5 Dec 2026; no fixed end date published (the schema.org priceValidUntil rolls forward day to day, so it is not treated as an end date)); tax and shipping excluded (the page advertises free shipping). Official guest cart/add.js was HTTP 429 after a warm (not treated as a stock change). This was $1,599.00 sale / $1,999.00 compare-at on 11 Nov 2026, $1,799 on 9 Oct 2026 and $1,699 on 27 Sep 2026. It is the only US-store listing of this SKU; the Standard Version (0.8–2.6 in) is $1,999 and the official schema.org Offer for that SKU read OutOfStock on 2 Dec 2026."
 coverageAcres: 0.37
 slopePercent: 80
 navigation:
@@ -17,7 +17,7 @@ verdict: A $1,699 AWD LiDAR mower rated for 0.37 acre and 80% slopes, with no an
 affiliateUrl: ""
 officialUrl: https://us.mammotion.com/products/luba-mini-2-awd-robot-lawn-mower?variant=51222244819242
 image: /mowers/mammotion-luba-mini-2-awd-1500h.webp
-updated: 2026-12-04
+updated: 2026-12-05
 cuttingWidthIn: 7.8
 cuttingHeight: "2.2–4.0 in (High Version)"
 weightLbs: 39.5
@@ -78,4 +78,4 @@ Sources: [official Mammotion US product page, High Version variant](https://us.m
 
 ## Honest verdict
 
-At **$1,699** ($1,999 compare-at, which is also the Standard Version's price; official sale ends 13 Dec 2026, schema.org priceValidUntil 2026-12-13; official guest cart/add.js was HTTP 429 after a warm; it was $1,599 on 11 Nov 2026 and $1,799 on 9 Oct 2026), the 1500H gives a 0.37-acre hilly yard AWD, an 80% slope rating and LiDAR + vision mapping, with no antenna pole to site and no wire to bury. The directory's LUBA 3 AWD 1500 has the same 0.37-acre and 80% ratings, but it was **$2,399** (High Version) in the same store on 9 Oct 2026 and remains sold out. For the extra $800 you get a 15.7-inch cut, a 9.4 Ah battery, 7,000 sq ft per charge and a 90-minute recharge. The mini 2 has a 7.8-inch main disc, 5,380 sq ft per charge and 150 minutes to recharge. Buy the mini 2 if the yard is small, sloped and kept at 2.2 inches or taller. Skip this High Version if you mow short, and skip the model if the lawn is over 0.37 acre.
+At **$1,699** ($1,999 compare-at, which is also the Standard Version's price; sale price as of 5 Dec 2026; no fixed end date published; official guest cart/add.js was HTTP 429 after a warm; it was $1,599 on 11 Nov 2026 and $1,799 on 9 Oct 2026), the 1500H gives a 0.37-acre hilly yard AWD, an 80% slope rating and LiDAR + vision mapping, with no antenna pole to site and no wire to bury. The directory's LUBA 3 AWD 1500 has the same 0.37-acre and 80% ratings, but it was **$2,399** (High Version) in the same store on 9 Oct 2026 and remains sold out. For the extra $800 you get a 15.7-inch cut, a 9.4 Ah battery, 7,000 sq ft per charge and a 90-minute recharge. The mini 2 has a 7.8-inch main disc, 5,380 sq ft per charge and 150 minutes to recharge. Buy the mini 2 if the yard is small, sloped and kept at 2.2 inches or taller. Skip this High Version if you mow short, and skip the model if the lawn is over 0.37 acre.
