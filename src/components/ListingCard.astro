@@ -1,47 +1,17 @@
 ---
 import type { CollectionEntry } from "astro:content";
 import ProductPhoto from "./ProductPhoto.astro";
-import {
-  formatAcres,
-  formatNav,
-  formatPrice,
-  listingPath,
-  listingPhotoSrc,
-} from "../lib/site";
+import { scanSpecs } from "../lib/cardSpecs";
+import { listingPath, listingPhotoSrc } from "../lib/site";
 
 interface Props {
   listing: CollectionEntry<"listings">;
 }
 
 const { listing } = Astro.props;
-const {
-  slug,
-  brand,
-  title,
-  verdict,
-  coverageAcres,
-  slopePercent,
-  navigation,
-  wireFree,
-  priceUsd,
-  cuttingWidthIn,
-  driveType,
-  ipRating,
-  image,
-} = listing.data;
-
-const specRows: { label: string; value: string }[] = [
-  { label: "Coverage", value: formatAcres(coverageAcres) },
-  { label: "Slope", value: slopePercent !== undefined ? `${slopePercent}%` : "Not stated" },
-  { label: "Nav", value: formatNav(navigation) },
-  {
-    label: "Boundary",
-    value: wireFree ? "Wire-free" : "Boundary wire",
-  },
-];
-if (cuttingWidthIn) specRows.push({ label: "Cut", value: `${cuttingWidthIn} in` });
-if (driveType) specRows.push({ label: "Drive", value: driveType });
-else if (ipRating) specRows.push({ label: "Ingress", value: ipRating });
+const { slug, brand, title, verdict, coverageAcres, slopePercent, navigation, wireFree, priceUsd, image } =
+  listing.data;
+const specRows = scanSpecs(listing.data);
 ---
 
 <article
@@ -58,9 +28,11 @@ else if (ipRating) specRows.push({ label: "Ingress", value: ipRating });
   data-who={listing.data.whoItsFor}
 >
   <ProductPhoto src={listingPhotoSrc(slug, image)} alt={title} href={listingPath(slug)}>
-    <span class="price-stamp">{formatPrice(priceUsd)}</span>
+    <span class="price-stamp">{specRows[0]?.value}</span>
+    <!-- Shown later, when a listing has a current deal. Keep hidden until then. -->
+    <span class="deal-badge" hidden></span>
   </ProductPhoto>
-  <div class="bin-body">
+  <div class="card-body">
     <p class="brand">{brand}</p>
     <h2><a href={listingPath(slug)}>{title}</a></h2>
     <dl class="specs">
@@ -73,6 +45,8 @@ else if (ipRating) specRows.push({ label: "Ingress", value: ipRating });
         ))
       }
     </dl>
+    <!-- Shown later, when a price history series exists. Keep hidden until then. -->
+    <div class="price-spark" hidden></div>
     <p class="verdict">{verdict}</p>
     <div class="card-foot">
       <label class="compare-toggle">

@@ -1,0 +1,67 @@
+---
+import { withBase } from "../lib/site";
+
+interface Props {
+  variant: "header" | "footer" | "siblings";
+}
+
+const { variant } = Astro.props;
+
+const links = [
+  { href: withBase(), label: "Catalog", footer: "All mowers" },
+  { href: withBase("wire-free"), label: "Wire-free", footer: "Wire-free" },
+  { href: withBase("best-robot-mower-for-hills"), label: "Hills", footer: "Hills" },
+  { href: withBase("best-robot-mower-for-1-acre"), label: "1 acre", footer: "1 acre" },
+  { href: withBase("best-robotic-lawn-mowers-2026"), label: "Yard guide", footer: "Yard guide" },
+  { href: withBase("about"), label: "Method", footer: "How a listing is written" },
+];
+
+const path = Astro.url.pathname;
+
+function isCurrent(href: string): boolean {
+  if (href === "/") return path === "/";
+  return path === href;
+}
+
+const visible = variant === "siblings" ? links.filter((link) => !isCurrent(link.href)) : links;
+---
+
+{
+  variant === "header" && (
+    <nav class="nav" aria-label="Primary">
+      {/*
+        Room for later tools. Append Deals, Finder, and Guides as further
+        anchors in this list when those pages exist. Do not link them before the routes ship.
+      */}
+      {visible.map((link) => (
+        <a href={link.href} aria-current={isCurrent(link.href) ? "page" : undefined}>
+          {link.label}
+        </a>
+      ))}
+    </nav>
+  )
+}
+
+{
+  variant === "footer" && (
+    <nav class="footer-nav" aria-label="Catalog">
+      <p class="footer-label">Catalog</p>
+      {visible.map((link) => (
+        <a href={link.href} aria-current={isCurrent(link.href) ? "page" : undefined}>
+          {link.footer}
+        </a>
+      ))}
+    </nav>
+  )
+}
+
+{
+  variant === "siblings" && (
+    <nav class="sibling-nav" aria-label="Other guides">
+      <span class="sibling-label">Also</span>
+      {visible.map((link) => (
+        <a href={link.href}>{link.label}</a>
+      ))}
+    </nav>
+  )
+}

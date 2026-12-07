@@ -1,5 +1,6 @@
 ---
 import { getCollection } from "astro:content";
+import CatalogLinks from "../components/CatalogLinks.astro";
 import ListingCard from "../components/ListingCard.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { faqsForWireFreeHub } from "../lib/hubFaq";
@@ -56,6 +57,7 @@ const description =
           Start with coverage and slope, then the navigation tags. Open a listing for the caveat. Tick two or three cards if you want the spec rows side by side. The <a href={withBase()}>full catalog</a> is on the floor, including boundary-wire machines behind the homepage filters.
         </p>
       </div>
+      <CatalogLinks variant="siblings" />
     </header>
 
     <section id="faq" class="hub-copy" aria-labelledby="faq-heading">

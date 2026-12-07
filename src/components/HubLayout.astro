@@ -1,5 +1,6 @@
 ---
 import type { CollectionEntry } from "astro:content";
+import CatalogLinks from "./CatalogLinks.astro";
 import ListingCard from "./ListingCard.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import {
@@ -51,6 +52,7 @@ const {
     <header class="page-hero">
       <p class="kicker">{kicker}</p>
       <h1>{title}</h1>
+      <CatalogLinks variant="siblings" />
       <p class="note"><a href="#hub-listings">Published listings ↓</a></p>
     </header>
 

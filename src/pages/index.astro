@@ -2,6 +2,7 @@
 import { getCollection } from "astro:content";
 import ListingCard from "../components/ListingCard.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
+import { listingsForAcrePlus, listingsForHills } from "../lib/hubs";
 import {
   COVERAGE_BANDS,
   NAV_LABELS,
@@ -18,6 +19,9 @@ const listings = (await getCollection("listings", ({ data }) => data.status === 
 );
 
 const navTypes = ["lidar", "rtk", "vision", "boundary-wire"] as const;
+const wireFreeCount = listings.filter((listing) => listing.data.wireFree).length;
+const hillCount = listingsForHills(listings).length;
+const acreCount = listingsForAcrePlus(listings).length;
 ---
 
 <BaseLayout
@@ -27,21 +31,35 @@ const navTypes = ["lidar", "rtk", "vision", "boundary-wire"] as const;
   jsonLd={[websiteJsonLd(), itemListJsonLd(listings.map((listing) => listing.data))]}
 >
   <div class="wrap">
-    <header class="page-hero">
-      <p class="kicker">{listings.length} robot mowers · new listings daily</p>
-      <h1>Find a robot mower that fits the yard.</h1>
-      <p class="lede">
-        Official photos, the specs the manufacturer publishes, and a one-line caveat on what each machine is actually for. Filter by wire, coverage, and navigation.
-      </p>
-      <p class="note"><a href={withBase("wire-free")}>Wire-free catalog →</a></p>
-      <p class="note">
-        <a href={withBase("best-robotic-lawn-mowers-2026")}>Yard-size catalog →</a>
-        · <a href={withBase("best-robot-mower-for-hills")}>Hills →</a>
-        · <a href={withBase("best-robot-mower-for-1-acre")}>1 acre →</a>
-      </p>
+    <header class="home-hero">
+      <div>
+        <p class="kicker">{listings.length} robot mowers · new listings daily</p>
+        <h1>Find a robot mower that fits the yard.</h1>
+        <p class="lede">
+          Official photos, the specs the manufacturer publishes, and a one-line caveat on what each machine is actually for. Filter by wire, coverage, and navigation.
+        </p>
+      </div>
+      <nav class="guide-index" aria-label="Guides">
+        <a href={withBase("wire-free")}>
+          <span class="guide-index-label">Wire-free</span>
+          <span class="guide-index-hint">{wireFreeCount} listings</span>
+        </a>
+        <a href={withBase("best-robot-mower-for-hills")}>
+          <span class="guide-index-label">Hills</span>
+          <span class="guide-index-hint">{hillCount} listings</span>
+        </a>
+        <a href={withBase("best-robot-mower-for-1-acre")}>
+          <span class="guide-index-label">1 acre</span>
+          <span class="guide-index-hint">{acreCount} at 1 acre+</span>
+        </a>
+        <a href={withBase("best-robotic-lawn-mowers-2026")}>
+          <span class="guide-index-label">Yard guide</span>
+          <span class="guide-index-hint">By coverage</span>
+        </a>
+      </nav>
     </header>
 
-    <div class="bin-rack" role="search" aria-label="Filter mowers">
+    <div class="filters" role="search" aria-label="Filter mowers">
       <fieldset>
         <legend>Boundary</legend>
         <div class="chip-row">
@@ -80,7 +98,7 @@ const navTypes = ["lidar", "rtk", "vision", "boundary-wire"] as const;
 
     <div class="toolbar">
       <p><span data-result-count>{listings.length} mowers</span> · tick 2–3 cards to compare</p>
-      <button class="reset" type="button" data-reset hidden>Clear bins</button>
+      <button class="reset" type="button" data-reset hidden>Clear filters</button>
     </div>
 
     <section class="compare-panel" data-compare-panel hidden>
@@ -92,7 +110,7 @@ const navTypes = ["lidar", "rtk", "vision", "boundary-wire"] as const;
 
     <section class="listing-grid" aria-label="Mower listings">
       {listings.map((listing) => <ListingCard listing={listing} />)}
-      <p class="empty" data-empty hidden>No published mowers match those bins.</p>
+      <p class="empty" data-empty hidden>No published mowers match these filters.</p>
     </section>
   </div>
   <script>
