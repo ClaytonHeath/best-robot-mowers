@@ -49,6 +49,10 @@ PR CI (`.github/workflows/build.yml`) runs `npm run check:photos` then `npm run 
 
 `/finder/` ranks published listings by lawn size, steepest slope, and budget. The page embeds a small JSON catalog at build time. Optional filters are wire-free, RTK, vision, LiDAR, and all-wheel drive (a published drive type of AWD, all-wheel drive, or 4WD). A missing slope, price, or drive type is reported as not published and does not pass that filter. Without JavaScript, the page lists every mower by its published coverage band. Query parameters hold the filters so a result can be linked. Cards link to the listing on this site.
 
+## Ownership guides
+
+`/guides/` is for a mower that is already owned: wire-free setup, winter storage, blades, RTK signal, and slopes. Copy lives in `src/content/guides/`. A charge level, interval, temperature, or angle is included only when a manufacturer manual or support page states it, and that page is linked from the guide. The yard guide remains the coverage directory. Listing prices and listing copy are not edited from a guide.
+
 ## IndexNow
 
 After a successful GitHub Pages deploy from `main`, `.github/workflows/deploy.yml` POSTs canonical `www` URLs to [IndexNow](https://www.indexnow.org/) (Bing and other IndexNow engines). The public key file is `public/e61f9748dc7a489d4f882c6f70d98446.txt` → `https://www.bestlawnrobots.com/e61f9748dc7a489d4f882c6f70d98446.txt`. Submissions use changed listing slugs as `/mowers/<slug>/` plus the homepage (and hub/about pages when those files change); layout/config diffs fall back to the live sitemap. The job waits for the key file to be live, logs HTTP 200/202 as success, and never fails the deploy. Dry-run: `node scripts/indexnow.mjs --dry-run --from HEAD~1 --to HEAD`.
@@ -145,6 +149,9 @@ src/content/hubs/*.md          # hub copy (title/description/body)
 src/lib/hubs.ts                # hub filters (yard-fit bands, hills, 1 acre+)
 src/pages/mowers/[slug].astro  # listing pages
 src/pages/deals.astro          # prices below each model's recorded high
+src/pages/finder.astro         # lawn, slope, and budget ranker
+src/pages/guides/              # ownership guides (setup, winter, blades, RTK, slopes)
+src/content/guides/*.md        # guide copy
 src/pages/about.astro          # methodology
 src/data/price-history.json    # generated price series (git history of listings)
 scripts/build-price-history.mjs
@@ -156,7 +163,7 @@ scripts/indexnow.mjs              # post-deploy IndexNow ping (Bing)
 railway.toml                   # leftover Railway static deploy (DNS cutover)
 ```
 
-Homepage filters are static: they run in a small client script against `data-*` attributes and URL search params (`?wire=free&coverage=under-0.5&nav=lidar`). No backend. Those chips are not Google URLs. `/wire-free/` is the indexable catalog of published listings with `wireFree: true`. `/best-robotic-lawn-mowers-2026/` is a yard-fit directory (not a ranked test). `/best-robot-mower-for-hills/` lists AWD or published slope ≥ 70% (copy still covers lower % as weaker matches). `/best-robot-mower-for-1-acre/` lists published coverage ≥ 1 acre plus 0.75–1 acre near-misses. Hub copy lives in `src/content/hubs/`.
+Homepage filters are static: they run in a small client script against `data-*` attributes and URL search params (`?wire=free&coverage=under-0.5&nav=lidar`). No backend. Those chips are not Google URLs. `/wire-free/` is the indexable catalog of published listings with `wireFree: true`. `/best-robotic-lawn-mowers-2026/` is a yard-fit directory (not a ranked test). `/best-robot-mower-for-hills/` lists AWD or published slope ≥ 70% (copy still covers lower % as weaker matches). `/best-robot-mower-for-1-acre/` lists published coverage ≥ 1 acre plus 0.75–1 acre near-misses. Hub copy lives in `src/content/hubs/`. Ownership guides live in `src/content/guides/` and are linked from the header.
 
 ## Seed listings
 

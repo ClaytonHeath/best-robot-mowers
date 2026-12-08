@@ -110,4 +110,35 @@ const hubs = defineCollection({
   }),
 });
 
-export const collections = { listings, hubs };
+const guides = defineCollection({
+  loader: glob({
+    pattern: "**/*.md",
+    base: "./src/content/guides",
+  }),
+  schema: z.object({
+    title: z.string().min(1),
+    description: z.string().min(1).max(155),
+    slug: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, "slug must be lowercase kebab-case"),
+    updated: z.coerce.date(),
+    status: z.enum(["published", "draft"]),
+    order: z.number().int().positive(),
+    faqs: z
+      .array(
+        z.object({
+          question: z.string().min(1),
+          answer: z.string().min(1),
+        }),
+      )
+      .min(1),
+    sources: z
+      .array(
+        z.object({
+          name: z.string().min(1),
+          href: z.string().url(),
+        }),
+      )
+      .min(1),
+  }),
+});
+
+export const collections = { listings, hubs, guides };

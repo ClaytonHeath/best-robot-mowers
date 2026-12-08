@@ -11,6 +11,7 @@ const links = [
   { href: withBase(), label: "Catalog", footer: "All mowers" },
   { href: withBase("deals"), label: "Deals", footer: "Deals" },
   { href: withBase("finder"), label: "Finder", footer: "Finder" },
+  { href: withBase("guides"), label: "Guides", footer: "Guides" },
   { href: withBase("wire-free"), label: "Wire-free", footer: "Wire-free" },
   { href: withBase("best-robot-mower-for-hills"), label: "Hills", footer: "Hills" },
   { href: withBase("best-robot-mower-for-1-acre"), label: "1 acre", footer: "1 acre" },
@@ -22,6 +23,8 @@ const path = Astro.url.pathname;
 
 function isCurrent(href: string): boolean {
   if (href === "/") return path === "/";
+  const guides = withBase("guides");
+  if (href === guides) return path === guides || path.startsWith(guides);
   return path === href;
 }
 
@@ -31,7 +34,6 @@ const visible = variant === "siblings" ? links.filter((link) => !isCurrent(link.
 {
   variant === "header" && (
     <nav class="nav" aria-label="Primary">
-      {/* Guides can be appended here when that page exists. */}
       {visible.map((link) => (
         <a href={link.href} aria-current={isCurrent(link.href) ? "page" : undefined}>
           {link.label}

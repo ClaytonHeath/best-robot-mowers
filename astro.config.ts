@@ -61,6 +61,30 @@ function listingSitemapMeta(): Map<string, { lastmod: string; image?: string; ti
 
 const listings = listingSitemapMeta();
 
+function guideSitemapMeta(): Map<string, string> {
+  const dir = join(ROOT, "src/content/guides");
+  const bySlug = new Map<string, string>();
+  let names: string[] = [];
+  try {
+    names = readdirSync(dir);
+  } catch {
+    return bySlug;
+  }
+  for (const name of names) {
+    if (!name.endsWith(".md")) continue;
+    const filePath = join(dir, name);
+    const raw = readFileSync(filePath, "utf8");
+    if (frontmatterField(raw, "status") !== "published") continue;
+    const slug = frontmatterField(raw, "slug");
+    if (!slug) continue;
+    bySlug.set(slug, isoFromUpdated(frontmatterField(raw, "updated"), filePath));
+  }
+  return bySlug;
+}
+
+const guides = guideSitemapMeta();
+const guidesIndexLastmod = [...guides.values()].sort().at(-1) ?? isoFromFile("src/pages/guides/index.astro");
+
 export default defineConfig({
   site: SITE,
   base: "/",
@@ -101,6 +125,16 @@ export default defineConfig({
         }
         if (pathname === "/finder/") {
           out.lastmod = isoFromFile("src/pages/finder.astro");
+          return out;
+        }
+        if (pathname === "/guides/") {
+          out.lastmod = guidesIndexLastmod;
+          return out;
+        }
+        const guideMatch = pathname.match(/^\/guides\/([^/]+)\/$/);
+        if (guideMatch) {
+          const lastmod = guides.get(guideMatch[1]);
+          if (lastmod) out.lastmod = lastmod;
           return out;
         }
         if (pathname === "/wire-free/") {

@@ -1,0 +1,89 @@
+---
+import type { CollectionEntry } from "astro:content";
+import CatalogLinks from "./CatalogLinks.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import {
+  articleJsonLd,
+  faqPageJsonLd,
+  formatUpdated,
+  guideBreadcrumbJsonLd,
+  shareImageSrc,
+  withBase,
+} from "../lib/site";
+
+interface Props {
+  guide: CollectionEntry<"guides">;
+  others: CollectionEntry<"guides">[];
+}
+
+const { guide, others } = Astro.props;
+const { title, description, slug, updated, faqs, sources } = guide.data;
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  canonicalPath={`guides/${slug}`}
+  type="article"
+  ogImage={shareImageSrc()}
+  jsonLd={[
+    articleJsonLd({
+      title,
+      description,
+      path: `guides/${slug}`,
+      date: updated,
+    }),
+    guideBreadcrumbJsonLd(title, slug),
+    faqPageJsonLd(faqs),
+  ]}
+>
+  <div class="wrap guide">
+    <header class="page-hero">
+      <h1>{title}</h1>
+      <p class="lede">{description}</p>
+      <p class="note">Manuals checked {formatUpdated(updated)}. <a href={withBase("guides")}>All ownership guides</a></p>
+      <CatalogLinks variant="siblings" />
+    </header>
+
+    <article class="hub-copy">
+      <slot />
+    </article>
+
+    <section class="hub-copy" id="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">FAQ</h2>
+      {
+        faqs.map((faq) => (
+          <section>
+            <h3>{faq.question}</h3>
+            <p>{faq.answer}</p>
+          </section>
+        ))
+      }
+    </section>
+
+    <section class="hub-copy" id="sources" aria-labelledby="sources-heading">
+      <h2 id="sources-heading">Sources</h2>
+      <ol class="source-list">
+        {
+          sources.map((source) => (
+            <li>
+              <a href={source.href}>{source.name}</a>
+            </li>
+          ))
+        }
+      </ol>
+    </section>
+
+    {
+      others.length > 0 && (
+        <nav class="guide-directory" aria-label="Other ownership guides">
+          {others.map((other) => (
+            <a href={withBase(`guides/${other.data.slug}`)}>
+              <span class="guide-index-label">{other.data.title}</span>
+            </a>
+          ))}
+        </nav>
+      )
+    }
+  </div>
+</BaseLayout>
