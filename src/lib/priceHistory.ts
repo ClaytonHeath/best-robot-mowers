@@ -44,8 +44,49 @@ export function priceHistoryFile(): PriceHistoryFile {
   return history;
 }
 
+/** Consecutive prices less than $1 apart are one price. The later figure is kept. */
+export function collapseNearPrices(points: PricePoint[]): PricePoint[] {
+  const collapsed: PricePoint[] = [];
+  for (const point of points) {
+    const prev = collapsed.at(-1);
+    if (
+      prev &&
+      (prev.stock ?? "") === (point.stock ?? "") &&
+      Math.abs(toCents(prev.priceUsd) - toCents(point.priceUsd)) < 100
+    ) {
+      prev.priceUsd = point.priceUsd;
+      continue;
+    }
+    collapsed.push({ ...point });
+  }
+  return collapsed;
+}
+
 export function historyFor(slug: string): ListingHistory | undefined {
-  return history.listings[slug];
+  const series = history.listings[slug];
+  if (!series) return undefined;
+  return { checked: series.checked, points: collapseNearPrices(series.points) };
+}
+
+/**
+ * A whole-dollar high next to a .99 price is that shelf price, one cent under.
+ * $1,799 beside $1,199.99 compares as $1,798.99, so the drop is $599.
+ */
+function comparisonHigh(high: number, current: number): number {
+  const highCents = toCents(high);
+  const currentCents = toCents(current);
+  if (highCents % 100 === 0 && currentCents % 100 === 99) return (highCents - 1) / 100;
+  return high;
+}
+
+/** $599.01 and $599.99 display as $599 and $600. Amounts a cent or more off stay exact. */
+export function displayedDollars(amount: number): number {
+  const negative = amount < 0;
+  const exact = Math.abs(toCents(amount));
+  const nearestDollar = Math.round(exact / 100) * 100;
+  const shown = Math.abs(exact - nearestDollar) <= 1 ? nearestDollar : exact;
+  const dollars = shown / 100;
+  return negative ? -dollars : dollars;
 }
 
 function toCents(price: number): number {
@@ -64,9 +105,9 @@ export function dealFor(slug: string, priceUsd: number | undefined): Deal | null
   if (!series) return null;
   const high = highestPrice(series.points);
   if (high === undefined) return null;
-  const dropCents = toCents(high) - toCents(priceUsd);
-  if (dropCents <= 0) return null;
-  const drop = dropCents / 100;
+  const dropCents = toCents(comparisonHigh(high, priceUsd)) - toCents(priceUsd);
+  if (dropCents < 100) return null;
+  const drop = displayedDollars(dropCents / 100);
   return {
     slug,
     high,
@@ -84,10 +125,10 @@ export function formatPercent(percent: number): string {
 }
 
 export function signedPrice(delta: number): string {
-  const deltaCents = toCents(delta);
-  if (deltaCents === 0) return formatPrice(0);
-  const abs = formatPrice(Math.abs(deltaCents) / 100);
-  return deltaCents > 0 ? `+${abs}` : `−${abs}`;
+  const shown = displayedDollars(delta);
+  if (toCents(shown) === 0) return formatPrice(0);
+  const abs = formatPrice(Math.abs(shown));
+  return shown > 0 ? `+${abs}` : `−${abs}`;
 }
 
 export function formatIsoDate(iso: string): string {

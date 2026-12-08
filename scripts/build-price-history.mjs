@@ -22,7 +22,7 @@ const LISTINGS_DIR = join(ROOT, "src/content/listings");
 const OUT = join(ROOT, "src/data/price-history.json");
 const STOCK_KEYS = ["stock", "stockStatus", "availability", "inStock"];
 const NOTE =
-  "Dated price changes from the git history of each listing file. One point per change in priceUsd, or in a stock field when the listing has one. No sale end dates.";
+  "Dated price changes from the git history of each listing file. One point per priceUsd change of at least $1 (a smaller gap is the same price), or per stock-field change when the listing has one. No sale end dates.";
 
 function git(args, { input, encoding } = {}) {
   const result = spawnSync("git", args, {
@@ -156,8 +156,13 @@ function cents(price) {
   return Math.round(price * 100);
 }
 
-function samePoint(a, b) {
-  return cents(a.priceUsd) === cents(b.priceUsd) && (a.stock ?? "") === (b.stock ?? "");
+function sameStock(a, b) {
+  return (a ?? "") === (b ?? "");
+}
+
+/** Less than $1 apart is one price: $2,599 and $2,599.99 are not a step. */
+function withinDollar(a, b) {
+  return Math.abs(cents(a) - cents(b)) < 100;
 }
 
 let shallow = false;
@@ -225,7 +230,11 @@ for (const file of files) {
     if (!date) continue;
     const point = stock ? { date, priceUsd, stock } : { date, priceUsd };
     const prev = points.at(-1);
-    if (!prev || !samePoint(prev, point)) points.push(point);
+    if (prev && sameStock(prev.stock, stock) && withinDollar(prev.priceUsd, priceUsd)) {
+      prev.priceUsd = priceUsd;
+      continue;
+    }
+    points.push(point);
   }
 
   if (points.length === 0) {
@@ -267,6 +276,13 @@ if (prev !== next) {
   writeFileSync(OUT, next);
 }
 
+function comparisonHigh(high, current) {
+  const highCents = cents(high);
+  const currentCents = cents(current);
+  if (highCents % 100 === 0 && currentCents % 100 === 99) return (highCents - 1) / 100;
+  return high;
+}
+
 let deals = 0;
 let single = 0;
 let atHigh = 0;
@@ -277,7 +293,8 @@ for (const entry of Object.values(ordered)) {
   }
   const high = entry.points.reduce((max, point) => (cents(point.priceUsd) > cents(max) ? point.priceUsd : max), 0);
   const current = entry.points.at(-1).priceUsd;
-  if (cents(current) < cents(high)) deals += 1;
+  const dropCents = cents(comparisonHigh(high, current)) - cents(current);
+  if (dropCents >= 100) deals += 1;
   else atHigh += 1;
 }
 

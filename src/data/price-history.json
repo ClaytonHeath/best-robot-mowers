@@ -1,6 +1,6 @@
 {
   "source": "git",
-  "note": "Dated price changes from the git history of each listing file. One point per change in priceUsd, or in a stock field when the listing has one. No sale end dates.",
+  "note": "Dated price changes from the git history of each listing file. One point per priceUsd change of at least $1 (a smaller gap is the same price), or per stock-field change when the listing has one. No sale end dates.",
   "asOf": "2026-12-06",
   "listings": {
     "anthbot-genie": {
@@ -341,10 +341,6 @@
       "points": [
         {
           "date": "2026-08-31",
-          "priceUsd": 2599
-        },
-        {
-          "date": "2026-10-20",
           "priceUsd": 2599.99
         },
         {
@@ -360,10 +356,6 @@
     "husqvarna-automower-420-iq": {
       "checked": "2026-12-01",
       "points": [
-        {
-          "date": "2026-10-20",
-          "priceUsd": 3299
-        },
         {
           "date": "2026-10-20",
           "priceUsd": 3299.99
@@ -396,10 +388,6 @@
       "points": [
         {
           "date": "2026-08-27",
-          "priceUsd": 2999
-        },
-        {
-          "date": "2026-10-20",
           "priceUsd": 2999.99
         }
       ]
@@ -409,10 +397,6 @@
       "points": [
         {
           "date": "2026-08-30",
-          "priceUsd": 4299
-        },
-        {
-          "date": "2026-10-20",
           "priceUsd": 4299.99
         },
         {

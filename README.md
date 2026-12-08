@@ -43,7 +43,7 @@ PR CI (`.github/workflows/build.yml`) runs `npm run check:photos` then `npm run 
 
 ## Price history
 
-`npm run build` starts with `node scripts/build-price-history.mjs`. That script walks the git history of each file in `src/content/listings/` and writes `src/data/price-history.json`: one point each time `priceUsd` changes (and a stock field, if a listing ever has `stock`, `stockStatus`, `availability`, or `inStock`). The date is the `updated` value on that commit, or the commit’s calendar date when `updated` is missing. The committed JSON is the fallback when a checkout is shallow. Do not hand-edit it, and do not put sale end dates in it. `/deals/` and the listing-page chart read this file. Listing prices themselves stay in the Markdown frontmatter.
+`npm run build` starts with `node scripts/build-price-history.mjs`. That script walks the git history of each file in `src/content/listings/` and writes `src/data/price-history.json`: one point each time `priceUsd` changes by at least $1 (a smaller gap, such as $2,599 and $2,599.99, is the same price), and a stock field if a listing ever has `stock`, `stockStatus`, `availability`, or `inStock`. A whole-dollar high next to a `.99` price is compared one cent under that high, and a drop within a cent of a whole dollar is shown as that dollar. The date is the `updated` value on that commit, or the commit’s calendar date when `updated` is missing. The committed JSON is the fallback when a checkout is shallow. Do not hand-edit it, and do not put sale end dates in it. `/deals/` and the listing-page chart read this file. Listing prices themselves stay in the Markdown frontmatter.
 
 ## IndexNow
 
