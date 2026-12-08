@@ -1,0 +1,157 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import {
+  changesFor,
+  dealFor,
+  formatIsoDate,
+  formatPercent,
+  historyFor,
+  isOnOrAfter,
+  priceHistoryFile,
+  shiftIsoDate,
+  signedPrice,
+} from "../lib/priceHistory";
+import {
+  collectionPageJsonLd,
+  formatPrice,
+  listingPath,
+  pageBreadcrumbJsonLd,
+  shareImageSrc,
+} from "../lib/site";
+
+const published = (
+  await getCollection("listings", ({ data }) => data.status === "published")
+).sort((a, b) => a.data.title.localeCompare(b.data.title));
+
+const file = priceHistoryFile();
+const asOf = file.asOf;
+const windowStart = shiftIsoDate(asOf, -30);
+const asOfLabel = formatIsoDate(asOf);
+const windowLabel = formatIsoDate(windowStart);
+
+const deals = published
+  .flatMap((listing) => {
+    const deal = dealFor(listing.data.slug, listing.data.priceUsd);
+    return deal ? [{ listing, deal }] : [];
+  })
+  .sort(
+    (a, b) =>
+      b.deal.percent - a.deal.percent ||
+      b.deal.drop - a.deal.drop ||
+      a.listing.data.title.localeCompare(b.listing.data.title),
+  );
+
+const singlePrice = published.filter((listing) => (historyFor(listing.data.slug)?.points.length ?? 0) < 2);
+
+const changes = published
+  .flatMap((listing) =>
+    changesFor(listing.data.slug)
+      .filter((change) => isOnOrAfter(change.date, windowStart) && change.date <= asOf)
+      .map((change) => ({
+        ...change,
+        title: listing.data.title,
+        brand: listing.data.brand,
+      })),
+  )
+  .sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
+
+const changeDates = [...new Set(changes.map((change) => change.date))];
+
+const pageTitle = "Price drops";
+const description =
+  "Robot mowers priced below the highest figure this site has recorded, sorted by the percent drop. Recent price changes from the last 30 days.";
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={description}
+  canonicalPath="deals"
+  ogImage={shareImageSrc()}
+  jsonLd={[
+    collectionPageJsonLd({
+      name: pageTitle,
+      description,
+      path: "deals",
+      listings: deals.map(({ listing }) => listing.data),
+    }),
+    pageBreadcrumbJsonLd(pageTitle, "deals"),
+  ]}
+>
+  <div class="wrap deals">
+    <header class="page-hero">
+      <h1>Below the recorded high.</h1>
+      <p class="lede">
+        A model is listed when the price on its page is lower than the highest price saved in that listing’s history.
+        The history is the git record of each listing file, not a live store feed. As of {asOfLabel}. Sales here are
+        rolling. Nothing on this page has an end date.
+      </p>
+      <p class="note">
+        {`${deals.length} of ${published.length} published listings are below their recorded high. ${singlePrice.length} have only one recorded price, so there is no drop to show.`}
+      </p>
+    </header>
+
+    <section aria-labelledby="deals-heading">
+      <h2 id="deals-heading">Current gaps from the high</h2>
+      {
+        deals.length === 0 ? (
+          <p class="empty">No published listing is below its recorded high.</p>
+        ) : (
+          <ol class="deal-list">
+            {deals.map(({ listing, deal }) => (
+              <li>
+                <p class="deal-pct">{formatPercent(deal.percent)}</p>
+                <div>
+                  <p class="brand">{listing.data.brand}</p>
+                  <h3>
+                    <a href={listingPath(listing.data.slug)}>{listing.data.title}</a>
+                  </h3>
+                  <p class="deal-line">{deal.label}</p>
+                  <p class="note">
+                    Now {formatPrice(deal.current)} · as of {formatIsoDate(deal.asOf)} ·{" "}
+                    <a href={`${listingPath(listing.data.slug)}#price-history`}>Price history</a>
+                  </p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        )
+      }
+    </section>
+
+    <section aria-labelledby="changes-heading">
+      <h2 id="changes-heading">Recent price changes</h2>
+      <p class="lede">
+        {changes.length} price {changes.length === 1 ? "change" : "changes"} recorded from {windowLabel} through {asOfLabel}.
+        Up and down. A rise back to an earlier high drops the model off the list above.
+      </p>
+      {
+        changes.length === 0 ? (
+          <p class="empty">No price changes in that window.</p>
+        ) : (
+          changeDates.map((date) => (
+            <section class="change-day">
+              <h3>{formatIsoDate(date)}</h3>
+              <ul class="change-list">
+                {changes
+                  .filter((change) => change.date === date)
+                  .map((change) => (
+                    <li>
+                      <p class="brand">{change.brand}</p>
+                      <p class="change-title">
+                        <a href={`${listingPath(change.slug)}#price-history`}>{change.title}</a>
+                      </p>
+                      <p class="change-prices">
+                        {formatPrice(change.from)} to {formatPrice(change.to)}{" "}
+                        <span class={change.delta < 0 ? "change-down" : "change-up"}>{signedPrice(change.delta)}</span>
+                      </p>
+                    </li>
+                  ))}
+              </ul>
+            </section>
+          ))
+        )
+      }
+    </section>
+  </div>
+</BaseLayout>

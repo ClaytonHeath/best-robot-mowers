@@ -13,10 +13,9 @@
     stake #e4f04a   price and primary action
     husk  #5e584e   labels and meta
 
-  Later slots (empty until those features exist):
-    .deal-badge   current-deal chip on the photo
-    .price-spark  price-history sparkline under the spec grid
-    header nav    append Deals, Finder, Guides as further anchors
+    .deal-badge   current-deal chip on the photo, when the price is below its recorded high
+    .price-spark  price-history step chart; the listing page adds the dated table
+    header nav    Deals is live. Finder and Guides are still later anchors
 */
 
 @font-face {
@@ -407,6 +406,7 @@ article.hub-copy {
 .hub-copy h2,
 .prose h2,
 .about h2,
+.deals h2,
 .hub-section h2,
 .related h2,
 .compare-panel h2 {
@@ -418,7 +418,8 @@ article.hub-copy {
 
 .hub-copy h2,
 .prose h2,
-.about h2 {
+.about h2,
+.deals h2 {
   font-size: clamp(1.7rem, 3vw, 2.15rem);
   margin: 1.8rem 0 0.45rem;
 }
@@ -690,21 +691,127 @@ article.hub-copy {
   position: absolute;
   top: 0;
   right: 0;
+  max-width: min(16rem, 86%);
   background: var(--ink);
   color: var(--stake);
   font-family: var(--font-display);
   font-weight: 800;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
   font-size: 0.95rem;
-  line-height: 1;
-  padding: 0.4rem 0.5rem;
+  line-height: 1.05;
+  padding: 0.4rem 0.5rem 0.35rem;
+  text-align: right;
+}
+
+.deal-badge-drop,
+.deal-badge-asof {
+  display: block;
+}
+
+.deal-badge-asof {
+  margin-top: 0.18rem;
+  color: var(--bone);
+  font-size: 0.72em;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.card .deal-badge:not([hidden]) {
+  font-size: 0.78rem;
+  max-width: min(12.5rem, 92%);
 }
 
 .price-spark:not([hidden]) {
-  height: 2.25rem;
+  height: auto;
   border-top: 1px solid var(--rule);
   margin-top: 0.15rem;
+}
+
+.card .price-spark:not([hidden]) {
+  height: 2.25rem;
+}
+
+.spark {
+  display: block;
+  width: 100%;
+  height: 100%;
+  color: var(--ink);
+}
+
+.listing-intro .spark {
+  height: auto;
+  max-height: 5.5rem;
+  margin-bottom: 0.35rem;
+}
+
+.spark polyline {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linejoin: miter;
+  vector-effect: non-scaling-stroke;
+}
+
+.spark circle {
+  fill: var(--stake);
+  stroke: var(--ink);
+  stroke-width: 1;
+}
+
+.price-history-note {
+  margin: 0.35rem 0 0.65rem;
+  color: var(--husk);
+  font-size: 0.95rem;
+  max-width: 40rem;
+}
+
+.price-table-scroll {
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+.price-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.98rem;
+}
+
+.price-table caption {
+  caption-side: top;
+  text-align: left;
+  color: var(--husk);
+  font-size: 0.92rem;
+  padding: 0 0 0.4rem;
+}
+
+.price-table th,
+.price-table td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.45rem 0.85rem 0.45rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.price-table th {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--husk);
+}
+
+.price-table td:not(:first-child),
+.price-table th:not(:first-child) {
+  white-space: nowrap;
+}
+
+.price-table td:nth-child(2),
+.price-table td:nth-child(3) {
+  font-family: var(--font-display);
+  font-weight: 750;
+  font-size: 1.15rem;
 }
 
 .photo-missing {
@@ -1185,7 +1292,116 @@ article.hub-copy {
   position: absolute;
   width: 1px;
   height: 1px;
+  padding: 0;
+  border: 0;
   overflow: hidden;
   clip: rect(0 0 0 0);
   white-space: nowrap;
+}
+
+.deals {
+  padding-bottom: 2.5rem;
+}
+
+.deals .page-hero .note {
+  margin-top: 0.85rem;
+}
+
+.deal-list,
+.change-list {
+  list-style: none;
+  margin: 0.4rem 0 0;
+  padding: 0;
+}
+
+.deal-list {
+  border-top: 1px solid var(--ink);
+}
+
+.deal-list > li {
+  display: grid;
+  grid-template-columns: 6.5rem minmax(0, 1fr);
+  gap: 0.35rem 1rem;
+  align-items: start;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.deal-pct {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2rem, 4vw, 2.6rem);
+  line-height: 0.85;
+  letter-spacing: -0.02em;
+}
+
+.deal-list h3,
+.change-title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.45rem, 2.4vw, 1.85rem);
+  line-height: 0.9;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  margin: 0.1rem 0 0.25rem;
+}
+
+.deal-list h3 a,
+.change-title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.deal-list h3 a:hover,
+.change-title a:hover {
+  color: var(--mower);
+}
+
+.deal-line,
+.change-prices {
+  margin: 0.15rem 0 0;
+  font-family: var(--font-display);
+  font-weight: 750;
+  font-size: 1.2rem;
+  letter-spacing: 0.01em;
+}
+
+.change-day {
+  margin-top: 1.15rem;
+}
+
+.change-day h3 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.35rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin: 0;
+  padding-top: 0.35rem;
+  border-top: 1px solid var(--ink);
+}
+
+.change-list > li {
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.change-title {
+  margin: 0;
+}
+
+.change-down {
+  color: var(--mower);
+}
+
+.change-up {
+  color: var(--ink);
+}
+
+@media (max-width: 640px) {
+  .deal-list > li {
+    grid-template-columns: 1fr;
+    gap: 0.2rem;
+  }
 }

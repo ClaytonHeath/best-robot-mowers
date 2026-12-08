@@ -11,6 +11,18 @@ type SitemapItemWithImages = SitemapItem & {
   img?: { url: string; title?: string }[];
 };
 
+function dealsLastmod(): string {
+  try {
+    const raw = JSON.parse(readFileSync(join(ROOT, "src/data/price-history.json"), "utf8")) as {
+      asOf?: string;
+    };
+    if (raw.asOf && /^\d{4}-\d{2}-\d{2}$/.test(raw.asOf)) return `${raw.asOf}T00:00:00.000Z`;
+  } catch {
+    // Fall through to the page file when the snapshot is missing.
+  }
+  return isoFromFile("src/pages/deals.astro");
+}
+
 function isoFromFile(relPath: string): string {
   return statSync(join(ROOT, relPath)).mtime.toISOString();
 }
@@ -81,6 +93,10 @@ export default defineConfig({
         }
         if (pathname === "/about/") {
           out.lastmod = isoFromFile("src/pages/about.astro");
+          return out;
+        }
+        if (pathname === "/deals/") {
+          out.lastmod = dealsLastmod();
           return out;
         }
         if (pathname === "/wire-free/") {

@@ -1,0 +1,1104 @@
+{
+  "source": "git",
+  "note": "Dated price changes from the git history of each listing file. One point per priceUsd change of at least $1 (a smaller gap is the same price), or per stock-field change when the listing has one. No sale end dates.",
+  "asOf": "2026-12-06",
+  "listings": {
+    "anthbot-genie": {
+      "checked": "2026-09-07",
+      "points": [
+        {
+          "date": "2026-09-07",
+          "priceUsd": 699
+        }
+      ]
+    },
+    "anthbot-genie-1000": {
+      "checked": "2026-09-09",
+      "points": [
+        {
+          "date": "2026-09-09",
+          "priceUsd": 799
+        }
+      ]
+    },
+    "anthbot-genie-3000": {
+      "checked": "2026-11-20",
+      "points": [
+        {
+          "date": "2026-09-10",
+          "priceUsd": 899
+        }
+      ]
+    },
+    "anthbot-m5": {
+      "checked": "2026-11-11",
+      "points": [
+        {
+          "date": "2026-09-11",
+          "priceUsd": 649
+        },
+        {
+          "date": "2026-10-21",
+          "priceUsd": 679
+        },
+        {
+          "date": "2026-11-11",
+          "priceUsd": 549
+        }
+      ]
+    },
+    "anthbot-m5-lidar": {
+      "checked": "2026-11-11",
+      "points": [
+        {
+          "date": "2026-09-13",
+          "priceUsd": 949
+        },
+        {
+          "date": "2026-10-21",
+          "priceUsd": 799
+        },
+        {
+          "date": "2026-11-02",
+          "priceUsd": 949
+        },
+        {
+          "date": "2026-11-11",
+          "priceUsd": 759
+        }
+      ]
+    },
+    "anthbot-m5-pro": {
+      "checked": "2026-11-01",
+      "points": [
+        {
+          "date": "2026-11-01",
+          "priceUsd": 1099
+        }
+      ]
+    },
+    "anthbot-m9": {
+      "checked": "2026-11-11",
+      "points": [
+        {
+          "date": "2026-09-12",
+          "priceUsd": 699
+        },
+        {
+          "date": "2026-10-21",
+          "priceUsd": 769
+        },
+        {
+          "date": "2026-11-02",
+          "priceUsd": 699
+        },
+        {
+          "date": "2026-11-11",
+          "priceUsd": 649
+        }
+      ]
+    },
+    "anthbot-m9-pro": {
+      "checked": "2026-11-11",
+      "points": [
+        {
+          "date": "2026-10-30",
+          "priceUsd": 1399
+        },
+        {
+          "date": "2026-11-11",
+          "priceUsd": 1199
+        }
+      ]
+    },
+    "anthbot-n8": {
+      "checked": "2026-11-20",
+      "points": [
+        {
+          "date": "2026-09-14",
+          "priceUsd": 1699
+        },
+        {
+          "date": "2026-11-11",
+          "priceUsd": 1359
+        }
+      ]
+    },
+    "dreame-a3-awd-1000": {
+      "checked": "2026-12-05",
+      "points": [
+        {
+          "date": "2026-09-18",
+          "priceUsd": 1599.99
+        },
+        {
+          "date": "2026-10-16",
+          "priceUsd": 1399.99
+        },
+        {
+          "date": "2026-11-20",
+          "priceUsd": 1099.99
+        },
+        {
+          "date": "2026-12-02",
+          "priceUsd": 1399.99
+        }
+      ]
+    },
+    "dreame-a3-awd-2000": {
+      "checked": "2026-12-05",
+      "points": [
+        {
+          "date": "2026-09-17",
+          "priceUsd": 1899.99
+        },
+        {
+          "date": "2026-10-16",
+          "priceUsd": 1699.99
+        },
+        {
+          "date": "2026-11-20",
+          "priceUsd": 1459.99
+        },
+        {
+          "date": "2026-12-02",
+          "priceUsd": 1699.99
+        }
+      ]
+    },
+    "dreame-a3-awd-pro-2500": {
+      "checked": "2026-12-03",
+      "points": [
+        {
+          "date": "2026-09-19",
+          "priceUsd": 2249.99
+        },
+        {
+          "date": "2026-11-20",
+          "priceUsd": 1799.99
+        },
+        {
+          "date": "2026-12-02",
+          "priceUsd": 3099.99
+        }
+      ]
+    },
+    "dreame-a3-awd-pro-3500": {
+      "checked": "2026-12-05",
+      "points": [
+        {
+          "date": "2026-09-15",
+          "priceUsd": 2399.99
+        },
+        {
+          "date": "2026-10-16",
+          "priceUsd": 2599.99
+        },
+        {
+          "date": "2026-11-05",
+          "priceUsd": 2399.99
+        },
+        {
+          "date": "2026-11-20",
+          "priceUsd": 1889.99
+        },
+        {
+          "date": "2026-12-02",
+          "priceUsd": 2279.99
+        }
+      ]
+    },
+    "dreame-a3-awd-pro-5000": {
+      "checked": "2026-12-05",
+      "points": [
+        {
+          "date": "2026-09-20",
+          "priceUsd": 3499.99
+        },
+        {
+          "date": "2026-10-16",
+          "priceUsd": 2999.99
+        },
+        {
+          "date": "2026-11-05",
+          "priceUsd": 2799.99
+        },
+        {
+          "date": "2026-11-20",
+          "priceUsd": 2449.99
+        },
+        {
+          "date": "2026-12-02",
+          "priceUsd": 2799.99
+        }
+      ]
+    },
+    "ecovacs-goat-a2000-lidar-pro": {
+      "checked": "2026-12-02",
+      "points": [
+        {
+          "date": "2026-09-30",
+          "priceUsd": 1452
+        },
+        {
+          "date": "2026-10-21",
+          "priceUsd": 1999.99
+        },
+        {
+          "date": "2026-11-20",
+          "priceUsd": 1329
+        },
+        {
+          "date": "2026-12-02",
+          "priceUsd": 1999.99
+        }
+      ]
+    },
+    "ecovacs-goat-a3000-lidar-pro": {
+      "checked": "2026-12-02",
+      "points": [
+        {
+          "date": "2026-08-26",
+          "priceUsd": 2499.99
+        },
+        {
+          "date": "2026-11-20",
+          "priceUsd": 1799
+        },
+        {
+          "date": "2026-12-02",
+          "priceUsd": 2499.99
+        }
+      ]
+    },
+    "ecovacs-goat-o1000-lidar-pro": {
+      "checked": "2026-12-02",
+      "points": [
+        {
+          "date": "2026-09-29",
+          "priceUsd": 1499.99
+        },
+        {
+          "date": "2026-11-20",
+          "priceUsd": 949
+        },
+        {
+          "date": "2026-12-02",
+          "priceUsd": 1499.99
+        }
+      ]
+    },
+    "ecovacs-goat-o1000-rtk": {
+      "checked": "2026-12-02",
+      "points": [
+        {
+          "date": "2026-10-10",
+          "priceUsd": 999.99
+        },
+        {
+          "date": "2026-11-20",
+          "priceUsd": 630
+        },
+        {
+          "date": "2026-12-02",
+          "priceUsd": 999.99
+        }
+      ]
+    },
+    "eufy-e15": {
+      "checked": "2026-10-22",
+      "points": [
+        {
+          "date": "2026-10-08",
+          "priceUsd": 1299.99
+        },
+        {
+          "date": "2026-10-10",
+          "priceUsd": 1799.99
+        }
+      ]
+    },
+    "eufy-e15-gen-2": {
+      "checked": "2026-10-22",
+      "points": [
+        {
+          "date": "2026-10-19",
+          "priceUsd": 1799.99
+        }
+      ]
+    },
+    "gardena-sileno-flex": {
+      "checked": "2026-11-15",
+      "points": [
+        {
+          "date": "2026-11-15",
+          "priceUsd": 599
+        }
+      ]
+    },
+    "husqvarna-automower-410-iq": {
+      "checked": "2026-12-06",
+      "points": [
+        {
+          "date": "2026-08-31",
+          "priceUsd": 2599.99
+        },
+        {
+          "date": "2026-11-17",
+          "priceUsd": 1999.99
+        },
+        {
+          "date": "2026-11-30",
+          "priceUsd": 2599.99
+        }
+      ]
+    },
+    "husqvarna-automower-420-iq": {
+      "checked": "2026-12-01",
+      "points": [
+        {
+          "date": "2026-10-20",
+          "priceUsd": 3299.99
+        },
+        {
+          "date": "2026-11-17",
+          "priceUsd": 2599.99
+        },
+        {
+          "date": "2026-11-30",
+          "priceUsd": 3299.99
+        }
+      ]
+    },
+    "husqvarna-automower-435-iq-awd": {
+      "checked": "2026-10-20",
+      "points": [
+        {
+          "date": "2026-09-01",
+          "priceUsd": 4799
+        },
+        {
+          "date": "2026-10-20",
+          "priceUsd": 4999.99
+        }
+      ]
+    },
+    "husqvarna-automower-435x-awd": {
+      "checked": "2026-10-20",
+      "points": [
+        {
+          "date": "2026-08-27",
+          "priceUsd": 2999.99
+        }
+      ]
+    },
+    "husqvarna-automower-440-iq": {
+      "checked": "2026-12-01",
+      "points": [
+        {
+          "date": "2026-08-30",
+          "priceUsd": 4299.99
+        },
+        {
+          "date": "2026-11-17",
+          "priceUsd": 3399.99
+        },
+        {
+          "date": "2026-11-30",
+          "priceUsd": 4299.99
+        }
+      ]
+    },
+    "kress-eyepilot-4x4-rtkn-kr282": {
+      "checked": "2026-10-22",
+      "points": [
+        {
+          "date": "2026-10-22",
+          "priceUsd": 2999.99
+        }
+      ]
+    },
+    "kress-eyepilot-4x4-rtkn-kr284": {
+      "checked": "2026-10-25",
+      "points": [
+        {
+          "date": "2026-10-25",
+          "priceUsd": 3599.99
+        }
+      ]
+    },
+    "kress-eyepilot-4x4-rtkn-kr286": {
+      "checked": "2026-10-26",
+      "points": [
+        {
+          "date": "2026-10-26",
+          "priceUsd": 4299.99
+        }
+      ]
+    },
+    "kress-eyepilot-rtkn-kr272": {
+      "checked": "2026-10-21",
+      "points": [
+        {
+          "date": "2026-10-21",
+          "priceUsd": 2499.99
+        }
+      ]
+    },
+    "kress-eyepilot-rtkn-kr276": {
+      "checked": "2026-11-07",
+      "points": [
+        {
+          "date": "2026-10-23",
+          "priceUsd": 3599.99
+        }
+      ]
+    },
+    "kress-rtkn-kr161": {
+      "checked": "2026-10-15",
+      "points": [
+        {
+          "date": "2026-10-05",
+          "priceUsd": 1499.99
+        },
+        {
+          "date": "2026-10-15",
+          "priceUsd": 1050.99
+        }
+      ]
+    },
+    "lymow-one-plus-10a": {
+      "checked": "2026-12-02",
+      "points": [
+        {
+          "date": "2026-10-03",
+          "priceUsd": 2799
+        },
+        {
+          "date": "2026-10-14",
+          "priceUsd": 3199
+        },
+        {
+          "date": "2026-10-21",
+          "priceUsd": 2599
+        },
+        {
+          "date": "2026-11-11",
+          "priceUsd": 2499
+        },
+        {
+          "date": "2026-12-02",
+          "priceUsd": 3199
+        }
+      ]
+    },
+    "lymow-one-plus-5a": {
+      "checked": "2026-12-02",
+      "points": [
+        {
+          "date": "2026-09-28",
+          "priceUsd": 2999
+        },
+        {
+          "date": "2026-10-03",
+          "priceUsd": 2499
+        },
+        {
+          "date": "2026-10-14",
+          "priceUsd": 2999
+        },
+        {
+          "date": "2026-10-21",
+          "priceUsd": 2499
+        },
+        {
+          "date": "2026-11-11",
+          "priceUsd": 2399
+        },
+        {
+          "date": "2026-12-02",
+          "priceUsd": 2999
+        }
+      ]
+    },
+    "mammotion-luba-2-awd-10000hx": {
+      "checked": "2026-11-27",
+      "points": [
+        {
+          "date": "2026-11-13",
+          "priceUsd": 4499
+        }
+      ]
+    },
+    "mammotion-luba-2-awd-3000hx": {
+      "checked": "2026-11-27",
+      "points": [
+        {
+          "date": "2026-11-17",
+          "priceUsd": 2599
+        }
+      ]
+    },
+    "mammotion-luba-3-awd-1500": {
+      "checked": "2026-11-20",
+      "points": [
+        {
+          "date": "2026-08-26",
+          "priceUsd": 2399
+        }
+      ]
+    },
+    "mammotion-luba-3-awd-3000": {
+      "checked": "2026-12-03",
+      "points": [
+        {
+          "date": "2026-09-21",
+          "priceUsd": 2109
+        },
+        {
+          "date": "2026-10-09",
+          "priceUsd": 2799
+        },
+        {
+          "date": "2026-11-11",
+          "priceUsd": 1999
+        },
+        {
+          "date": "2026-12-02",
+          "priceUsd": 2799
+        }
+      ]
+    },
+    "mammotion-luba-3-awd-5000": {
+      "checked": "2026-11-20",
+      "points": [
+        {
+          "date": "2026-09-22",
+          "priceUsd": 3299
+        }
+      ]
+    },
+    "mammotion-luba-mini-2-awd-1500h": {
+      "checked": "2026-12-05",
+      "points": [
+        {
+          "date": "2026-09-27",
+          "priceUsd": 1699
+        },
+        {
+          "date": "2026-10-09",
+          "priceUsd": 1799
+        },
+        {
+          "date": "2026-11-11",
+          "priceUsd": 1599
+        },
+        {
+          "date": "2026-12-02",
+          "priceUsd": 1699
+        }
+      ]
+    },
+    "mova-lidax-pro-800": {
+      "checked": "2026-12-02",
+      "points": [
+        {
+          "date": "2026-09-26",
+          "priceUsd": 999
+        },
+        {
+          "date": "2026-10-16",
+          "priceUsd": 899
+        },
+        {
+          "date": "2026-10-30",
+          "priceUsd": 949
+        },
+        {
+          "date": "2026-11-20",
+          "priceUsd": 764
+        },
+        {
+          "date": "2026-12-02",
+          "priceUsd": 1099
+        }
+      ]
+    },
+    "mova-lidax-ultra-1000": {
+      "checked": "2026-12-02",
+      "points": [
+        {
+          "date": "2026-09-23",
+          "priceUsd": 999
+        },
+        {
+          "date": "2026-09-25",
+          "priceUsd": 899
+        },
+        {
+          "date": "2026-10-16",
+          "priceUsd": 999
+        },
+        {
+          "date": "2026-10-30",
+          "priceUsd": 1049
+        },
+        {
+          "date": "2026-11-20",
+          "priceUsd": 853
+        },
+        {
+          "date": "2026-11-27",
+          "priceUsd": 799
+        },
+        {
+          "date": "2026-12-02",
+          "priceUsd": 1299
+        }
+      ]
+    },
+    "mova-lidax-ultra-2000": {
+      "checked": "2026-12-02",
+      "points": [
+        {
+          "date": "2026-09-24",
+          "priceUsd": 1349
+        },
+        {
+          "date": "2026-10-16",
+          "priceUsd": 1199
+        },
+        {
+          "date": "2026-11-13",
+          "priceUsd": 1099
+        },
+        {
+          "date": "2026-12-02",
+          "priceUsd": 1799
+        }
+      ]
+    },
+    "mova-lidax-ultra-3000-awd": {
+      "checked": "2026-12-02",
+      "points": [
+        {
+          "date": "2026-09-25",
+          "priceUsd": 2699
+        },
+        {
+          "date": "2026-10-16",
+          "priceUsd": 2399
+        },
+        {
+          "date": "2026-11-13",
+          "priceUsd": 2199
+        },
+        {
+          "date": "2026-12-02",
+          "priceUsd": 2999
+        }
+      ]
+    },
+    "roborock-rockneo-q1": {
+      "checked": "2026-10-27",
+      "points": [
+        {
+          "date": "2026-09-16",
+          "priceUsd": 1299
+        }
+      ]
+    },
+    "roboup-raccoon-2-se": {
+      "checked": "2026-11-05",
+      "points": [
+        {
+          "date": "2026-10-11",
+          "priceUsd": 579
+        },
+        {
+          "date": "2026-11-05",
+          "priceUsd": 521
+        }
+      ]
+    },
+    "roboup-tm01-t1200pro": {
+      "checked": "2026-10-30",
+      "points": [
+        {
+          "date": "2026-10-07",
+          "priceUsd": 799
+        }
+      ]
+    },
+    "segway-navimow-h210": {
+      "checked": "2026-10-16",
+      "points": [
+        {
+          "date": "2026-10-16",
+          "priceUsd": 1799
+        }
+      ]
+    },
+    "segway-navimow-h220": {
+      "checked": "2026-10-09",
+      "points": [
+        {
+          "date": "2026-10-09",
+          "priceUsd": 2199
+        }
+      ]
+    },
+    "segway-navimow-i105": {
+      "checked": "2026-11-27",
+      "points": [
+        {
+          "date": "2026-09-03",
+          "priceUsd": 669
+        },
+        {
+          "date": "2026-10-09",
+          "priceUsd": 799
+        },
+        {
+          "date": "2026-10-23",
+          "priceUsd": 669
+        },
+        {
+          "date": "2026-10-30",
+          "priceUsd": 799
+        }
+      ]
+    },
+    "segway-navimow-i110": {
+      "checked": "2026-11-20",
+      "points": [
+        {
+          "date": "2026-09-04",
+          "priceUsd": 1099
+        }
+      ]
+    },
+    "segway-navimow-i206-awd": {
+      "checked": "2026-11-20",
+      "points": [
+        {
+          "date": "2026-11-02",
+          "priceUsd": 999
+        },
+        {
+          "date": "2026-11-05",
+          "priceUsd": 899
+        },
+        {
+          "date": "2026-11-20",
+          "priceUsd": 849
+        }
+      ]
+    },
+    "segway-navimow-i210-awd": {
+      "checked": "2026-11-20",
+      "points": [
+        {
+          "date": "2026-10-02",
+          "priceUsd": 1299
+        },
+        {
+          "date": "2026-10-09",
+          "priceUsd": 1049
+        },
+        {
+          "date": "2026-10-17",
+          "priceUsd": 1299
+        },
+        {
+          "date": "2026-11-05",
+          "priceUsd": 1099
+        },
+        {
+          "date": "2026-11-20",
+          "priceUsd": 999
+        }
+      ]
+    },
+    "segway-navimow-i215-lidar": {
+      "checked": "2026-11-20",
+      "points": [
+        {
+          "date": "2026-10-01",
+          "priceUsd": 1599
+        },
+        {
+          "date": "2026-10-09",
+          "priceUsd": 1329
+        },
+        {
+          "date": "2026-10-17",
+          "priceUsd": 1599
+        },
+        {
+          "date": "2026-11-05",
+          "priceUsd": 1399
+        },
+        {
+          "date": "2026-11-20",
+          "priceUsd": 1329
+        }
+      ]
+    },
+    "segway-navimow-x330": {
+      "checked": "2026-10-17",
+      "points": [
+        {
+          "date": "2026-10-17",
+          "priceUsd": 2299
+        }
+      ]
+    },
+    "segway-navimow-x350": {
+      "checked": "2026-10-18",
+      "points": [
+        {
+          "date": "2026-10-18",
+          "priceUsd": 2799
+        }
+      ]
+    },
+    "segway-navimow-x390": {
+      "checked": "2026-10-09",
+      "points": [
+        {
+          "date": "2026-08-26",
+          "priceUsd": 4999
+        },
+        {
+          "date": "2026-10-09",
+          "priceUsd": 4499
+        }
+      ]
+    },
+    "segway-navimow-x430": {
+      "checked": "2026-09-27",
+      "points": [
+        {
+          "date": "2026-09-02",
+          "priceUsd": 2249
+        },
+        {
+          "date": "2026-09-27",
+          "priceUsd": 2499
+        }
+      ]
+    },
+    "sunseeker-s4": {
+      "checked": "2026-12-04",
+      "points": [
+        {
+          "date": "2026-10-13",
+          "priceUsd": 999.99
+        },
+        {
+          "date": "2026-10-17",
+          "priceUsd": 1279.99
+        },
+        {
+          "date": "2026-11-15",
+          "priceUsd": 999.99
+        },
+        {
+          "date": "2026-12-03",
+          "priceUsd": 1299.99
+        },
+        {
+          "date": "2026-12-04",
+          "priceUsd": 1799.99
+        }
+      ]
+    },
+    "sunseeker-v3": {
+      "checked": "2026-12-05",
+      "points": [
+        {
+          "date": "2026-10-15",
+          "priceUsd": 799.99
+        },
+        {
+          "date": "2026-12-05",
+          "priceUsd": 999.99
+        }
+      ]
+    },
+    "sunseeker-x5": {
+      "checked": "2026-12-05",
+      "points": [
+        {
+          "date": "2026-10-12",
+          "priceUsd": 1399.99
+        },
+        {
+          "date": "2026-10-17",
+          "priceUsd": 1499.99
+        },
+        {
+          "date": "2026-11-15",
+          "priceUsd": 1399.99
+        },
+        {
+          "date": "2026-12-05",
+          "priceUsd": 1999.99
+        }
+      ]
+    },
+    "sunseeker-x7-gen-2": {
+      "checked": "2026-10-20",
+      "points": [
+        {
+          "date": "2026-10-04",
+          "priceUsd": 2599
+        },
+        {
+          "date": "2026-10-20",
+          "priceUsd": 2499
+        }
+      ]
+    },
+    "sunseeker-x7-plus-gen-2": {
+      "checked": "2026-10-20",
+      "points": [
+        {
+          "date": "2026-10-14",
+          "priceUsd": 3299
+        },
+        {
+          "date": "2026-10-20",
+          "priceUsd": 2999
+        }
+      ]
+    },
+    "worx-landroid-l-wr155": {
+      "checked": "2026-10-26",
+      "points": [
+        {
+          "date": "2026-08-28",
+          "priceUsd": 699
+        }
+      ]
+    },
+    "worx-landroid-m-wr147": {
+      "checked": "2026-10-27",
+      "points": [
+        {
+          "date": "2026-09-05",
+          "priceUsd": 1199
+        }
+      ]
+    },
+    "worx-landroid-s-wr165": {
+      "checked": "2026-10-27",
+      "points": [
+        {
+          "date": "2026-09-06",
+          "priceUsd": 999
+        }
+      ]
+    },
+    "worx-landroid-vision-cloud-4wd-wr341": {
+      "checked": "2026-10-28",
+      "points": [
+        {
+          "date": "2026-10-28",
+          "priceUsd": 1999.99
+        }
+      ]
+    },
+    "worx-landroid-vision-cloud-4wd-wr342": {
+      "checked": "2026-10-27",
+      "points": [
+        {
+          "date": "2026-10-27",
+          "priceUsd": 2299.99
+        }
+      ]
+    },
+    "worx-landroid-vision-cloud-4wd-wr344": {
+      "checked": "2026-10-26",
+      "points": [
+        {
+          "date": "2026-10-06",
+          "priceUsd": 2999.99
+        }
+      ]
+    },
+    "worx-landroid-vision-cloud-4wd-wr346": {
+      "checked": "2026-10-29",
+      "points": [
+        {
+          "date": "2026-10-29",
+          "priceUsd": 3699.99
+        }
+      ]
+    },
+    "worx-landroid-vision-cloud-wr310": {
+      "checked": "2026-10-26",
+      "points": [
+        {
+          "date": "2026-08-26",
+          "priceUsd": 1799
+        },
+        {
+          "date": "2026-10-06",
+          "priceUsd": 1199.99
+        }
+      ]
+    },
+    "yarbo-lawn-mower-pro": {
+      "checked": "2026-12-05",
+      "points": [
+        {
+          "date": "2026-09-08",
+          "priceUsd": 5499
+        },
+        {
+          "date": "2026-10-21",
+          "priceUsd": 5999
+        },
+        {
+          "date": "2026-10-23",
+          "priceUsd": 5399
+        },
+        {
+          "date": "2026-11-04",
+          "priceUsd": 5999
+        },
+        {
+          "date": "2026-11-20",
+          "priceUsd": 4899
+        },
+        {
+          "date": "2026-12-02",
+          "priceUsd": 5099
+        }
+      ]
+    },
+    "yarbo-y40p-lawn-mower-pro": {
+      "checked": "2026-12-05",
+      "points": [
+        {
+          "date": "2026-11-03",
+          "priceUsd": 7099
+        },
+        {
+          "date": "2026-11-04",
+          "priceUsd": 7599
+        },
+        {
+          "date": "2026-11-20",
+          "priceUsd": 5999
+        },
+        {
+          "date": "2026-12-02",
+          "priceUsd": 6499
+        }
+      ]
+    }
+  }
+}

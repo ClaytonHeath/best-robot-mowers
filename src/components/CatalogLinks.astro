@@ -9,6 +9,7 @@ const { variant } = Astro.props;
 
 const links = [
   { href: withBase(), label: "Catalog", footer: "All mowers" },
+  { href: withBase("deals"), label: "Deals", footer: "Deals" },
   { href: withBase("wire-free"), label: "Wire-free", footer: "Wire-free" },
   { href: withBase("best-robot-mower-for-hills"), label: "Hills", footer: "Hills" },
   { href: withBase("best-robot-mower-for-1-acre"), label: "1 acre", footer: "1 acre" },
@@ -30,8 +31,8 @@ const visible = variant === "siblings" ? links.filter((link) => !isCurrent(link.
   variant === "header" && (
     <nav class="nav" aria-label="Primary">
       {/*
-        Room for later tools. Append Deals, Finder, and Guides as further
-        anchors in this list when those pages exist. Do not link them before the routes ship.
+        Room for later tools. Append Finder and Guides as further anchors
+        when those pages exist. Do not link them before the routes ship.
       */}
       {visible.map((link) => (
         <a href={link.href} aria-current={isCurrent(link.href) ? "page" : undefined}>
