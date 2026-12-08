@@ -1,6 +1,7 @@
 ---
 import { getCollection } from "astro:content";
 import CatalogLinks from "../components/CatalogLinks.astro";
+import FinderEntry from "../components/FinderEntry.astro";
 import ListingCard from "../components/ListingCard.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { faqsForWireFreeHub } from "../lib/hubFaq";
@@ -43,8 +44,12 @@ const description =
     <header class="page-hero">
       <h1>Wire-free robot mowers.</h1>
       <p class="lede">
-        No buried boundary wire. On this site, wire-free means the machine is sold to hold a work area with RTK, vision, LiDAR, or a mix of those — not a loop of wire in the ground. You still place a charging station. Most kits still need sky for GNSS, or cameras and LiDAR that can see. The install you skip is trenching a boundary.
+        No buried boundary wire. On this site, wire-free means the machine is sold to hold a work area with RTK, vision, LiDAR, or a mix of those — not a loop of wire in the ground. You still place a charging station. Most kits still need sky for GNSS, or cameras and LiDAR that can see.         The install you skip is trenching a boundary.
       </p>
+      <FinderEntry
+        href={`${withBase("finder")}?wire=1`}
+        detail="Starts with wire-free only. Add your lawn size, slope, and budget."
+      />
       <div class="hub-copy">
         <p>
           This list is for yards where a buried loop is a poor fit: rentals, beds and trees that change, or no appetite for a trench. It is not the automatic pick for every lawn. A simple, open rectangle can still be a better match for a boundary-wire machine.

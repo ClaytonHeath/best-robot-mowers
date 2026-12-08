@@ -15,7 +15,7 @@
 
     .deal-badge   current-deal chip on the photo, when the price is below its recorded high
     .price-spark  price-history step chart; the listing page adds the dated table
-    header nav    Deals is live. Finder and Guides are still later anchors
+    header nav    Deals and Finder are live. Guides are still a later anchor
 */
 
 @font-face {
@@ -1403,5 +1403,338 @@ article.hub-copy {
   .deal-list > li {
     grid-template-columns: 1fr;
     gap: 0.2rem;
+  }
+}
+
+.finder-entry {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.8rem;
+  margin: 0.9rem 0 0;
+  padding: 0.45rem 0 0.55rem 0.75rem;
+  border-left: 6px solid var(--stake);
+}
+
+.finder-entry a {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.45rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  text-decoration: none;
+  line-height: 0.9;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.finder-entry span {
+  color: var(--husk);
+}
+
+.finder-form {
+  display: grid;
+  gap: 1.15rem 1.5rem;
+  padding: 1.05rem 0 1.1rem;
+  border-bottom: 1px solid var(--ink);
+}
+
+.finder-form fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+
+.finder-form legend {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.82rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--husk);
+  padding: 0;
+  margin-bottom: 0.4rem;
+}
+
+.finder-form label.chip {
+  position: relative;
+  cursor: pointer;
+}
+
+.finder-form .chip:has(input:checked) {
+  background: var(--stake);
+  color: var(--ink);
+}
+
+.finder-form .chip:has(:focus-visible) {
+  outline: 2px solid var(--stake);
+  outline-offset: 3px;
+}
+
+.finder-form .chip input:focus-visible {
+  outline: none;
+}
+
+.finder-form .chip-row {
+  margin-bottom: 0.45rem;
+}
+
+.chip-note {
+  font-weight: 650;
+}
+
+a.chip {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  color: var(--ink);
+}
+
+a.chip:hover {
+  color: var(--ink);
+}
+
+.finder-size {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.65rem;
+  margin-top: 0.15rem;
+}
+
+.finder-size label,
+#lawn-suffix {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 0.95rem;
+}
+
+#lawn-suffix {
+  color: var(--husk);
+}
+
+.finder-form input[type="number"] {
+  width: 8.5rem;
+  border: 1px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+  min-height: 44px;
+  padding: 0.3rem 0.55rem;
+  font-family: var(--font-display);
+  font-weight: 750;
+  font-size: 1.35rem;
+}
+
+.finder-readout {
+  margin: 0 0 0.2rem;
+}
+
+.finder-readout output {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 2rem;
+  line-height: 0.9;
+}
+
+.finder-range {
+  width: 100%;
+  height: 44px;
+  margin: 0.15rem 0 0.35rem;
+  accent-color: var(--ink);
+}
+
+.finder-checks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 1.25rem;
+  margin-bottom: 0.45rem;
+}
+
+.finder-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  cursor: pointer;
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.finder-check input {
+  width: 1.15rem;
+  height: 1.15rem;
+  accent-color: var(--mower);
+}
+
+.finder-help,
+.finder-method,
+.finder-status {
+  margin: 0.45rem 0 0;
+  max-width: 46rem;
+}
+
+.finder-method {
+  margin-top: 1rem;
+}
+
+.finder-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+}
+
+.finder-share {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.75rem;
+  margin: 0.85rem 0 0;
+}
+
+.finder-share label,
+.finder-share button {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.finder-share label {
+  font-size: 0.82rem;
+  color: var(--husk);
+}
+
+.finder-share input {
+  flex: 1 1 16rem;
+  min-height: 44px;
+  border: 1px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+  padding: 0.35rem 0.55rem;
+  font: inherit;
+}
+
+.finder-share button {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  color: var(--mower);
+  min-height: 44px;
+  padding: 0.4rem 0;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.finder h2,
+.finder-empty h2 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  line-height: 0.9;
+  margin: 1.15rem 0 0.4rem;
+}
+
+.finder h3 {
+  font-family: var(--font-display);
+  font-weight: 750;
+  font-size: 1.55rem;
+  line-height: 0.95;
+  margin: 0 0 0.25rem;
+}
+
+.finder-count {
+  color: var(--husk);
+  font-size: 0.72em;
+  letter-spacing: 0.04em;
+}
+
+.finder-empty {
+  border: 1px solid var(--ink);
+  padding: 0.85rem 1rem 0.35rem;
+  margin-top: 0.85rem;
+}
+
+.finder-empty h2 {
+  margin-top: 0;
+}
+
+.finder-empty p {
+  max-width: 40rem;
+}
+
+.why-fit {
+  margin: 0.1rem 0 0;
+}
+
+.why-label {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--husk);
+  margin-bottom: 0.12rem;
+}
+
+.finder-browse-toggle {
+  margin: 0.35rem 0 0;
+}
+
+#finder-show-browse {
+  appearance: none;
+  background: transparent;
+  border: 1px solid var(--ink);
+  color: var(--ink);
+  min-height: 44px;
+  padding: 0.4rem 0.75rem;
+  font-family: var(--font-display);
+  font-weight: 750;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+#finder-show-browse:hover {
+  background: var(--stake);
+}
+
+.finder-band-nav {
+  margin: 0.75rem 0 0.2rem;
+}
+
+.finder-band {
+  padding-top: 1.15rem;
+  scroll-margin-top: 5.5rem;
+}
+
+#finder-output,
+#finder-browse {
+  scroll-margin-top: 5.5rem;
+}
+
+html.finder-ranked #finder-browse {
+  display: none;
+}
+
+.finder {
+  padding-bottom: 2.5rem;
+}
+
+@media (min-width: 980px) {
+  .finder-form {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .finder-span {
+    grid-column: 1 / -1;
   }
 }

@@ -99,6 +99,10 @@ export default defineConfig({
           out.lastmod = dealsLastmod();
           return out;
         }
+        if (pathname === "/finder/") {
+          out.lastmod = isoFromFile("src/pages/finder.astro");
+          return out;
+        }
         if (pathname === "/wire-free/") {
           out.lastmod = isoFromFile("src/pages/wire-free.astro");
           return out;

@@ -1,6 +1,7 @@
 ---
 import type { CollectionEntry } from "astro:content";
 import CatalogLinks from "./CatalogLinks.astro";
+import FinderEntry from "./FinderEntry.astro";
 import ListingCard from "./ListingCard.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import {
@@ -17,6 +18,7 @@ interface Props {
   listLabel: string;
   emptyMessage?: string;
   extraJsonLd?: Record<string, unknown>[];
+  finder?: { href: string; title?: string; detail: string };
 }
 
 const {
@@ -27,6 +29,7 @@ const {
   listLabel,
   emptyMessage = "No published mowers match this hub yet.",
   extraJsonLd = [],
+  finder,
 } = Astro.props;
 ---
 
@@ -49,6 +52,7 @@ const {
   <div class="wrap">
     <header class="page-hero">
       <h1>{title}</h1>
+      {finder && <FinderEntry href={finder.href} title={finder.title} detail={finder.detail} />}
       <CatalogLinks variant="siblings" />
       <p class="note"><a href="#hub-listings">Published listings ↓</a></p>
     </header>

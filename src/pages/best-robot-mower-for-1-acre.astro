@@ -4,7 +4,7 @@ import ListingCard from "../components/ListingCard.astro";
 import HubLayout from "../components/HubLayout.astro";
 import { faqsForAcreHub } from "../lib/hubFaq";
 import { listingsForAcreNearMiss, listingsForAcrePlus } from "../lib/hubs";
-import { faqPageJsonLd } from "../lib/site";
+import { faqPageJsonLd, withBase } from "../lib/site";
 
 const hub = await getEntry("hubs", "best-robot-mower-for-1-acre");
 if (!hub || hub.data.status !== "published") {
@@ -27,6 +27,10 @@ const faqs = faqsForAcreHub(published);
   listLabel="1-acre and near-miss mower listings"
   emptyMessage="No published mowers with about 1 acre of published coverage yet."
   extraJsonLd={[faqPageJsonLd(faqs)]}
+  finder={{
+    href: `${withBase("finder")}?acres=1&unit=acres`,
+    detail: "Starts at a 1 acre lawn. Add slope and budget.",
+  }}
 >
   <Content />
   <section id="faq" aria-labelledby="faq-heading">
