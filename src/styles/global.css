@@ -253,7 +253,7 @@ input {
 .home-hero {
   display: grid;
   gap: 1.15rem;
-  padding: 1.35rem 0 1.15rem;
+  padding: 1.6rem 0 1.15rem;
   border-bottom: 1px solid var(--ink);
 }
 
@@ -266,7 +266,7 @@ input {
 }
 
 .page-hero {
-  padding: 1.35rem 0 1.1rem;
+  padding: 1.6rem 0 1.15rem;
   border-bottom: 1px solid var(--ink);
 }
 
@@ -291,17 +291,6 @@ input {
 .about h1 {
   font-size: clamp(2.5rem, 6vw, 4.4rem);
   max-width: 16ch;
-}
-
-.kicker {
-  display: block;
-  margin: 0 0 0.45rem;
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 0.95rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--mower);
 }
 
 .lede {
@@ -986,7 +975,7 @@ article.hub-copy {
 
 .related h2 {
   font-size: clamp(1.8rem, 3vw, 2.3rem);
-  margin: 0.2rem 0 1rem;
+  margin: 0.85rem 0 1rem;
 }
 
 .related-grid {
@@ -1184,7 +1173,7 @@ article.hub-copy {
 }
 
 .about {
-  padding: 1.4rem 0 3rem;
+  padding: 1.6rem 0 3rem;
   max-width: var(--reading);
 }
 

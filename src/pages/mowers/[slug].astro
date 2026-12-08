@@ -18,7 +18,6 @@ import { assertLargerYardPeers, faqsForListing } from "../../lib/listingFaq";
 import { pickRelatedListings } from "../../lib/related";
 import {
   faqPageJsonLd,
-  formatAcres,
   formatPrice,
   formatUpdated,
   isPresentUrl,
@@ -87,9 +86,6 @@ if (faqs.length > 0) jsonLd.push(faqPageJsonLd(faqs));
         <span class="deal-badge" hidden></span>
       </ProductPhoto>
       <div class="listing-intro">
-        <p class="kicker">
-          {d.brand} · {formatAcres(d.coverageAcres)} · {d.wireFree ? "Wire-free" : "Boundary wire"}
-        </p>
         <h1>{d.title}</h1>
         <p class="lede">{d.verdict}</p>
         <dl class="spec-strip">
