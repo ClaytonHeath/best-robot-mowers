@@ -267,6 +267,81 @@ export function collectionPageJsonLd(input: {
   };
 }
 
+export function articleJsonLd(input: {
+  title: string;
+  description: string;
+  path: string;
+  date: Date;
+}): Record<string, unknown> {
+  const url = absoluteUrl(input.path);
+  const iso = input.date.toISOString();
+  const publisher = {
+    "@type": "Organization",
+    name: SITE_NAME,
+    url: absoluteUrl(),
+  };
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: input.title,
+    description: input.description,
+    datePublished: iso,
+    dateModified: iso,
+    mainEntityOfPage: url,
+    url,
+    author: publisher,
+    publisher,
+    isPartOf: {
+      "@type": "WebSite",
+      name: SITE_NAME,
+      url: absoluteUrl(),
+    },
+  };
+}
+
+export function guideBreadcrumbJsonLd(name: string, slug: string): Record<string, unknown> {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: absoluteUrl() },
+      { "@type": "ListItem", position: 2, name: "Guides", item: absoluteUrl("guides") },
+      { "@type": "ListItem", position: 3, name, item: absoluteUrl(`guides/${slug}`) },
+    ],
+  };
+}
+
+export function guidesIndexJsonLd(input: {
+  name: string;
+  description: string;
+  guides: { title: string; slug: string }[];
+}): Record<string, unknown> {
+  const url = absoluteUrl("guides");
+  return {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: input.name,
+    description: input.description,
+    url,
+    isPartOf: {
+      "@type": "WebSite",
+      name: SITE_NAME,
+      url: absoluteUrl(),
+    },
+    mainEntity: {
+      "@type": "ItemList",
+      name: input.name,
+      numberOfItems: input.guides.length,
+      itemListElement: input.guides.map((guide, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: guide.title,
+        url: absoluteUrl(`guides/${guide.slug}`),
+      })),
+    },
+  };
+}
+
 export function pageBreadcrumbJsonLd(name: string, path: string): Record<string, unknown> {
   return {
     "@context": "https://schema.org",

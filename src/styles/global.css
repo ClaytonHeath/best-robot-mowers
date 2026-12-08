@@ -15,7 +15,7 @@
 
     .deal-badge   current-deal chip on the photo, when the price is below its recorded high
     .price-spark  price-history step chart; the listing page adds the dated table
-    header nav    Deals and Finder are live. Guides are still a later anchor
+    header nav    Deals, Finder, and Guides are live anchors
 */
 
 @font-face {
@@ -340,6 +340,58 @@ input {
   font-size: 0.92rem;
   color: var(--husk);
   text-align: right;
+}
+
+.guide-directory {
+  display: flex;
+  flex-direction: column;
+  max-width: var(--reading);
+  margin: 1.15rem 0 0;
+  border-top: 1px solid var(--ink);
+}
+
+.guide-directory a {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--rule);
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.guide-directory a:hover .guide-index-label {
+  color: var(--mower);
+}
+
+.guide-directory .guide-index-label {
+  font-size: clamp(1.6rem, 3vw, 2rem);
+}
+
+.guide-entry-copy {
+  color: var(--husk);
+  font-size: 1.02rem;
+  max-width: 38rem;
+}
+
+.guide {
+  padding-bottom: 2.75rem;
+}
+
+.guide .page-hero .note {
+  margin-top: 0.75rem;
+}
+
+.source-list {
+  list-style: none;
+  margin: 0.4rem 0 0;
+  padding: 0;
+}
+
+.source-list li {
+  padding: 0.45rem 0;
+  border-bottom: 1px solid var(--rule);
 }
 
 .sibling-nav {

@@ -26,6 +26,7 @@ const STATIC_PAGES = new Map([
   ["src/pages/about.astro", "/about/"],
   ["src/pages/deals.astro", "/deals/"],
   ["src/pages/finder.astro", "/finder/"],
+  ["src/pages/guides/index.astro", "/guides/"],
   ["src/pages/wire-free.astro", "/wire-free/"],
   ["src/pages/best-robotic-lawn-mowers-2026.astro", "/best-robotic-lawn-mowers-2026/"],
   ["src/pages/best-robot-mower-for-hills.astro", "/best-robot-mower-for-hills/"],
@@ -108,6 +109,29 @@ function frontmatterField(raw, key) {
   return value ? unquote(value) : undefined;
 }
 
+function guideUrlsFromDisk() {
+  const dir = join(ROOT, "src/content/guides");
+  if (!existsSync(dir)) return [];
+  const urls = [];
+  for (const name of readdirSync(dir)) {
+    if (!name.endsWith(".md")) continue;
+    const url = guideUrlFromFile(`src/content/guides/${name}`);
+    if (url) urls.push(url);
+  }
+  return urls;
+}
+
+function guideUrlFromFile(relPath) {
+  const name = relPath.split("/").pop() ?? "";
+  const fromName = name.replace(/\.md$/i, "");
+  const abs = join(ROOT, relPath);
+  if (!existsSync(abs)) return canonical(`/guides/${fromName}`);
+  const raw = readFileSync(abs, "utf8");
+  const slug = frontmatterField(raw, "slug") || fromName;
+  if (frontmatterField(raw, "status") === "draft") return null;
+  return canonical(`/guides/${slug}`);
+}
+
 function listingUrlFromFile(relPath) {
   const name = relPath.split("/").pop() ?? "";
   const fromName = name.replace(/\.md$/i, "");
@@ -135,6 +159,15 @@ function urlsFromChangedFiles(files) {
     }
     if (rel.startsWith("src/content/listings/") && rel.endsWith(".md")) {
       const url = listingUrlFromFile(rel);
+      if (url) urls.add(url);
+      continue;
+    }
+    if (rel === "src/pages/guides/[slug].astro") {
+      for (const url of guideUrlsFromDisk()) urls.add(url);
+      continue;
+    }
+    if (rel.startsWith("src/content/guides/") && rel.endsWith(".md")) {
+      const url = guideUrlFromFile(rel);
       if (url) urls.add(url);
       continue;
     }

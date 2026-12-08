@@ -1,0 +1,58 @@
+---
+import { getCollection } from "astro:content";
+import CatalogLinks from "../../components/CatalogLinks.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { guidesIndexJsonLd, pageBreadcrumbJsonLd, shareImageSrc, withBase } from "../../lib/site";
+
+const guides = (await getCollection("guides", ({ data }) => data.status === "published")).sort(
+  (a, b) => a.data.order - b.data.order,
+);
+
+const pageTitle = "Ownership guides";
+const description =
+  "Setup, winter storage, blades, RTK signal, and slopes for a robot mower you already own. Figures come from the manuals.";
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={description}
+  canonicalPath="guides"
+  ogImage={shareImageSrc()}
+  jsonLd={[
+    guidesIndexJsonLd({
+      name: pageTitle,
+      description,
+      guides: guides.map((guide) => guide.data),
+    }),
+    pageBreadcrumbJsonLd(pageTitle, "guides"),
+  ]}
+>
+  <div class="wrap guide">
+    <header class="page-hero">
+      <h1>Ownership guides.</h1>
+      <p class="lede">
+        Notes for a robot mower that is already in the yard. Each page stays on the machine: where the antenna goes, how the battery is stored, when the blades come off, what a lost RTK fix means, and how to read a slope rating.
+      </p>
+      <div class="hub-copy">
+        <p>
+          The <a href={withBase("best-robotic-lawn-mowers-2026")}>yard guide</a> sorts the catalog by coverage. These pages do not repeat that list. A concrete interval, temperature, charge level, or angle is here only when a manufacturer manual or support page states it. Where brands disagree, the page names them. Where a figure is not published, the page says so.
+        </p>
+        <p>
+          Shopping still starts on the <a href={withBase("finder")}>finder</a>, the <a href={withBase("wire-free")}>wire-free</a> list, the <a href={withBase("best-robot-mower-for-hills")}>hills</a> hub, and <a href={withBase("deals")}>deals</a>.
+        </p>
+      </div>
+      <CatalogLinks variant="siblings" />
+    </header>
+
+    <nav class="guide-directory" aria-label="Ownership guides">
+      {
+        guides.map((guide) => (
+          <a href={withBase(`guides/${guide.data.slug}`)}>
+            <span class="guide-index-label">{guide.data.title}</span>
+            <span class="guide-entry-copy">{guide.data.description}</span>
+          </a>
+        ))
+      }
+    </nav>
+  </div>
+</BaseLayout>
