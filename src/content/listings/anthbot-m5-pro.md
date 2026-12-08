@@ -14,7 +14,7 @@ navigation:
   - vision
 wireFree: true
 whoItsFor: Small wire-free yards up to Anthbot's published 500 m² (1/8 acre) with trees, walls or fences that can break an RTK fix, where the owner wants 360° LiDAR + NetRTK + AI vision, a 65 cm (25.6 in) narrowest passage and a 45% slope limit. Not for lawns past 500 m², which is the M9 Pro's job.
-verdict: At $1,099 (1 Nov 2026) the M5 Pro puts LiDAR, RTK/NetRTK and vision on a 1/8-acre mower with a 7.9 in disc and a 45% slope limit. The catch is price per square metre. The M9 Pro doubles the rated area for $100 more, the M5 LiDAR covers the same 500 m² for $759 (11 Nov 2026), and Anthbot publishes no weight or battery figures.
+verdict: At $1,099 (1 Nov 2026) the M5 Pro puts LiDAR, RTK/NetRTK and vision on a 1/8-acre mower with a 7.9 in disc and a 45% slope limit. The catch is price per square metre. The M9 Pro doubles the rated area for $300 more ($1,399 on 8 Dec 2026), the M5 LiDAR covers the same 500 m² for $759 (11 Nov 2026), and Anthbot publishes no weight or battery figures.
 cardSummary: "LiDAR, RTK, and vision for an eighth acre where RTK alone drops out. The catch is that 500 square meter ceiling and a 45% slope."
 affiliateUrl: ""
 officialUrl: https://anthbot.com/products/m5-pro-robot-lawn-mower
