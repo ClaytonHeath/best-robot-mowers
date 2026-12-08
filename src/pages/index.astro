@@ -3,6 +3,7 @@ import { getCollection } from "astro:content";
 import ListingCard from "../components/ListingCard.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { listingsForAcrePlus, listingsForHills } from "../lib/hubs";
+import { dealFor } from "../lib/priceHistory";
 import {
   COVERAGE_BANDS,
   NAV_LABELS,
@@ -20,6 +21,7 @@ const listings = (await getCollection("listings", ({ data }) => data.status === 
 
 const navTypes = ["lidar", "rtk", "vision", "boundary-wire"] as const;
 const wireFreeCount = listings.filter((listing) => listing.data.wireFree).length;
+const dealCount = listings.filter((listing) => dealFor(listing.data.slug, listing.data.priceUsd)).length;
 const hillCount = listingsForHills(listings).length;
 const acreCount = listingsForAcrePlus(listings).length;
 ---
@@ -39,6 +41,10 @@ const acreCount = listingsForAcrePlus(listings).length;
         </p>
       </div>
       <nav class="guide-index" aria-label="Guides">
+        <a href={withBase("deals")}>
+          <span class="guide-index-label">Deals</span>
+          <span class="guide-index-hint">{dealCount} below their high</span>
+        </a>
         <a href={withBase("wire-free")}>
           <span class="guide-index-label">Wire-free</span>
           <span class="guide-index-hint">{wireFreeCount} listings</span>

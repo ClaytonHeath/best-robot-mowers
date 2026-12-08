@@ -39,7 +39,11 @@ Production publishes from `main` via GitHub Actions → GitHub Pages (`.github/w
 
 If you prefer Railpack’s built-in static file server instead of `serve`, set the service variable `RAILPACK_STATIC_FILE_ROOT=dist` (and `RAILPACK_NODE_VERSION=22`).
 
-PR CI (`.github/workflows/build.yml`) runs `npm run check:photos` then `npm run build` on every pull request. Published listings without `/mowers/{slug}.webp` fail the PR.
+PR CI (`.github/workflows/build.yml`) runs `npm run check:photos` then `npm run build` on every pull request and uploads a `site-preview` artifact. Published listings without `/mowers/{slug}.webp` fail the PR. Both the PR build and the Pages deploy check out the repo with `fetch-depth: 0`.
+
+## Price history
+
+`npm run build` starts with `node scripts/build-price-history.mjs`. That script walks the git history of each file in `src/content/listings/` and writes `src/data/price-history.json`: one point each time `priceUsd` changes (and a stock field, if a listing ever has `stock`, `stockStatus`, `availability`, or `inStock`). The date is the `updated` value on that commit, or the commit’s calendar date when `updated` is missing. The committed JSON is the fallback when a checkout is shallow. Do not hand-edit it, and do not put sale end dates in it. `/deals/` and the listing-page chart read this file. Listing prices themselves stay in the Markdown frontmatter.
 
 ## IndexNow
 
@@ -136,7 +140,10 @@ src/pages/best-robot-mower-for-1-acre.astro    # published coverage 1 acre+ and 
 src/content/hubs/*.md          # hub copy (title/description/body)
 src/lib/hubs.ts                # hub filters (yard-fit bands, hills, 1 acre+)
 src/pages/mowers/[slug].astro  # listing pages
+src/pages/deals.astro          # prices below each model's recorded high
 src/pages/about.astro          # methodology
+src/data/price-history.json    # generated price series (git history of listings)
+scripts/build-price-history.mjs
 src/lib/site.ts                # branding, formatting, paths
 public/mowers/                 # official product stills
 scripts/check-listing-photos.mjs  # published listings must have a still

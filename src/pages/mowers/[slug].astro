@@ -1,5 +1,7 @@
 ---
 import { getCollection, render } from "astro:content";
+import DealBadge from "../../components/DealBadge.astro";
+import PriceSpark from "../../components/PriceSpark.astro";
 import ProductPhoto from "../../components/ProductPhoto.astro";
 import RelatedListings from "../../components/RelatedListings.astro";
 import SpecTable from "../../components/SpecTable.astro";
@@ -15,6 +17,7 @@ import {
   x430Comparison,
 } from "../../lib/listingCompare";
 import { assertLargerYardPeers, faqsForListing } from "../../lib/listingFaq";
+import { dealFor, historyFor } from "../../lib/priceHistory";
 import { pickRelatedListings } from "../../lib/related";
 import {
   faqPageJsonLd,
@@ -67,6 +70,8 @@ const comparison =
                 ? x430Comparison(published)
                 : null;
 if (d.slug === "yarbo-lawn-mower-pro") assertLargerYardPeers(published);
+const deal = dealFor(d.slug, d.priceUsd);
+const pricePoints = historyFor(d.slug)?.points ?? [];
 const jsonLd = [productJsonLd(d), listingBreadcrumbJsonLd(d)];
 if (faqs.length > 0) jsonLd.push(faqPageJsonLd(faqs));
 ---
@@ -83,7 +88,7 @@ if (faqs.length > 0) jsonLd.push(faqPageJsonLd(faqs));
     <header class="listing-hero">
       <ProductPhoto src={photo} alt={d.title} eager>
         <span class="price-stamp">{formatPrice(d.priceUsd)}</span>
-        <span class="deal-badge" hidden></span>
+        <DealBadge deal={deal} />
       </ProductPhoto>
       <div class="listing-intro">
         <h1>{d.title}</h1>
@@ -98,7 +103,7 @@ if (faqs.length > 0) jsonLd.push(faqPageJsonLd(faqs));
             ))
           }
         </dl>
-        <div class="price-spark" hidden></div>
+        <PriceSpark slug={d.slug} title={d.title} points={pricePoints} variant="listing" />
         <div class="cta">
           {
             hasAffiliate && (

@@ -1,0 +1,92 @@
+---
+import {
+  formatIsoDate,
+  historyFor,
+  signedPrice,
+  sparkGeometry,
+  sparkSummary,
+  type PricePoint,
+} from "../lib/priceHistory";
+import { formatPrice } from "../lib/site";
+
+interface Props {
+  slug: string;
+  title: string;
+  points: PricePoint[];
+  variant: "card" | "listing";
+}
+
+const { slug, title, points, variant } = Astro.props;
+const summary = sparkSummary(title, points);
+const showChart = points.length >= 2;
+const geometry = showChart
+  ? sparkGeometry(
+      points.map((point) => point.priceUsd),
+      variant === "card" ? 160 : 640,
+      variant === "card" ? 36 : 88,
+    )
+  : null;
+const rows = [...points].reverse();
+const checked = historyFor(slug)?.checked;
+const hasStock = points.some((point) => point.stock);
+const titleId = `spark-${slug}`;
+---
+
+{
+  points.length > 0 && (variant === "listing" || showChart) && (
+    <div class="price-spark" id={variant === "listing" ? "price-history" : undefined}>
+      {variant === "card" && <p class="visually-hidden">{summary}</p>}
+      {geometry && (
+        <svg
+          class="spark"
+          viewBox={geometry.viewBox}
+          role="img"
+          aria-labelledby={titleId}
+          preserveAspectRatio={variant === "card" ? "none" : "xMidYMid meet"}
+        >
+          <title id={titleId}>{summary}</title>
+          <polyline points={geometry.points} />
+          <circle cx={geometry.lastX} cy={geometry.lastY} r={variant === "card" ? 2.4 : 4} />
+        </svg>
+      )}
+      {variant === "listing" && (
+        <>
+          <p class="price-history-note">
+            {
+              `${points.length < 2 ? summary : "Step chart of the prices saved on this listing."}${
+                checked ? ` As of ${formatIsoDate(checked)}.` : ""
+              } Sales here are rolling. This page does not give them an end date.`
+            }
+          </p>
+          <div class="price-table-scroll">
+            <table class="price-table">
+              <caption>Recorded price changes for {title}. The first row is the latest.</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Date</th>
+                  <th scope="col">Price</th>
+                  <th scope="col">Change</th>
+                  {hasStock && <th scope="col">Stock</th>}
+                </tr>
+              </thead>
+              <tbody>
+                {rows.map((point, index) => {
+                  const older = rows[index + 1];
+                  const delta = older ? Math.round((point.priceUsd - older.priceUsd) * 100) / 100 : undefined;
+                  return (
+                    <tr>
+                      <td>{formatIsoDate(point.date)}</td>
+                      <td>{formatPrice(point.priceUsd)}</td>
+                      <td>{delta === undefined ? "First recorded" : signedPrice(delta)}</td>
+                      {hasStock && <td>{point.stock ?? "—"}</td>}
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+        </>
+      )}
+    </div>
+  )
+}

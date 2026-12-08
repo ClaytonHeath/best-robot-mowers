@@ -1,0 +1,18 @@
+---
+import { formatIsoDate, type Deal } from "../lib/priceHistory";
+
+interface Props {
+  deal: Deal | null;
+}
+
+const { deal } = Astro.props;
+---
+
+{
+  deal && (
+    <span class="deal-badge">
+      <span class="deal-badge-drop">{deal.label}</span>
+      <span class="deal-badge-asof">as of {formatIsoDate(deal.asOf)}</span>
+    </span>
+  )
+}

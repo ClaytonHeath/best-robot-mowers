@@ -24,6 +24,7 @@ const ZERO_SHA = "0".repeat(40);
 const STATIC_PAGES = new Map([
   ["src/pages/index.astro", "/"],
   ["src/pages/about.astro", "/about/"],
+  ["src/pages/deals.astro", "/deals/"],
   ["src/pages/wire-free.astro", "/wire-free/"],
   ["src/pages/best-robotic-lawn-mowers-2026.astro", "/best-robotic-lawn-mowers-2026/"],
   ["src/pages/best-robot-mower-for-hills.astro", "/best-robot-mower-for-hills/"],

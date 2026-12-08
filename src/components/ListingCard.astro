@@ -1,7 +1,10 @@
 ---
 import type { CollectionEntry } from "astro:content";
+import DealBadge from "./DealBadge.astro";
+import PriceSpark from "./PriceSpark.astro";
 import ProductPhoto from "./ProductPhoto.astro";
 import { scanSpecs } from "../lib/cardSpecs";
+import { dealFor, historyFor } from "../lib/priceHistory";
 import { listingPath, listingPhotoSrc } from "../lib/site";
 
 interface Props {
@@ -12,6 +15,8 @@ const { listing } = Astro.props;
 const { slug, brand, title, cardSummary, coverageAcres, slopePercent, navigation, wireFree, priceUsd, image } =
   listing.data;
 const specRows = scanSpecs(listing.data);
+const deal = dealFor(slug, priceUsd);
+const points = historyFor(slug)?.points ?? [];
 ---
 
 <article
@@ -29,8 +34,7 @@ const specRows = scanSpecs(listing.data);
 >
   <ProductPhoto src={listingPhotoSrc(slug, image)} alt={title} href={listingPath(slug)}>
     <span class="price-stamp">{specRows[0]?.value}</span>
-    <!-- Shown later, when a listing has a current deal. Keep hidden until then. -->
-    <span class="deal-badge" hidden></span>
+    <DealBadge deal={deal} />
   </ProductPhoto>
   <div class="card-body">
     <p class="brand">{brand}</p>
@@ -45,8 +49,7 @@ const specRows = scanSpecs(listing.data);
         ))
       }
     </dl>
-    <!-- Shown later, when a price history series exists. Keep hidden until then. -->
-    <div class="price-spark" hidden></div>
+    <PriceSpark slug={slug} title={title} points={points} variant="card" />
     <p class="verdict">{cardSummary}</p>
     <div class="card-foot">
       <label class="compare-toggle">
