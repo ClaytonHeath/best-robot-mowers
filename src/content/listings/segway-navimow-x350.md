@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: "Lawns of about one to one and a half acres with trees, narrow paths or several zones, where you want RTK plus triple-camera vision and no boundary wire. Antenna-free setup works where Network RTK coverage exists; otherwise the included GNSS antenna needs a sky view. The hard limit: it is rear-wheel drive, rated for 50% inside the work area and 25% at the boundary."
 verdict: "At $2,799, the X350 is Navimow's 1.5-acre X3. It has EFLS 3.0 (RTK + VSLAM + VIO) with three HD cameras and a ToF camera, a 9.33-inch cut, 2–4 in electronic height, a 10 Ah pack rated for about 200 minutes per charge, IP66 and 60 dB(A). The catch: it is rear-wheel drive, rated for 50% inside the work area and 25% at the boundary, and a second antenna for weak-signal yards is sold separately."
+cardSummary: "RTK and triple-camera vision for 1.5 acres and several zones. The catch is rear-wheel drive and a second antenna if one base is not enough."
 affiliateUrl: ""
 officialUrl: https://navimow.com/products/segway-navimow-x350
 image: /mowers/segway-navimow-x350.webp

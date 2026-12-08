@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Quarter-acre lawns that want antenna-free, vision-first mowing and already live in the Worx PowerShare battery system.
 verdict: Easy wire-free setup and cloud RTK without a yard pole, but 0.25 acre and a 30% slope cap make it a small-yard mower, not a hillside tractor.
+cardSummary: "Vision mower with cloud RTK and no yard pole, for a quarter acre on Worx batteries. The catch is that acreage and a 30% slope."
 affiliateUrl: ""
 officialUrl: https://www.worx.com/en-us/worxus/landroid-vision-cloud-1-4-acre
 image: /mowers/worx-landroid-vision-cloud-wr310.webp

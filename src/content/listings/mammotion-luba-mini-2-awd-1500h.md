@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Hilly or bumpy lawns up to 0.37 acre, kept at 2.2 inches or taller, that want all-wheel drive and LiDAR + camera mapping with no boundary wire and no RTK antenna to site. The limits are 0.37 acre, a 7.8-inch main cutting disc, and a 2.2-inch minimum height on this High Version.
 verdict: A $1,699 AWD LiDAR mower rated for 0.37 acre and 80% slopes, with no antenna pole to site. The catch is the High Version's 2.2-inch minimum cut and a 7.8-inch main disc, where the $2,399 LUBA 3 AWD 1500 has a 15.7-inch cut on the same 0.37-acre rating.
+cardSummary: "All-wheel-drive LiDAR mower for hilly lawns up to 0.37 acre, with no RTK antenna. The catch is a 2.2-inch minimum cut and a narrow disc."
 affiliateUrl: ""
 officialUrl: https://us.mammotion.com/products/luba-mini-2-awd-robot-lawn-mower?variant=51222244819242
 image: /mowers/mammotion-luba-mini-2-awd-1500h.webp

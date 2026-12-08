@@ -13,6 +13,7 @@ navigation:
 wireFree: false
 whoItsFor: Eighth-acre lawns that will bury perimeter wire and already live in the Worx 20V PowerShare system.
 verdict: A wire-install eighth-acre Landroid with a 2.0 Ah PowerShare pack — 30% slope and an 18 cm deck are the hard limits.
+cardSummary: "Boundary-wire mower for an eighth acre in the Worx system, pack included. The catch is a 30% slope and an 18 cm deck."
 affiliateUrl: ""
 officialUrl: https://www.worx.com/landroid-s-1-8-acre-20v-cordless-robotic-lawn-mower-wr165.html
 image: /mowers/worx-landroid-s-wr165.webp

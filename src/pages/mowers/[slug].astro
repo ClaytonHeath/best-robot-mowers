@@ -4,6 +4,7 @@ import ProductPhoto from "../../components/ProductPhoto.astro";
 import RelatedListings from "../../components/RelatedListings.astro";
 import SpecTable from "../../components/SpecTable.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import { scanSpecs } from "../../lib/cardSpecs";
 import {
   a3Awd1000Comparison,
   a3Awd2000Comparison,
@@ -17,7 +18,6 @@ import { assertLargerYardPeers, faqsForListing } from "../../lib/listingFaq";
 import { pickRelatedListings } from "../../lib/related";
 import {
   faqPageJsonLd,
-  formatAcres,
   formatPrice,
   formatUpdated,
   isPresentUrl,
@@ -41,6 +41,9 @@ const { Content } = await render(listing);
 const d = listing.data;
 const description = listingMetaDescription(d);
 const photo = listingPhotoSrc(d.slug, d.image);
+const specRows = scanSpecs(d);
+const hasAffiliate = isPresentUrl(d.affiliateUrl);
+const hasOfficial = isPresentUrl(d.officialUrl);
 const published = await getCollection("listings", ({ data }) => data.status === "published");
 const related = pickRelatedListings(
   d,
@@ -80,13 +83,46 @@ if (faqs.length > 0) jsonLd.push(faqPageJsonLd(faqs));
     <header class="listing-hero">
       <ProductPhoto src={photo} alt={d.title} eager>
         <span class="price-stamp">{formatPrice(d.priceUsd)}</span>
+        <span class="deal-badge" hidden></span>
       </ProductPhoto>
       <div class="listing-intro">
-        <p class="kicker">
-          {d.brand} · {formatAcres(d.coverageAcres)} · {d.wireFree ? "Wire-free" : "Boundary wire"}
-        </p>
         <h1>{d.title}</h1>
         <p class="lede">{d.verdict}</p>
+        <dl class="spec-strip">
+          {
+            specRows.map((row) => (
+              <div>
+                <dt>{row.label}</dt>
+                <dd>{row.value}</dd>
+              </div>
+            ))
+          }
+        </dl>
+        <div class="price-spark" hidden></div>
+        <div class="cta">
+          {
+            hasAffiliate && (
+              <a class="btn btn-primary" href={d.affiliateUrl} rel="sponsored nofollow noopener">
+                Check price
+              </a>
+            )
+          }
+          {
+            hasOfficial && hasAffiliate && (
+              <a class="text-action" href={d.officialUrl} rel="noopener noreferrer">
+                Official product page
+              </a>
+            )
+          }
+          {
+            hasOfficial && !hasAffiliate && (
+              <a class="btn btn-primary" href={d.officialUrl} rel="noopener noreferrer">
+                Official product page
+              </a>
+            )
+          }
+          <p class="note">Updated {formatUpdated(d.updated)}. Specs that were not on the official page are omitted.</p>
+        </div>
       </div>
     </header>
 
@@ -159,24 +195,7 @@ if (faqs.length > 0) jsonLd.push(faqPageJsonLd(faqs));
       </article>
       <aside class="side">
         <SpecTable listing={listing} />
-        <div class="cta">
-          {
-            isPresentUrl(d.affiliateUrl) && (
-              <a class="btn btn-primary" href={d.affiliateUrl} rel="sponsored nofollow noopener">
-                Check price
-              </a>
-            )
-          }
-          {
-            isPresentUrl(d.officialUrl) && (
-              <a class="btn btn-ghost" href={d.officialUrl} rel="noopener noreferrer">
-                Official product page
-              </a>
-            )
-          }
-          <p class="note">Updated {formatUpdated(d.updated)}. Specs that were not on the official page are omitted.</p>
-          <p class="note"><a href={withBase()}>← All mowers</a></p>
-        </div>
+        <p class="note"><a href={withBase()}>All mowers</a></p>
       </aside>
     </div>
 

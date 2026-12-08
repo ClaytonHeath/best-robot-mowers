@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Lawns up to 0.37 acre that want wire-free RTK plus vision mapping without paying mid-tier AWD money, knowing the cut is a 7.87-inch disc, the published max slope is 45%, and you still place the charging station and RTK reference hardware.
 verdict: "At $799 on sale from $1,549 (back in stock on 30 Oct 2026 after selling out on 25 and 29 Oct 2026; it has toggled between in stock and sold out across 12–30 Oct 2026), the TM01 T1200Pro is RoboUP's 0.37-acre wire-free RTK+vision mower: no perimeter wire, a 7.87-inch cut, 1.2–2.4 in electric height, IPX6, and a 45% max slope on the US spec table. The hard limit is that 0.37-acre cap, the narrow deck, and a 45% slope that is well below the AWD class."
+cardSummary: "Wire-free RTK and vision mower for lawns up to 0.37 acre. The catch is a narrow disc and a 45% slope, short of all-wheel-drive grades."
 affiliateUrl: ""
 officialUrl: https://us.iroboup.com/products/roboup-tm01-t1200-pro-robot-lawn-mower?variant=52962413871398
 image: /mowers/roboup-tm01-t1200pro.webp

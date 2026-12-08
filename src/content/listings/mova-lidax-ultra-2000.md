@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Half-acre suburban lawns that want wire-free 360° LiDAR + AI vision mapping without an RTK pole, and can live with rear-wheel drive inside the published 45% slope figure. Skip it for 0.75-acre AWD capacity, for AWD / steeper Ultra AWD climb, or if 0.25 acre is enough (Ultra 1000).
 verdict: A $1,799 wire-free 0.5-acre LiDAR Ultra SKU with a 7.9-inch cut, 5 Ah pack, and 45% RWD climb; it is not the 0.25-acre Ultra 1000 and not the Ultra 2000 AWD / Ultra 3000 AWD siblings.
+cardSummary: "Wire-free LiDAR mower for about half an acre, without an RTK pole. The catch is rear-wheel drive and a 45% slope, not the all-wheel-drive siblings."
 affiliateUrl: ""
 officialUrl: https://us.mova.tech/products/mova-lidax-ultra-2000-robot-lawn-mower?variant=47255944298732
 image: /mowers/mova-lidax-ultra-2000.webp

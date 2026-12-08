@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: US lawns up to about 0.37 acre that want wire-free LiDAR + vision (no perimeter wire, no local RTK antenna to site), a wider 8.66-inch deck than the i105/i110, and a published 45% work-area climb. Skip it if the yard needs all-wheel drive or an 80% slope rating, or if 0.25 acre or less is enough for the cheaper i110 / i105.
 verdict: The US i215 LiDAR is the 0.37-acre LiDAR + vision i2 cart at $1,329 on sale from $1,599 on 20 Nov 2026 (it was $1,399 on sale from $1,599 on 5 Nov 2026, $1,599 with no compare-at on 17 Oct 2026, and $1,329 on sale on 9 Oct 2026), with an 8.66-inch deck, 7.65 Ah pack, and 45% work-area / 25% boundary slopes; the catch is it is not AWD, so a same-acreage hilly yard may still want the LUBA mini 2 AWD 1500H ($1,599 on 11 Nov 2026) — and it is not the RTK + vision i105/i110.
+cardSummary: "LiDAR and vision for lawns up to 0.37 acre, with a wider deck than the smaller i-series. The catch is it is not all-wheel drive."
 affiliateUrl: ""
 officialUrl: https://navimow.com/products/navimow-i2-lidar-robot-lawn-mower?variant=45014721724553
 image: /mowers/segway-navimow-i215-lidar.webp

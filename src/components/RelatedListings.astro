@@ -13,17 +13,16 @@ const { items } = Astro.props;
 {
   items.length > 0 && (
     <section class="related" aria-label="Related listings">
-      <p class="kicker">Also on the floor</p>
       <h2>Related listings</h2>
       <div class="related-grid">
-        {items.map(({ listing, reason }) => (
+        {items.map(({ listing }) => (
           <article class="card">
             <ProductPhoto
               src={listingPhotoSrc(listing.slug, listing.image)}
               alt={listing.title}
               href={listingPath(listing.slug)}
             />
-            <div class="bin-body">
+            <div class="card-body">
               <p class="brand">
                 {listing.brand} · {formatAcres(listing.coverageAcres)} ·{" "}
                 {listing.wireFree ? "Wire-free" : "Boundary wire"}
@@ -31,7 +30,7 @@ const { items } = Astro.props;
               <h3>
                 <a href={listingPath(listing.slug)}>{listing.title}</a>
               </h3>
-              <p class="verdict">{reason}</p>
+              <p class="verdict">{listing.cardSummary}</p>
               <div class="card-foot">
                 <a href={listingPath(listing.slug)}>Full listing</a>
               </div>

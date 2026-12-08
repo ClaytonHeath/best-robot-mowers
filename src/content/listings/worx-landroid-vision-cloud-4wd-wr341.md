@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Sloped or multi-zone quarter-acre lawns where RTK Cloud covers your address and 2.4 GHz Wi-Fi reaches the yard, and you want four-wheel drive rated for 84% slopes without burying wire or siting a yard antenna, knowing WR341 omits both 4G and RadioLink in the box.
 verdict: "At $1,999.99, the WR341 is the entry quarter-acre model in Worx's Vision Cloud 4WD lineup: RTK Cloud plus stereo vision, four-wheel drive rated for 84% slopes, and $300 off the half-acre WR342. The catches are Wi-Fi-only yard connectivity (no built-in 4G and no RadioLink in the box), a 4 Ah battery with an 80-minute charge, an 8.7-inch cut, and Worx's manual advising against slopes over 15° with the Cut-to-Zero module fitted."
+cardSummary: "Four-wheel drive and cloud RTK for a sloped quarter acre, no yard antenna. The catch is Wi-Fi only, and the edge kit suits gentler slopes."
 affiliateUrl: ""
 officialUrl: https://www.worx.com/en-us/worxus/landroid-vision-cloud-4wd-1-4-acre
 image: /mowers/worx-landroid-vision-cloud-4wd-wr341.webp

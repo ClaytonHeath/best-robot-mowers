@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Larger, mostly gentle lawns of about 1.5 acres a day (2.5 acres across 48 hours) that want network RTKⁿ plus camera obstacle awareness, no perimeter wire and no yard base station, and an edge-cutting deck. The limits are a 40% slope rating and rear-wheel drive.
 verdict: "At $3,599.99 (23 Oct 2026; the US product page returned 404 on 7 Nov 2026), the KR276 is the big-yard EyePilot: network RTKⁿ with vision obstacle awareness, no wire or yard base station, ZeroTrim edging, a 4-blade 9.5 in deck, IPX6 and built-in 4G. The catch is that Kress sells the EyePilot 4×4 KR284 for the same $3,599.99, which trades the KR276's 1.5-acre daily capacity for AWD hill ability on about an acre, so the KR276 only makes sense on large, flattish ground."
+cardSummary: "Network RTK for gentle lawns of about 1.5 acres a day, with no base station. The catch is rear-wheel drive and only a 40% slope."
 affiliateUrl: ""
 officialUrl: ""
 image: /mowers/kress-eyepilot-rtkn-kr276.webp

@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: "Small lawns up to about a quarter acre with open sky for an RTK antenna, where a sub-$1,000 wire-free mower with 3D obstacle avoidance and 2.3 ft narrow-path handling matters more than a wide cut or a long run time. The limits are the 1/4-acre rating, a 17% virtual-boundary slope, an 8.66 in cut, and about 65 minutes per charge."
 verdict: "A $999.99 official-list RTK + camera + 3D ToF mower for quarter-acre lawns, rated for 45% (24°) work-area slopes and sold with 45 spare blades. The catches are the RTK antenna you have to mount, a 17% boundary-slope limit, and a 65-minute run time."
+cardSummary: "RTK mower for a quarter acre if you can mount the antenna. The catch is a 17% boundary slope and about 65 minutes per charge."
 affiliateUrl: ""
 officialUrl: https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-o1000-rtk
 image: /mowers/ecovacs-goat-o1000-rtk.webp

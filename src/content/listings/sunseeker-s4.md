@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: "Quarter-acre yards that are shaded, cluttered or split into zones, where you want wire-free navigation with no RTK antenna at the official $1,799.99 list price. Check the fit first: grass must not be Zoysia or St. Augustine, slopes must be under 42% (22°), and LiDAR needs fences, walls or trees around the lawn, with no single run longer than about 50 m."
 verdict: "At $1,799.99 official list (compare-at also $1,799.99 on 4 Dec 2026 official US store / product.js; the $1,299.99 price against a $1,799.99 compare-at of 3 Dec 2026 has ended; it was $999.99 against $1,799.99 on 15 Nov 2026, $1,279.99 on 17 Oct 2026, and $999.99 on 13 Oct 2026), the S4 is a quarter-acre 3D-LiDAR + vision mower. It has no wire and no antenna, handles 100 zones, and has an edge blade. The catches are a 7 in cut, rear-wheel drive limited to 42%, no mowing in rain or fog, and a US page that doesn't publish weight, noise or IP rating."
+cardSummary: "LiDAR and vision for a quarter acre with no antenna. The catch is no Zoysia or St. Augustine, a narrow cut, and slopes under 42%."
 affiliateUrl: ""
 officialUrl: https://shopsunseekertech.com/products/sunseeker-s4-wireless-robot-lawn-mower-l-0-25-acre?variant=51334659866941
 image: /mowers/sunseeker-s4.webp

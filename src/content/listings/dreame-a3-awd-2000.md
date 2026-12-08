@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Yards up to about 0.50 acre that want wire-free LiDAR + vision mapping without an RTK pole, plus all-wheel drive for steeper patches inside the published 80% figure. Skip it if the lawn needs more than 0.50 acre of rated capacity, if you want the Pro dual-disc 15.8 in cut, or if a 0.25-acre A3 AWD 1000 is enough.
 verdict: A wire-free non-Pro A3 AWD SKU with published 0.50-acre capacity, 80% slope, and a 7.9-inch cut; the hard limit is coverage and deck width — this is not the Pro 3500 (0.87 acre, 15.8 in dual-disc).
+cardSummary: "Wire-free LiDAR and vision with all-wheel drive for about half an acre and steep patches. The catch is coverage and the narrower non-Pro deck."
 affiliateUrl: ""
 officialUrl: https://yardcare.dreametech.com/products/a3-awd-robot-lawn-mower?variant=48479673385217
 image: /mowers/dreame-a3-awd-2000.webp

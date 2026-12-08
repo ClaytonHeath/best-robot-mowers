@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Mid-size lawns up to about 0.87 acre that want wire-free LiDAR mapping without an RTK pole, plus all-wheel drive for steeper patches. Skip it if the lawn is over that rating, if you need RTK/Network RTK positioning, or if a narrower single-disc deck is enough for a smaller lot.
 verdict: A wire-free AWD Pro SKU with published 0.87-acre capacity, 80% slope, and a 15.8-inch dual-disc cut; the hard limit is coverage — this is not the 1.20-acre Pro 5000, and there is no RTK option on this platform.
+cardSummary: "Wire-free all-wheel-drive LiDAR mower for about 0.87 acre and steep patches, with a wide dual-disc cut. The catch is that acreage cap and no RTK."
 affiliateUrl: ""
 officialUrl: https://yardcare.dreametech.com/products/a3-awd-pro-robot-lawn-mower?variant=48120972116225
 image: /mowers/dreame-a3-awd-pro-3500.webp

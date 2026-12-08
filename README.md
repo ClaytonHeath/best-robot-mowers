@@ -71,7 +71,8 @@ Published listings require an official manufacturer product still. Save it as `p
 | `navigation` | enum or array | `lidar` \| `rtk` \| `vision` \| `boundary-wire` \| `hybrid`. Use an array when mixed, e.g. `[rtk, vision]`. |
 | `wireFree` | boolean | `true` if no perimeter wire is required for a normal install. |
 | `whoItsFor` | string | Short, specific. Not a slogan. |
-| `verdict` | string | Honest one-liner, including the catch. |
+| `verdict` | string | Full listing-page verdict, including the catch. Dated price and stock notes belong here and in `priceNote`, not on the card. |
+| `cardSummary` | string | **Required.** Card blurb only: what it is for and the main catch, about 15–25 words. No prices, dates, cart checks, product.js, or stock notes. |
 | `affiliateUrl` | string, **optional** | Full URL or `""`. |
 | `officialUrl` | string | Required. Official product URL. |
 | `image` | string, **required when published** | Must be exactly `/mowers/{slug}.webp`. Drafts may omit. |
@@ -107,6 +108,7 @@ navigation:
 wireFree: true
 whoItsFor: Flat suburban lawns up to half an acre that want a vision mower and no buried wire.
 verdict: Fine for a simple half-acre; skip it if the yard is steep or heavily treed.
+cardSummary: Vision and RTK mower for a flat half acre and no buried wire. The catch is steep ground or heavy tree cover.
 affiliateUrl: ""
 officialUrl: https://example.com/products/model-x
 updated: 2026-08-26

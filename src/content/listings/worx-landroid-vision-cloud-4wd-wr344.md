@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Sloped or multi-zone lawns up to 1 acre where RTK Cloud coverage reaches your address and you want four-wheel drive without burying perimeter wire or siting a yard reference station, knowing the deck is only 8.7 inches wide.
 verdict: "At $2,999.99, the WR344 is Worx's 1-acre Vision Cloud 4WD: RTK Cloud plus stereo vision with no perimeter wire and no yard reference station, four-wheel drive with a published 84% slope, and 4G built in. The hard limit is that RTK Cloud has to cover your address, the cut is only 8.7 inches wide, and Worx's manual advises against slopes over 15° when the included Cut-to-Zero edge module is fitted."
+cardSummary: "Four-wheel drive and cloud RTK for up to an acre, cellular built in, no yard antenna. The catch is cloud coverage and a narrow cut."
 affiliateUrl: ""
 officialUrl: https://www.worx.com/en-us/worxus/landroid-vision-cloud-4wd-1-acre
 image: /mowers/worx-landroid-vision-cloud-4wd-wr344.webp

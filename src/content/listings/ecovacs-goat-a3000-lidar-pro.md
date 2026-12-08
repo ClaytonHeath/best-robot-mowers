@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Tree-shaded suburban lawns up to about three-quarters of an acre that want wire-free LiDAR mapping, a built-in edge trimmer, and no RTK pole.
 verdict: A well-documented LiDAR flagship with a real edge trimmer and a 50% work-area slope rating, but official coverage is only 3/4 acre and virtual boundaries are limited to 20% slope.
+cardSummary: "LiDAR mower with an edge trimmer for shaded lawns up to three-quarters of an acre. The catch is that coverage and a 20% boundary slope."
 affiliateUrl: ""
 officialUrl: https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-a3000-lidar-pro
 image: /mowers/ecovacs-goat-a3000-lidar-pro.webp

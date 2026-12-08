@@ -40,7 +40,13 @@ const listings = defineCollection({
       .transform((value) => (Array.isArray(value) ? value : [value])),
     wireFree: z.boolean(),
     whoItsFor: z.string().min(1),
+    /** Listing-page verdict. May include dated price and stock notes. Not shown on cards. */
     verdict: z.string().min(1),
+    /**
+     * Card blurb only: what it is for and the main catch, about 15–25 words.
+     * No prices, dates, or cart/stock provenance — those stay in priceNote and verdict.
+     */
+    cardSummary: z.string().min(1),
     affiliateUrl: optionalUrl,
     officialUrl: optionalUrl,
     image: z.string().optional(),
@@ -53,6 +59,26 @@ const listings = defineCollection({
     ipRating: z.string().optional(),
     driveType: z.string().optional(),
   }).superRefine((listing, ctx) => {
+    const words = listing.cardSummary.trim().split(/\s+/).filter(Boolean);
+    if (words.length < 12 || words.length > 30) {
+      ctx.addIssue({
+        code: "custom",
+        path: ["cardSummary"],
+        message: `cardSummary should be about 15–25 words (got ${words.length}).`,
+      });
+    }
+    if (
+      /\$|\bUSD\b|product\.js|schema\.org|priceValidUntil|guest cart|sold out|in stock|OutOfStock|InStock|MSRP|compare-at|\b(?:19|20)\d{2}-\d{2}-\d{2}\b|\b\d{1,2}\s+(?:January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)\b|\b(?:January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)\s+\d{1,2}\b/i.test(
+        listing.cardSummary,
+      )
+    ) {
+      ctx.addIssue({
+        code: "custom",
+        path: ["cardSummary"],
+        message:
+          "cardSummary must not include prices, dates, or cart/stock provenance. Put those in priceNote and the listing-page verdict.",
+      });
+    }
     if (listing.status !== "published") return;
     const expected = `/mowers/${listing.slug}.webp`;
     if (listing.image !== expected) {

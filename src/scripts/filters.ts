@@ -77,6 +77,13 @@ function renderCompare() {
     return;
   }
 
+  const navLabel: Record<string, string> = {
+    lidar: "LiDAR",
+    rtk: "RTK",
+    vision: "Vision",
+    "boundary-wire": "Boundary wire",
+    hybrid: "Hybrid",
+  };
   const cells = (fn: (card: HTMLElement) => string) =>
     cards.map((card) => `<td>${fn(card)}</td>`).join("");
 
@@ -85,7 +92,13 @@ function renderCompare() {
     <tr><th scope="row">Brand</th>${cells((c) => c.dataset.brand ?? "")}</tr>
     <tr><th scope="row">Coverage</th>${cells((c) => `${c.dataset.coverage} acres`)}</tr>
     <tr><th scope="row">Slope</th>${cells((c) => (c.dataset.slope ? `${c.dataset.slope}%` : "Not stated"))}</tr>
-    <tr><th scope="row">Navigation</th>${cells((c) => (c.dataset.nav ?? "").replaceAll(" ", " + "))}</tr>
+    <tr><th scope="row">Navigation</th>${cells((c) =>
+      (c.dataset.nav ?? "")
+        .split(" ")
+        .filter(Boolean)
+        .map((type) => navLabel[type] ?? type)
+        .join(" + "),
+    )}</tr>
     <tr><th scope="row">Boundary</th>${cells((c) => (c.dataset.wire === "free" ? "Wire-free" : "Boundary wire"))}</tr>
     <tr><th scope="row">Price</th>${cells((c) => (c.dataset.price ? `$${Number(c.dataset.price).toLocaleString("en-US")}` : "Varies"))}</tr>
     <tr><th scope="row">Who it's for</th>${cells((c) => c.dataset.who ?? "")}</tr>

@@ -12,6 +12,7 @@ navigation: vision
 wireFree: true
 whoItsFor: "Small, clearly bordered lawns up to 0.15 acre (about 6,500 sq ft) where the cheapest wire-free, antenna-free mower matters more than coverage, straight stripes, or steep-slope ability. The limits are the 0.15-acre rating, a 36% (20°) slope, a 7.9 in cut, and random-pattern mowing by default."
 verdict: "At $521 (on sale from $699 on 5 Nov 2026; it was $579 against $699 on 29 Oct 2026), the Raccoon 2 SE is a camera-only, wire-free mower with no RTK antenna, rated for 0.15 acre and 36% (20°) slopes, with electric height adjustment and a 150-minute run time. The catch is that it is built for small lawns with clear edges: open lawns need optional boundary stakes, and it mows in random patterns unless you set up systematic or target-area mowing."
+cardSummary: "Camera-only mower for lawns up to 0.15 acre, no wire and no antenna. The catch is random mowing by default, and open edges need stakes."
 affiliateUrl: ""
 officialUrl: https://us.iroboup.com/products/roboup-raccoon-2-se-robot-mower?variant=52045493076262
 image: /mowers/roboup-raccoon-2-se.webp

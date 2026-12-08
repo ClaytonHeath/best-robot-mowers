@@ -1,5 +1,6 @@
 ---
 import "../styles/global.css";
+import CatalogLinks from "../components/CatalogLinks.astro";
 import { OWNER, SITE_NAME, SITE_URL, assetPath, stringifyJsonLd, withBase } from "../lib/site";
 
 interface Props {
@@ -15,7 +16,6 @@ const { title, description, canonicalPath = "", type = "website", ogImage, jsonL
 const site = Astro.site ?? new URL(SITE_URL);
 const canonical = new URL(withBase(canonicalPath), site);
 const pageTitle = title === SITE_NAME ? SITE_NAME : `${title} · ${SITE_NAME}`;
-const path = Astro.url.pathname;
 const ogImageAbs = ogImage ? new URL(ogImage, site).href : undefined;
 const jsonLdBlocks = jsonLd == null ? [] : Array.isArray(jsonLd) ? jsonLd : [jsonLd];
 ---
@@ -25,6 +25,7 @@ const jsonLdBlocks = jsonLd == null ? [] : Array.isArray(jsonLd) ? jsonLd : [jso
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#171914" />
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
@@ -51,13 +52,14 @@ const jsonLdBlocks = jsonLd == null ? [] : Array.isArray(jsonLd) ? jsonLd : [jso
     <a class="skip" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="wrap header-inner">
-        <a class="wordmark" href={withBase()}>
-          <span class="wordmark-title">{SITE_NAME}</span>
+        <a class="wordmark" href={withBase()} aria-label={SITE_NAME}>
+          <span class="wordmark-mark" aria-hidden="true"></span>
+          <span class="wordmark-title" aria-hidden="true">
+            <span class="wordmark-line">Best Robot</span>
+            <span class="wordmark-line">Lawn Mowers</span>
+          </span>
         </a>
-        <nav class="nav" aria-label="Primary">
-          <a href={withBase()} aria-current={path === withBase() ? "page" : undefined}>Floor</a>
-          <a href={withBase("about")} aria-current={path.includes("/about") ? "page" : undefined}>Method</a>
-        </nav>
+        <CatalogLinks variant="header" />
       </div>
     </header>
     <main id="main">
@@ -71,16 +73,9 @@ const jsonLdBlocks = jsonLd == null ? [] : Array.isArray(jsonLd) ? jsonLd : [jso
             {OWNER}. We don’t take payment for rankings.
             Some links may be affiliate.
           </p>
-        </div>
-        <div>
-          <p class="footer-label">On the floor</p>
-          <p><a href={withBase()}>All mowers</a></p>
-          <p><a href={withBase("about")}>How a listing is written</a></p>
-        </div>
-        <div>
-          <p class="footer-label">Host</p>
           <p>Live at bestlawnrobots.com. Specs come from official product pages, not press quotes.</p>
         </div>
+        <CatalogLinks variant="footer" />
       </div>
     </footer>
     <script is:inline data-goatcounter="https://bestlawnrobots.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>

@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Large, relatively open lawns up to 2.5 acres where you want wire-free RTK setup and do not need all-wheel drive.
 verdict: A capable large-lawn RTK mower with a 50% slope rating, but it is rear-wheel drive and the second antenna is extra if one base station cannot cover the yard.
+cardSummary: "Large-lawn RTK mower for open yards up to 2.5 acres. The catch is rear-wheel drive, and a second antenna if one base cannot cover it."
 affiliateUrl: ""
 officialUrl: https://navimow.com/products/segway-navimow-x390
 image: /mowers/segway-navimow-x390.webp

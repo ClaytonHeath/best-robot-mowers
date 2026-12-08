@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Steep, rough or overgrown lawns that fit within this 5A version's 1.1-acre-per-day rating and need tracks rather than wheels, since the mower is rated for 100% (45°) slopes. The limits are the RTK reference station you have to mount and power (it's in the box), a 78.5 lb machine, and a daily rate in place of a published maximum lawn size.
 verdict: "A $2,999 official-list tracked RTK + vision mower (the $2,399 sale against a $2,999 compare-at has ended on the official US store on 2 Dec 2026; official guest cart/add.js was HTTP 429 after a warm; it was $2,399 on 11 Nov 2026 and $2,499 on 21 Oct 2026) with dual rotary blades, a 16-inch cut, and ratings of 100% (45°) slopes and 1.1 acres per day on the 5A charger. The catch is that it depends on its RTK station (Lymow lists only 0.025–0.037 acre, or about 10 minutes, of mowing without RTK). The [One Plus 10A](https://www.bestlawnrobots.com/mowers/lymow-one-plus-10a/) (`lymow-one-plus-10a`) is $3,199 official list (2 Dec 2026) and is rated for 1.73 acres per day with a 90-minute charge."
+cardSummary: "Tracked RTK and vision mower for steep lawns at 1.1 acres a day. The catch is the RTK station; without it you get ten minutes."
 affiliateUrl: ""
 officialUrl: https://www.lymow.com/products/lymow-one-plus-robotic-lawn-mower?variant=47332598710507
 image: /mowers/lymow-one-plus-5a.webp

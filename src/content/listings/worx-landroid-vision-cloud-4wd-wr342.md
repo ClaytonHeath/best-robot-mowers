@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Sloped or multi-zone lawns up to 0.5 acre where RTK Cloud covers your address and you want four-wheel drive with an included RadioLink module instead of burying perimeter wire or siting a yard antenna, knowing the deck is only 8.7 inches wide and there is no built-in 4G.
 verdict: "At $2,299.99, the WR342 is Worx's 1/2-acre Vision Cloud 4WD: RTK Cloud plus stereo vision, four-wheel drive rated for 84% slopes, and a RadioLink module in the box for $700 less than the 1-acre WR344. The catches are no built-in 4G, a 100-minute charge on the 90 W charger, an 8.7-inch cut, and Worx's manual advising against slopes over 15° with the Cut-to-Zero module fitted."
+cardSummary: "Four-wheel drive and cloud RTK for up to half an acre, radio link included. The catch is no built-in cellular and a narrow 8.7-inch cut."
 affiliateUrl: ""
 officialUrl: https://www.worx.com/en-us/worxus/landroid-vision-cloud-4wd-1-2-acre
 image: /mowers/worx-landroid-vision-cloud-4wd-wr342.webp

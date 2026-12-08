@@ -13,6 +13,7 @@ navigation:
 wireFree: false
 whoItsFor: Half-acre lawns that will bury perimeter wire and already live in the Worx 20V PowerShare system.
 verdict: A wire-install half-acre Landroid with the pegs in the box — 30% slope and an 8-inch deck are the hard limits.
+cardSummary: "Boundary-wire mower for half-acre lawns in the Worx battery system, with pegs in the box. The catch is a 30% slope and an 8-inch deck."
 affiliateUrl: ""
 officialUrl: https://www.worx.com/landroid-l-1-2-acre-20v-cordless-robotic-lawn-mower-wr155.html
 image: /mowers/worx-landroid-l-wr155.webp

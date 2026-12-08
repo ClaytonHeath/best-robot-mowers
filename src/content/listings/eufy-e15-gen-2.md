@@ -11,6 +11,7 @@ navigation: vision
 wireFree: true
 whoItsFor: "Small, flat lawns up to a quarter acre (1,000 m²), including front and back yards up to 60 m apart, with grass other than St. Augustine or Zoysia, where you want camera-only setup with no wire and no RTK antenna. The hard limit: eufy says slopes must be 18° or less and grass under 3.5 in."
 verdict: "At $1,799.99, the E15 Gen 2 is a vision-only eufy mower rated for 0.25 acre. It has no wire and no RTK, maps while it mows, and has an 8-inch cut with 1–3 in height, IPX6, GPS + 4G anti-theft and eufy camera integration. The catch: the 18° slope limit, a 93.24 Wh pack that covers 150–270 m² per charge, and no Zoysia or St. Augustine."
+cardSummary: "Camera-only mower for a quarter acre, with no wire and no RTK. The catch is an 18-degree slope limit and no Zoysia or St. Augustine."
 affiliateUrl: ""
 officialUrl: https://www.eufy.com/products/t280l1a1
 image: /mowers/eufy-e15-gen-2.webp

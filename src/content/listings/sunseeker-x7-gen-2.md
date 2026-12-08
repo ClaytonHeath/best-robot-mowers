@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Mowable lawns up to 0.75 acre with slopes or tree cover that want wire-free RTK plus vision and AWD rated to 70% (35°), knowing you still place the charging station and the positioning equipment, and that 4G anti-theft is optional on this model.
 verdict: "At USD 2,499 on the official US page on 20 Oct 2026 (dealer purchase only; it was $2,599 in the official store, sold out on 16 Oct 2026), the X7 Gen 2 is the 0.75-acre AWD version: RTK plus vision, a 14-inch dual-disc cut, and a 70% (35°) slope rating, with no boundary wire. The hard limit is that acre rating, a positioning setup the FAQ still requires even though the included list shows no reference station, and 4G tracking that is optional here rather than included as on the USD 2,999 X7 Plus Gen 2 (1.5 acres)."
+cardSummary: "All-wheel-drive RTK and vision for up to 0.75 acre and steep slopes, with no boundary wire. The catch is that acreage and the positioning setup."
 affiliateUrl: ""
 officialUrl: https://sunseekerelite.com/us/x7-gen-2
 image: /mowers/sunseeker-x7-gen-2.webp

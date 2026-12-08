@@ -15,6 +15,7 @@ navigation:
 wireFree: true
 whoItsFor: Lawns up to about half an acre with trees, narrow side passages, or patchy satellite signal, where you want LiDAR plus network RTK plus camera navigation with no boundary wire and no antenna to site, and a 45% slope rating inside the work area is enough.
 verdict: "At $2,199, the H220 is Navimow's half-acre H2: solid-state LiDAR, network RTK, and vision with no wire and no antenna, plus a 10 Ah pack rated for about 220 minutes per charge, an 8.66-inch cut, and IP66. The catch is that it is not AWD. It is rated for 45% inside the work area but only 25% at the boundary, and its 2-inch minimum cut needs the included low-cutting kit to go shorter."
+cardSummary: "LiDAR, network RTK, and vision for half an acre, with no antenna. The catch is no all-wheel drive, and only 25% slope at the boundary."
 affiliateUrl: ""
 officialUrl: https://navimow.com/products/navimow-h2-robot-lawn-mower?variant=45014291415177
 image: /mowers/segway-navimow-h220.webp

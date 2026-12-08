@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Very large US properties up to Yarbo's 7-acre twice-weekly rating, with slopes up to 70% (35°), that want the faster brushless-hub-motor Y40P Core with NetRTK and no base station to install. Skip it if 6 acres is enough for the cheaper Y40 Lawn Mower Pro, or if you want a one-piece mower rather than a modular Core plus deck.
 verdict: The Y40P Lawn Mower Pro is $6,499 against a $7,599 compare-at (sale price as of 5 Dec 2026; no fixed end date published; official guest cart/add.js accepted $6,499.00; it was $5,999 on 20 Nov 2026, $7,599 with no compare-at on 4 Nov 2026, and $7,099 on sale on 3 Nov). It pairs the same dual-300W Lawn Mower Pro deck as the Y40 with a brushless hub-motor Core rated for 1.2 m/s, 0.3 acre per charge, 2 acres per day and 7 acres per week. The catch is the $1,400 premium over the Y40 version ($5,099 official sale price as of 5 Dec 2026) for one more acre, and a spec sheet that leaves out weight, IP rating and cutting width on its own page.
+cardSummary: "Faster modular core and mower deck for large lawns, up to a seven-acre weekly rating. The catch is a system, not one piece."
 affiliateUrl: ""
 officialUrl: https://www.yarbo.com/products/yarbo-y40p-core-with-lawn-mower-pro-module
 image: /mowers/yarbo-y40p-lawn-mower-pro.webp

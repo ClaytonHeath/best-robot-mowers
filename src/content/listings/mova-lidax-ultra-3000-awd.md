@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Three-quarter-acre lawns with steep or bumpy sections that want wire-free 360° LiDAR + AI dual-vision mapping and all-wheel drive without an RTK pole or boundary wire. The limit is 0.75 acre per map, and each charge covers only 0.2–0.25 acre, so a full pass of a large yard takes several dock-and-resume cycles.
 verdict: A $2,999 wire-free AWD LiDAR mower rated for 0.75 acre and 80% slopes; the catch is a 0.2–0.25-acre-per-charge pace on a 52 lb machine whose published hardware matches the 0.5-acre Ultra 2000 AWD.
+cardSummary: "All-wheel-drive LiDAR mower for a three-quarter acre with steep sections and no RTK pole. The catch is each charge covers only about a quarter acre."
 affiliateUrl: ""
 officialUrl: https://us.mova.tech/products/mova-lidax-ultra-3000-awd-robotic-lawn-mower?variant=47355510325484
 image: /mowers/mova-lidax-ultra-3000-awd.webp

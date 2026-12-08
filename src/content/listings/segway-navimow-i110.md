@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: US lawns up to 0.25 acre that want a wire-free i-series Navimow with EFLS 2.0 and VisionFence. Skip it if the grass is over 1/4 acre, slopes inside the work area exceed 30%, or a passage is narrower than 100 cm (39.4 in).
 verdict: The US i110 is the 0.25-acre i-series cart at $1,099, with RTK plus 140° VisionFence, a 5.1 Ah pack, and a 7.1-inch manual deck; the catch is coverage, a 10% boundary-slope cap, and 4G/anti-theft sold as Access+ — this is not the 0.125-acre i105 and not an X3/X4.
+cardSummary: "Wire-free RTK and vision for lawns up to a quarter acre. The catch is that coverage, a 10% boundary slope, and anti-theft as an extra."
 affiliateUrl: ""
 officialUrl: https://navimow.com/products/navimow-i110
 image: /mowers/segway-navimow-i110.webp

@@ -13,6 +13,7 @@ navigation:
 wireFree: false
 whoItsFor: Hilly, complex lawns up to 0.9 acre that will bury perimeter wire in exchange for all-wheel drive and no RTK pole.
 verdict: AWD and a 70% in-lawn slope rating for medium yards that still need physical wire — loop wire and stakes are sold separately.
+cardSummary: "All-wheel drive for hilly yards up to 0.9 acre that will bury wire. The catch is the loop wire and stakes are sold separately."
 affiliateUrl: ""
 officialUrl: https://www.husqvarna.com/us/robotic-lawn-mowers/automower-435x-awd/
 image: /mowers/husqvarna-automower-435x-awd.webp

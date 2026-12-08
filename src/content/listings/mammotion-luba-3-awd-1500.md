@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Smaller, hilly, or obstacle-heavy yards up to about a third of an acre that need all-wheel drive and LiDAR, not a 2-acre RTK flagship.
 verdict: "Sloped lawns up to 0.37 acre (80% rated) that want AWD, a 15.7 in cut and 360° LiDAR without a required RTK antenna. The catch is price: on 11 Nov 2026 the LUBA mini 2 AWD 1500H had the same 0.37-acre and 80% ratings for $1,599, which is $800 less than this $2,399 High Version (a guest cart accepted this line on 20 Nov 2026 even though product.js reports it unavailable; it was sold out on 11 Oct 2026), and the LUBA 3 AWD 3000 Standard (0.75 acre) was $1,999 on sale from $2,799."
+cardSummary: "All-wheel-drive LiDAR mower for hilly yards up to 0.37 acre, with no required RTK antenna. The catch is that small coverage."
 affiliateUrl: ""
 officialUrl: https://us.mammotion.com/products/luba-3-awd-robot-lawn-mower?variant=50985017213226
 image: /mowers/mammotion-luba-3-awd-1500.webp

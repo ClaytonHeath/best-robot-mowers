@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Large US lawns up to the 2.5-acre rating on this H Version SKU that want all-wheel drive, a 15.7 in dual-disc cut, and RTK + UltraSense AI vision without burying perimeter wire — and that can site the included RTK station. Skip it if a listed LUBA 3 already covers the yard, or if a smaller sibling on the same PDP is enough — a guest cart still accepted 3000HX (0.75 acre, $2,599) and 5000HX (1.25 acres, $2,999) on 27 Nov 2026, even though product.js reports those variants unavailable.
 verdict: The 10000HX is the live-cart 2.5-acre LUBA 2 H Version — AWD for 80% slopes, a 15.7 in dual-disc cut, and RTK + vision in the box at $4,499 (13 Nov 2026). The catch is that it is the previous-generation LUBA 2, you have to site the included RTK station, the H Version will not cut below 2.2 in, and the same page still advertises a 1.25-acre-per-day figure next to this 2.5-acre variant.
+cardSummary: "Previous-generation all-wheel drive for up to 2.5 acres, if you site the included RTK station. The catch is it will not cut below 2.2 inches."
 affiliateUrl: ""
 officialUrl: https://us.mammotion.com/products/luba-2-awd-robot-lawn-mower?variant=49781963522346
 image: /mowers/mammotion-luba-2-awd-10000hx.webp
