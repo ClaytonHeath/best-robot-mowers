@@ -41,6 +41,10 @@ const acreCount = listingsForAcrePlus(listings).length;
         </p>
       </div>
       <nav class="guide-index" aria-label="Guides">
+        <a href={withBase("finder")}>
+          <span class="guide-index-label">Find your mower</span>
+          <span class="guide-index-hint">Lawn, slope, budget</span>
+        </a>
         <a href={withBase("deals")}>
           <span class="guide-index-label">Deals</span>
           <span class="guide-index-hint">{dealCount} below their high</span>

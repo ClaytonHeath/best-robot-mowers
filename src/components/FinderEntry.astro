@@ -1,0 +1,14 @@
+---
+interface Props {
+  href: string;
+  title?: string;
+  detail: string;
+}
+
+const { href, title = "Find your mower", detail } = Astro.props;
+---
+
+<p class="finder-entry">
+  <a href={href}>{title}</a>
+  <span>{detail}</span>
+</p>

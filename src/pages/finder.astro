@@ -1,0 +1,293 @@
+---
+import { getCollection } from "astro:content";
+import ListingCard from "../components/ListingCard.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { BROWSE_BANDS, browseBandId, publishedAwd, type FinderListing } from "../lib/finder";
+import { dealFor, formatIsoDate } from "../lib/priceHistory";
+import {
+  SITE_NAME,
+  absoluteUrl,
+  listingPath,
+  listingPhotoSrc,
+  pageBreadcrumbJsonLd,
+  shareImageSrc,
+  stringifyJsonLd,
+  withBase,
+} from "../lib/site";
+
+const published = (await getCollection("listings", ({ data }) => data.status === "published")).sort(
+  (a, b) =>
+    a.data.coverageAcres - b.data.coverageAcres ||
+    (a.data.priceUsd ?? Number.POSITIVE_INFINITY) - (b.data.priceUsd ?? Number.POSITIVE_INFINITY) ||
+    a.data.title.localeCompare(b.data.title),
+);
+
+const catalog: FinderListing[] = published.map((listing) => {
+  const deal = dealFor(listing.data.slug, listing.data.priceUsd);
+  return {
+    slug: listing.data.slug,
+    title: listing.data.title,
+    brand: listing.data.brand,
+    cardSummary: listing.data.cardSummary,
+    priceUsd: listing.data.priceUsd ?? null,
+    coverageAcres: listing.data.coverageAcres,
+    slopePercent: listing.data.slopePercent ?? null,
+    navigation: listing.data.navigation,
+    wireFree: listing.data.wireFree,
+    driveType: listing.data.driveType ?? null,
+    awd: publishedAwd(listing.data.driveType),
+    image: listingPhotoSrc(listing.data.slug, listing.data.image),
+    href: listingPath(listing.data.slug),
+    dealLabel: deal?.label ?? null,
+    dealAsOf: deal ? `as of ${formatIsoDate(deal.asOf)}` : null,
+  };
+});
+
+const bands = BROWSE_BANDS.map((band) => ({
+  ...band,
+  listings: published.filter((listing) => browseBandId(listing.data.coverageAcres) === band.id),
+})).filter((band) => band.listings.length > 0);
+
+const pageTitle = "Find your mower";
+const description =
+  "Match a robot mower to your lawn size, slope, and budget from published coverage and slope. Missing specs are not guessed.";
+
+const pageJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  name: pageTitle,
+  description,
+  url: absoluteUrl("finder"),
+  isPartOf: {
+    "@type": "WebSite",
+    name: SITE_NAME,
+    url: absoluteUrl(),
+  },
+};
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={description}
+  canonicalPath="finder"
+  ogImage={shareImageSrc()}
+  jsonLd={[pageJsonLd, pageBreadcrumbJsonLd(pageTitle, "finder")]}
+>
+  <script is:inline>
+    if (/[?&](?:acres|size)=/.test(location.search) && /[?&]slope=/.test(location.search)) {
+      document.documentElement.classList.add("finder-ranked");
+    }
+  </script>
+  <div class="wrap finder">
+    <header class="page-hero">
+      <h1>Find your mower.</h1>
+      <p class="lede">
+        Pick the lawn size, the steepest slope, and a budget. Matches use the coverage, slope, and price published on each listing. A spec that is not published is left out, not guessed. Cards link to the listing on this site.
+      </p>
+    </header>
+
+    <form id="finder-form" class="finder-form" method="get" action={withBase("finder")} autocomplete="off">
+      <fieldset>
+        <legend>Lawn size</legend>
+        <div class="chip-row">
+          <label class="chip">
+            <input class="visually-hidden" type="radio" name="unit" value="acres" checked />
+            Acres
+          </label>
+          <label class="chip">
+            <input class="visually-hidden" type="radio" name="unit" value="sqft" />
+            Sq ft
+          </label>
+        </div>
+        <div class="chip-row" role="group" aria-label="Lawn size presets">
+          <button class="chip" type="button" data-acres="0.1" data-label="0.1" aria-pressed="false">0.1</button>
+          <button class="chip" type="button" data-acres="0.25" data-label="0.25" aria-pressed="false">0.25</button>
+          <button class="chip" type="button" data-acres="0.5" data-label="0.5" aria-pressed="false">0.5</button>
+          <button class="chip" type="button" data-acres="1" data-label="1" aria-pressed="false">1</button>
+          <button class="chip" type="button" data-acres="1.5" data-label="1.5+" aria-pressed="false">1.5+</button>
+        </div>
+        <div class="finder-size">
+          <label for="lawn-size">Your lawn</label>
+          <input id="lawn-size" name="size" type="number" inputmode="decimal" min="0.01" max="20" step="0.01" />
+          <span id="lawn-suffix">acres</span>
+        </div>
+        <p id="size-help" class="finder-help">
+          1 acre is 43,560 square feet. 1.5+ sets the lawn to 1.5 acres — type a larger number if the lawn is bigger. Use the grass to be cut, not the whole lot.
+        </p>
+      </fieldset>
+
+      <fieldset aria-describedby="slope-help">
+        <legend>Steepest slope</legend>
+        <div class="chip-row">
+          <label class="chip">
+            <input class="visually-hidden" type="radio" name="slope" value="flat" required />
+            <span>Flat <span class="chip-note">Under 15%</span></span>
+          </label>
+          <label class="chip">
+            <input class="visually-hidden" type="radio" name="slope" value="moderate" />
+            <span>Moderate <span class="chip-note">15–35%</span></span>
+          </label>
+          <label class="chip">
+            <input class="visually-hidden" type="radio" name="slope" value="steep" />
+            <span>Steep <span class="chip-note">35–50%</span></span>
+          </label>
+          <label class="chip">
+            <input class="visually-hidden" type="radio" name="slope" value="very" />
+            <span>Very steep <span class="chip-note">50%+</span></span>
+          </label>
+        </div>
+        <p id="slope-help" class="finder-help">
+          Slope is rise divided by run. A rise of 1 foot over 4 feet of ground is 25%. Measure the steepest patch the mower has to climb, not the average of the yard. A phone measure level or a tape is enough. Flat, moderate, and steep ask for a published rating at the top of that band. Very steep asks for a rating above 50%, because the yard is steeper than a 50% machine can claim.
+        </p>
+      </fieldset>
+
+      <fieldset aria-describedby="budget-help">
+        <legend>Budget</legend>
+        <p class="finder-readout">
+          <output id="budget-readout" for="budget">No maximum</output>
+        </p>
+        <div class="finder-size">
+          <label for="budget">Maximum, USD</label>
+          <input id="budget" name="budget" type="number" inputmode="numeric" min="1" max="20000" step="1" placeholder="No maximum" />
+        </div>
+        <input
+          id="budget-range"
+          class="finder-range"
+          type="range"
+          min="500"
+          max="7000"
+          step="50"
+          value="7000"
+          aria-label="Budget slider, US dollars"
+          aria-valuetext="No maximum"
+        />
+        <div class="chip-row" role="group" aria-label="Budget presets">
+          <button class="chip" type="button" data-budget="1000" aria-pressed="false">$1,000</button>
+          <button class="chip" type="button" data-budget="1500" aria-pressed="false">$1,500</button>
+          <button class="chip" type="button" data-budget="2000" aria-pressed="false">$2,000</button>
+          <button class="chip" type="button" data-budget="3000" aria-pressed="false">$3,000</button>
+          <button class="chip" type="button" data-budget="5000" aria-pressed="false">$5,000</button>
+          <button class="chip" type="button" data-budget="" aria-pressed="true">No max</button>
+        </div>
+        <p id="budget-help" class="finder-help">
+          Leave blank for no cap. A price up to 15% over the cap is a near miss, not a match.
+        </p>
+      </fieldset>
+
+      <fieldset class="finder-span" aria-describedby="pref-help">
+        <legend>Preferences, optional</legend>
+        <div class="finder-checks">
+          <label class="finder-check">
+            <input id="pref-wire" type="checkbox" name="wire" value="1" />
+            Wire-free only
+          </label>
+          <label class="finder-check">
+            <input id="pref-awd" type="checkbox" name="awd" value="1" />
+            All-wheel drive
+          </label>
+        </div>
+        <div class="chip-row">
+          <label class="chip">
+            <input class="visually-hidden" type="radio" name="nav" value="" checked />
+            Any navigation
+          </label>
+          <label class="chip">
+            <input class="visually-hidden" type="radio" name="nav" value="rtk" />
+            RTK
+          </label>
+          <label class="chip">
+            <input class="visually-hidden" type="radio" name="nav" value="vision" />
+            Vision
+          </label>
+          <label class="chip">
+            <input class="visually-hidden" type="radio" name="nav" value="lidar" />
+            LiDAR
+          </label>
+        </div>
+        <p id="pref-help" class="finder-help">
+          Wire-free, navigation, and drive use the published fields only. All-wheel drive matches a drive type of AWD, all-wheel drive, or 4WD. If drive type is not on the listing, it is left out — the model name is not a substitute.
+        </p>
+      </fieldset>
+
+      <div class="finder-span finder-actions">
+        <button class="btn btn-primary" type="submit">Show matches</button>
+      </div>
+    </form>
+    <div id="finder-share" class="finder-share" hidden>
+      <label for="finder-url">Link to these filters</label>
+      <input id="finder-url" type="url" readonly value={absoluteUrl("finder")} />
+      <button id="finder-copy" type="button">Copy link</button>
+      <span id="finder-copy-status" role="status"></span>
+    </div>
+
+    <p class="finder-method">
+      A match needs published coverage at least as big as the lawn, a published slope that covers the band, and a price inside the budget. Coverage under 1.2 times the lawn still matches, and ranks after machines with more room, then by price, lowest first. A near miss fails one figure by a little: at most 15% over budget, coverage down to 85% of the lawn, or slope within 10 points. If a figure is missing, the line says not published.
+    </p>
+
+    <div id="finder-output">
+      <p id="finder-status" class="finder-status" role="status">
+        Set a lawn size and the steepest slope, then show matches. Without JavaScript, the lists below group every published mower by the coverage figure on its listing. That list does not apply slope or budget.
+      </p>
+      <div id="finder-empty" class="finder-empty" hidden>
+        <h2>No listing clears every filter.</h2>
+        <p>Nothing published here meets the lawn, slope, and budget together. The closest options are below, with the figure that misses.</p>
+      </div>
+      <section id="finder-matches" hidden>
+        <h2>Fits <span id="finder-match-count" class="finder-count"></span></h2>
+        <div id="finder-match-grid" class="listing-grid"></div>
+      </section>
+      <section id="finder-near" hidden>
+        <h2>Near misses</h2>
+        <p class="finder-help">These miss one published figure by a little. They are not matches.</p>
+        <div id="finder-near-grid" class="listing-grid"></div>
+      </section>
+      <section id="finder-closest" hidden>
+        <h2>Closest options</h2>
+        <p class="finder-help">Each line names the published figure that misses. A missing spec is not treated as a pass.</p>
+        <div id="finder-closest-grid" class="listing-grid"></div>
+      </section>
+    </div>
+
+    <p class="finder-browse-toggle">
+      <button id="finder-show-browse" type="button" hidden aria-expanded="false" aria-controls="finder-browse">
+        Browse by published coverage
+      </button>
+    </p>
+
+    <section id="finder-browse" aria-labelledby="browse-heading">
+      <h2 id="browse-heading">Browse by published coverage</h2>
+      <p class="finder-help">
+        Each mower is filed under the coverage the manufacturer publishes. A machine in a larger band can cover a smaller lawn. On these cards, a slope the manufacturer did not publish says “Not stated.” This list does not apply your slope or budget.
+      </p>
+      <nav class="chip-row finder-band-nav" aria-label="Coverage bands">
+        {
+          bands.map((band) => (
+            <a class="chip" href={`#coverage-${band.id}`}>
+              {band.title}
+            </a>
+          ))
+        }
+      </nav>
+      {
+        bands.map((band) => (
+          <section class="finder-band" id={`coverage-${band.id}`} aria-labelledby={`band-${band.id}`}>
+            <h3 id={`band-${band.id}`}>{band.title}</h3>
+            <p class="note">
+              {band.note} {band.listings.length} {band.listings.length === 1 ? "listing" : "listings"}.
+            </p>
+            <div class="listing-grid">
+              {band.listings.map((listing) => (
+                <ListingCard listing={listing} />
+              ))}
+            </div>
+          </section>
+        ))
+      }
+    </section>
+  </div>
+  <script is:inline type="application/json" id="finder-data" set:html={stringifyJsonLd(catalog)}></script>
+  <script>
+    import { mountFinder } from "../scripts/finder";
+    mountFinder();
+  </script>
+</BaseLayout>

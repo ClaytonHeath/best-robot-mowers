@@ -7,9 +7,10 @@
   "scripts": {
     "dev": "astro dev",
     "check:photos": "node scripts/check-listing-photos.mjs",
+    "check:finder": "node --experimental-strip-types scripts/check-finder.mts",
     "check:meta": "node scripts/check-meta-descriptions.mjs",
     "build:prices": "node scripts/build-price-history.mjs",
-    "build": "npm run build:prices && npm run check:photos && astro build && npm run check:meta",
+    "build": "npm run build:prices && npm run check:photos && npm run check:finder && astro build && npm run check:meta",
     "preview": "astro preview",
     "start": "serve dist -l tcp://0.0.0.0:${PORT:-8080}",
     "check": "astro check"
