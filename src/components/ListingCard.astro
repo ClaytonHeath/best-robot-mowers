@@ -9,7 +9,7 @@ interface Props {
 }
 
 const { listing } = Astro.props;
-const { slug, brand, title, verdict, coverageAcres, slopePercent, navigation, wireFree, priceUsd, image } =
+const { slug, brand, title, cardSummary, coverageAcres, slopePercent, navigation, wireFree, priceUsd, image } =
   listing.data;
 const specRows = scanSpecs(listing.data);
 ---
@@ -47,7 +47,7 @@ const specRows = scanSpecs(listing.data);
     </dl>
     <!-- Shown later, when a price history series exists. Keep hidden until then. -->
     <div class="price-spark" hidden></div>
-    <p class="verdict">{verdict}</p>
+    <p class="verdict">{cardSummary}</p>
     <div class="card-foot">
       <label class="compare-toggle">
         <input type="checkbox" data-compare value={slug} />

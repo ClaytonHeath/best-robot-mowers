@@ -12,6 +12,7 @@ navigation: rtk
 wireFree: true
 whoItsFor: Lawns up to 0.25 acre that want satellite RTKⁿ without burying perimeter wire or siting a property base station, knowing the cut is a 7.87-inch disc, the published work-area slope is 40%, and you still place the charging base and mount the included RTK antenna.
 verdict: "At $1,050.99 on sale from $2,099.99 (15 Oct 2026; it was $1,499.99 on 5 Oct), the KR161 is Kress's 0.25-acre Mission RTKⁿ: network RTK without a yard base station, no perimeter wire, a 7.87-inch cut, and a 40% work-area slope rating, with 4G on the spec table. The hard limit is that quarter-acre cap, the narrow deck, and a 40% slope that is well below the AWD class."
+cardSummary: "Network RTK for a quarter acre, no wire and no yard base station. The catch is that cap, a narrow disc, and a 40% slope."
 affiliateUrl: ""
 officialUrl: https://www.kress.com/en-us/kress-rtk%E2%81%BF-%C2%BC-acre-robotic-lawn-mower-kr161/
 image: /mowers/kress-rtkn-kr161.webp

@@ -12,6 +12,7 @@ export interface RelatedSource {
   coverageAcres: number;
   verdict: string;
   whoItsFor: string;
+  cardSummary: string;
   image?: string;
 }
 

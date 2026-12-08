@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Lawns up to about half an acre with moderate slopes that want network RTKⁿ plus camera obstacle awareness, no perimeter wire and no yard base station, and an edge-cutting deck that reduces trimming. The limits are a 40% slope rating, rear-wheel drive, and a half-acre-per-day capacity figure.
 verdict: "At $2,499.99 (21 Oct 2026), the KR272 is Kress's entry EyePilot: network RTKⁿ with vision-based obstacle awareness, no perimeter wire or yard base station, a ZeroTrim edge-cutting system, a 9.5 in cut, IPX6 and built-in 4G. The catch is the price for half an acre: Kress's own listed KR161 RTKⁿ covers a quarter acre for $1,050.99 on sale, and the KR272 is still rear-wheel drive with a 40% slope rating."
+cardSummary: "Network RTK for half an acre a day, with no wire and no yard base station. The catch is rear-wheel drive and a 40% slope."
 affiliateUrl: ""
 officialUrl: https://www.kress.com/en-us/kress-eyepilot-rtk%e2%81%bf-1-2-acre-robotic-lawn-mower-with-zerotrim-and-integrated-4g-kr272/
 image: /mowers/kress-eyepilot-rtkn-kr272.webp

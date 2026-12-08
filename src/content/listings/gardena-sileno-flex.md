@@ -12,6 +12,7 @@ navigation:
 wireFree: false
 whoItsFor: Compact US lawns in the published 0.2–0.3 acre band that will install the included boundary and guide wires, and that want a German-engineered, Bluetooth-scheduled mower for $599. Skip it if you want a wire-free map, a published slope rating, or a lawn larger than 0.3 acre.
 verdict: The SILENO flex is a live-cart US-market wired mower at $599 (15 Nov 2026) with dual AllCut discs and the wire kit in the box. The catch is that you still have to lay boundary and guide wire, the Bluetooth app only reaches 33 feet, coverage is only 0.2–0.3 acre depending on grass type, and the official US page does not publish slope, cut width, weight, noise or an IP rating.
+cardSummary: "Boundary-wire mower for compact lawns, with the wire kit in the box. The catch is you still trench the wire, and no slope is published."
 affiliateUrl: ""
 officialUrl: https://us.gardena.com/products/2025-sileno-flex-robotic-lawn-mower
 image: /mowers/gardena-sileno-flex.webp

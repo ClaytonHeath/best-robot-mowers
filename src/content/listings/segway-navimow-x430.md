@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Hilly or uneven lawns up to 1 acre that want wire-free all-wheel drive and a 17-inch dual-disc deck. Skip it if the yard is over an acre, or if a 24-inch-wide mower will not fit the paths.
 verdict: AWD 1-acre RTK mower with an 84% slope rating and a 17-inch cut; the catch is coverage and bulk — this is not the 1.5-acre X450, and the 24-inch body is a hard limit in tight gaps.
+cardSummary: "All-wheel-drive RTK for hilly lawns up to one acre, with a wide deck. The catch is the acreage cap and a body needing wide paths."
 affiliateUrl: ""
 officialUrl: https://navimow.com/products/navimow-x4-robot-lawn-mower?variant=45014269100169
 image: /mowers/segway-navimow-x430.webp

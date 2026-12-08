@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Small US lawns up to about 0.15 acre with slopes, roots or rough patches that want wire-free Network RTK + vision and all-wheel drive. Skip it past 0.15 acre (i210 AWD), on flat small lawns where the FWD i105 is enough, or if you want LiDAR.
 verdict: The i206 AWD is the cheapest AWD Navimow at $849 (20 Nov 2026, sale from $999), with a 45% slope rating at the boundary too, NRTK + vision and a 7.1 in cut. The catch is a 0.15-acre rating and a 2.55 Ah battery that mows about 60 min per charge.
+cardSummary: "Small all-wheel-drive Navimow for lawns up to 0.15 acre, with network RTK and vision. The catch is that acreage and about an hour per charge."
 affiliateUrl: ""
 officialUrl: https://navimow.com/products/navimow-i2-awd-robot-lawn-mower?variant=45014242820233
 image: /mowers/segway-navimow-i206-awd.webp

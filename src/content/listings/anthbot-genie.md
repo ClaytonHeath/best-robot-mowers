@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Wire-free yards around Anthbot’s recommended 600 m² (~0.15 acre / stated 1/7 acre) that can site an RTK reference station and charging dock — hard limits are this 600e’s marketed 0.22-acre / 900 m² ceiling and 45% max slope.
 verdict: A small-yard RTK + quad-camera Genie with a live $699 US cart price — the catch is coverage discipline (specs recommend 600 m² while the variant label markets 0.22 acre) and the 45% slope cap.
+cardSummary: "Small-yard RTK and quad-camera mower for a recommended 600 square meters. The catch is the marketed label is larger, and slope stops at 45%."
 affiliateUrl: ""
 officialUrl: https://www.anthbot.com/products/genie-robot-lawn-mower
 image: /mowers/anthbot-genie.webp

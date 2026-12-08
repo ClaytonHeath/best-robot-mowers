@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Small yards up to about 1/4 acre that want wire-free Full-band RTK + VSLAM mapping with stereo-vision obstacle avoidance and a published 45% work-area slope. Skip it if the lawn is over that rating, if you need all-wheel drive or steeper AWD grades, or if you want LiDAR-first mapping without an RTK reference station in the box.
 verdict: A wire-free US Q110H SKU with published ~0.25-acre capacity, 45% max slope, and RTK + vision navigation; the hard limit is coverage and drive — this is rear-wheel-drive Q-series, not the larger RockMow AWD siblings.
+cardSummary: "Wire-free RTK and vision mower for about a quarter acre. The catch is rear-wheel drive and a 45% slope, not an all-wheel-drive machine."
 affiliateUrl: ""
 officialUrl: https://garden.roborock.com/us/products/roborock-rockneo-q1
 image: /mowers/roborock-rockneo-q1.webp

@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Steep or uneven lawns up to about half an acre that want four-wheel drive with network RTKⁿ and camera obstacle awareness, no perimeter wire and no yard base station. The limits are a half-acre-per-day capacity figure, an 8.7 in cut, and a 41.45 lb machine.
 verdict: "At $2,999.99 (22 Oct 2026), the KR282 is the four-wheel-drive EyePilot: network RTKⁿ with vision-based obstacle awareness, no wire or yard base station, ZeroTrim edge cutting, an 84% slope rating, 2.4 in obstacle clearance, IPX6 and built-in 4G. The catch is that it costs $500 more than the listed two-wheel-drive EyePilot KR272 for the same half-acre-per-day capacity, with a narrower 8.7 in cut, more weight and a louder 62 dB rating."
+cardSummary: "Four-wheel-drive network RTK for lawns up to half an acre a day, no base station. The catch is that daily cap and a narrow cut."
 affiliateUrl: ""
 officialUrl: https://www.kress.com/en-us/kress-eyepilot-4x4-rtk%e2%81%bf-1-2-acre-robotic-lawn-with-zero-trim-and-integrated-4g-and-premium-security-kr282/
 image: /mowers/kress-eyepilot-4x4-rtkn-kr282.webp

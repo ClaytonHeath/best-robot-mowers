@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Wire-free yards around Anthbot’s recommended Genie 1000 footprint of 1000 m² (~0.25 acre / stated 1/4 acre) that can site an RTK reference station and on-lawn charging dock and want built-in 4G — hard limits are this SKU’s marketed 0.49-acre / 2000 m² ceiling and 45% max slope; not the already-listed Genie 600e (0.22-acre label / recommended 600 m²).
 verdict: A mid-size RTK + quad-camera Genie with a live $799 US cart price and 1-year free 4G — the catch is coverage discipline (specs recommend 1000 m² / 1/4 acre while the variant label markets 0.49 acre) and the shared 45% slope cap.
+cardSummary: "RTK and quad-camera mower for a recommended quarter acre. The catch is the marketed label is larger, and slope stops at 45%."
 affiliateUrl: ""
 officialUrl: https://www.anthbot.com/products/genie-robot-lawn-mower
 image: /mowers/anthbot-genie-1000.webp

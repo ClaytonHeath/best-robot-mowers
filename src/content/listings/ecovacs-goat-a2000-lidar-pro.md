@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: "Half-acre lawns (up to about 2,000 m²) that want wire-free LiDAR mapping and a built-in edge trimmer, with no RTK antenna to install. The limits are the 1/2-acre rating, a 50% (27°) work-area slope, a 20% virtual-boundary slope, and a ~13 in dual-disc cut on a 3.0 Ah battery."
 verdict: "A $1,999.99 official-list dual-LiDAR mower ($1,999.99 present and origin in the official US store on 2 Dec 2026, off $0.00, can_add_cart Y; the $1,329.00 / off $671.00 sale of 20 Nov 2026 has ended; it was full origin $1,999.99 on 21 Oct 2026 after the $1,452 promo of 30 Sep 2026 had ended) with TruEdge, no RTK station or perimeter wire, rated for 1/2 acre and 50% (27°) work slopes. Against its sibling ecovacs-goat-a3000-lidar-pro it covers less lawn (1/2 vs 3/4 acre), runs a smaller 3.0 Ah battery (~50 min per charge vs 7.5 Ah / 160 min), and costs $500 less than that sibling's $2,499.99 official list; cut width, slope ratings, IPX6, and TruEdge match."
+cardSummary: "Dual-LiDAR mower with an edge trimmer for half an acre and no RTK antenna. The catch is that rating and a 20% boundary slope."
 affiliateUrl: ""
 officialUrl: https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-a2000-lidar-pro
 image: /mowers/ecovacs-goat-a2000-lidar-pro.webp

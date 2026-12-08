@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: US lawns up to about 0.25 acre that want wire-free Network RTK + vision with all-wheel drive and a published 45% climb — the same acreage band as the FWD i110, but for uneven or steeper yards. Skip it if 0.15 acre is enough for the cheaper i206 AWD, if the yard needs LiDAR or a wider deck (i215 LiDAR), or if you only need FWD on flatter grass.
 verdict: The US i210 AWD is the 0.25-acre all-wheel-drive i2 cart at $999 on sale from $1,299 on 20 Nov 2026 (it was $1,099 on sale from $1,299 on 5 Nov 2026, $1,299 with no compare-at on 17 Oct 2026, and $1,049 on sale on 9 Oct 2026), with EFLS NRTK + VisionFence, a 5.1 Ah pack, 5 blades, and 45% work-area / boundary slopes; the catch is mainly the 0.25-acre ceiling, and at $999 it undercuts the FWD i110 list price of $1,099.
+cardSummary: "All-wheel-drive network RTK and vision for uneven US lawns up to a quarter acre, with a 45% climb. The catch is that quarter-acre ceiling."
 affiliateUrl: ""
 officialUrl: https://navimow.com/products/navimow-i2-awd-robot-lawn-mower?variant=45014242853001
 image: /mowers/segway-navimow-i210-awd.webp

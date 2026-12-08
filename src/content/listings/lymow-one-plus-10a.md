@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Steep, rough or overgrown lawns that need this 10A version's 1.73-acre-per-day rating and track drive (100% / 45°), rather than the slower-charging 5A at 1.1 acres per day. You still site and power the included RTK station, and the machine is 78.5 lb.
 verdict: "The One Plus 10A is $3,199 official list (the $2,499 sale against a $3,199 compare-at has ended on the official US store on 2 Dec 2026; official guest cart/add.js was HTTP 429 after a warm; it was $2,499 on 11 Nov 2026 and $2,599 on 21 Oct 2026) for the same tracked RTK + vision mower as the [One Plus 5A](https://www.bestlawnrobots.com/mowers/lymow-one-plus-5a/) (`lymow-one-plus-5a`), with a 90-minute charge and a 1.73-acre-per-day rating. The catch is the RTK station and the $200 gap over the 5A's $2,999 official list on 2 Dec 2026 — pay it only if the lawn needs that daily rate."
+cardSummary: "Tracked RTK and vision mower for steep lawns at about 1.73 acres a day. The catch is siting and powering the included RTK station."
 affiliateUrl: ""
 officialUrl: https://www.lymow.com/products/lymow-one-plus-robotic-lawn-mower?variant=47332598743275
 image: /mowers/lymow-one-plus-10a.webp

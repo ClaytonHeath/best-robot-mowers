@@ -13,6 +13,7 @@ navigation:
 wireFree: true
 whoItsFor: Half-acre systematic lawns (about a quarter acre if irregular) that want EPOS virtual boundaries and no buried perimeter wire.
 verdict: Wire-free EPOS for 0.5-acre systematic mowing — 0.25-acre irregular rating, 45% in-lawn / 15% at-boundary slope, and the included EPOS reference station are the real limits.
+cardSummary: "Wire-free EPOS mower for half an acre mowed systematically. The catch is a quarter-acre irregular rating, a 15% boundary slope, and the reference station."
 affiliateUrl: ""
 officialUrl: https://www.husqvarna.com/us/robotic-lawn-mowers/automower-410-iq/
 image: /mowers/husqvarna-automower-410-iq.webp

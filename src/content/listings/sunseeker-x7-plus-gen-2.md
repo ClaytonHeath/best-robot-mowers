@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: "Mowable lawns up to 1.5 acres with slopes up to 70% (35°), tree cover, or several mowing areas, where wire-free RTK + vision navigation, AWD and built-in 4G-GPS anti-theft are wanted. You still complete mapping and a positioning setup and find spots for the charging station and positioning equipment. If your grass is 0.75 acre or less, the X7 Gen 2 has the same core hardware for $700 less."
 verdict: "At USD 2,999 on the official US page on 20 Oct 2026 (dealer purchase only; it was $3,299 in the official store, sold out on 16 Oct 2026), the X7 Plus Gen 2 is Sunseeker's 1.5-acre AWD mower. It has RTK + VSLAM 2.0 navigation, a 14 in dual-disc cut, 0.8–4.0 in app height, a 70% (35°) slope rating, IPX5, 60 dB(A) and 4G-GPS anti-theft included. The catches are a positioning setup the FAQ requires even though the included list shows no reference station, possible edge trimming, and no published weight."
+cardSummary: "All-wheel-drive RTK and vision for up to 1.5 acres and steep slopes, cellular anti-theft included. The catch is the positioning setup and edge trimming."
 affiliateUrl: ""
 officialUrl: https://sunseekerelite.com/us/x7-gen-2
 image: /mowers/sunseeker-x7-plus-gen-2.webp

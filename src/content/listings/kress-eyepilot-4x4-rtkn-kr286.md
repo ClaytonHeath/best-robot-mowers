@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Steep or uneven lawns of about 1.5 acres per day (up to 2.5 acres across 48 hours) that want four-wheel drive with network RTKⁿ and camera obstacle awareness, no perimeter wire and no yard base station, and an edge-cutting deck. The limits are that the 2.5-acre headline is a 48-hour figure, the deck is 9.5 in wide, and the machine weighs 44.53 lb.
 verdict: "At $4,299.99 (26 Oct 2026), the KR286 is the largest EyePilot 4×4: network RTKⁿ with vision-based obstacle awareness, no wire or yard base station, ZeroTrim edge cutting, a 4-blade 9.5 in deck, a 10 Ah battery with 7 A charging, an 84% slope rating, 2.4 in obstacle clearance, IPX6 and built-in 4G. The catch is that its 2.5-acre headline is a 48-hour figure (1.5 acres in 24 hours), the two-wheel-drive EyePilot KR276 matches that 1.5-acre daily capacity for $700 less ($3,599.99), and the 1-acre EyePilot 4×4 KR284 is also $700 cheaper at $3,599.99."
+cardSummary: "Four-wheel-drive network RTK for steep lawns of about 1.5 acres a day. The catch is the 2.5-acre headline is a two-day rating."
 affiliateUrl: ""
 officialUrl: https://www.kress.com/en-us/kress-eyepilot-4x4-rtk%e2%81%bf-2-5-acre-robotic-lawn-mower-with-zero-trim-and-integrated-4g-and-premium-security-kr286/
 image: /mowers/kress-eyepilot-4x4-rtkn-kr286.webp

@@ -13,6 +13,7 @@ navigation:
 wireFree: true
 whoItsFor: Steep 1.3-acre systematic lawns (about 0.9 acre if irregular) that need all-wheel drive and EPOS virtual boundaries instead of buried perimeter wire.
 verdict: Wire-free EPOS AWD for 1.3-acre systematic mowing — 0.9-acre irregular rating, 70% in-lawn / 50% at-boundary slope, IPX4 (not hose-wash), and the included EPOS reference station are the real limits.
+cardSummary: "Wire-free EPOS all-wheel drive for about 1.3 acres mowed systematically. The catch is a 0.9-acre irregular rating and sealing that is not a hose wash."
 affiliateUrl: ""
 officialUrl: https://www.husqvarna.com/us/robotic-lawn-mowers/automower-435-iq-awd/
 image: /mowers/husqvarna-automower-435-iq-awd.webp

@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Mid-size open suburban wire-free yards around Anthbot’s published N8 recommended footprint of 1,500 m² (~0.37 acre / 3/8 acre) that want Full-Band RTK + dual vision plus mow/mulch/collect/sweep with a 23L auto-dump bag — hard limits are that 1,500 m² ceiling and 45% max slope; not a Genie SKU and not listed M5 / M5 LiDAR / M9.
 verdict: A live-cart N-series collector mower with a $1,359 US base price (11 Nov 2026; it was $1,699 on 14 Sep 2026), published 1,500 m² / 3/8-acre recommended yard, 7.9 in cut, and 45% slope — the catch is staying inside that 1,500 m² ceiling and not mixing Genie or M-series SKUs into this listing.
+cardSummary: "RTK and vision collector mower for a recommended 0.37 acre, with a dump bag. The catch is that area ceiling and a 45% slope."
 affiliateUrl: ""
 officialUrl: https://anthbot.com/products/n8-robot-lawn-mower
 image: /mowers/anthbot-n8.webp

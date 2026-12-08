@@ -15,7 +15,7 @@ const { items } = Astro.props;
     <section class="related" aria-label="Related listings">
       <h2>Related listings</h2>
       <div class="related-grid">
-        {items.map(({ listing, reason }) => (
+        {items.map(({ listing }) => (
           <article class="card">
             <ProductPhoto
               src={listingPhotoSrc(listing.slug, listing.image)}
@@ -30,7 +30,7 @@ const { items } = Astro.props;
               <h3>
                 <a href={listingPath(listing.slug)}>{listing.title}</a>
               </h3>
-              <p class="verdict">{reason}</p>
+              <p class="verdict">{listing.cardSummary}</p>
               <div class="card-foot">
                 <a href={listingPath(listing.slug)}>Full listing</a>
               </div>

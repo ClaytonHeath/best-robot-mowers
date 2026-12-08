@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Compact urban/suburban wire-free yards around Anthbot’s published M5 footprint of up to 500 m² (~0.12 acre) that want full-band RTK + dual vision, built-in 4G / Network RTK, and a small chassis for narrow passages — hard limits are that 500 m² ceiling and 45% max slope; not a Genie-series SKU and not the M5 LiDAR or M9 siblings.
 verdict: A compact RTK + dual-vision M-series mower with a live $549 US cart price (11 Nov 2026; it was $679 on 21 Oct 2026), 7.9 in cut, and published 45% slope — the catch is the small-yard ceiling (up to 500 m² / ~0.12 acre) and keeping package bundles off this base-SKU price.
+cardSummary: "Compact RTK and dual-vision mower for an eighth acre and narrow passages. The catch is that ceiling and a 45% slope."
 affiliateUrl: ""
 officialUrl: https://anthbot.com/products/m5-robot-lawn-mower
 image: /mowers/anthbot-m5.webp

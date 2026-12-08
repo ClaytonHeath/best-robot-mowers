@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Compact enclosed urban/suburban wire-free yards around Anthbot’s published M5 LiDAR footprint of up to 500 m² (~0.12 acre / 1/8 acre) that want 360° LiDAR + dual vision without an RTK station — hard limits are that 500 m² ceiling and 45% max slope; not the listed base M5 (RTK), M9, Genie line, or ECOVACS GOAT A3000 LiDAR PRO.
 verdict: A compact live-cart LiDAR M-series mower with a $759 US base price (11 Nov 2026; it was $949 with no sale on 2 Nov, and $799 on sale on 21 Oct), published 500 m² / 1/8-acre yard, 7.9 in cut, and 45% slope — the catch is the small-yard ceiling and keeping it distinct from the cheaper RTK base M5 and the larger M9 / Genie SKUs.
+cardSummary: "Compact LiDAR and vision mower for up to an eighth acre, with no RTK station. The catch is that ceiling and a 45% slope cap."
 affiliateUrl: ""
 officialUrl: https://anthbot.com/products/m5-lidar-robot-lawn-mower
 image: /mowers/anthbot-m5-lidar.webp

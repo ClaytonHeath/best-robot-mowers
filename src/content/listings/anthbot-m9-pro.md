@@ -15,6 +15,7 @@ navigation:
 wireFree: true
 whoItsFor: Wire-free yards up to Anthbot's published 1000 m² (1/4 acre) that have trees, walls, or other spots where RTK alone drops out, and want 360° LiDAR + NetRTK + AI vision with 4G, a 65 cm (25.6 in) narrowest passage and a 45% slope limit. Not for yards past 1000 m², and not the cheaper RTK + vision base M9.
 verdict: A $1,199 (11 Nov 2026; it was $1,399 on 30 Oct 2026) live-cart step up from the base M9 that adds 360° LiDAR to RTK/NetRTK and vision for shaded yards up to 1/4 acre, with the same 7.9 in disc and 45% slope. The catch is that it costs $550 more than the base M9 for the same 1000 m² ceiling, and Anthbot publishes no weight or battery specs for it.
+cardSummary: "LiDAR plus RTK and vision for a quarter acre where shade breaks RTK. The catch is the same area ceiling as the base M9."
 affiliateUrl: ""
 officialUrl: https://anthbot.com/products/m9-pro-robot-lawn-mower
 image: /mowers/anthbot-m9-pro.webp

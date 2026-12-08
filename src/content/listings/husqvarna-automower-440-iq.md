@@ -13,6 +13,7 @@ navigation:
 wireFree: true
 whoItsFor: Lawns up to 2 acres of systematic mowing (about 1 acre if the layout is irregular) that want EPOS virtual boundaries and no buried perimeter wire.
 verdict: Wire-free EPOS for up to 2-acre systematic mowing — 1-acre irregular rating, 45% in-lawn / 15% at-boundary slope, and the included EPOS reference station are the real limits.
+cardSummary: "Wire-free EPOS mower for up to two acres mowed systematically. The catch is about one acre if irregular, and only 15% at the boundary."
 affiliateUrl: ""
 officialUrl: https://www.husqvarna.com/us/robotic-lawn-mowers/automower-440-iq/
 image: /mowers/husqvarna-automower-440-iq.webp

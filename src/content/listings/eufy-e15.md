@@ -11,6 +11,7 @@ navigation: vision
 wireFree: true
 whoItsFor: Small, flat lawns up to 0.2 acre (8,700 sq ft) with grass other than St. Augustine or dense Zoysia, where the owner wants camera-only mapping with no boundary wire, no RTK antenna to site, and a five-minute setup.
 verdict: "At its $1,799.99 list price (on 22 Oct 2026 the auto-applied code WS24T28801A11 took $700 off, bringing the guest cart to $1,099.99; it was $400 off on 20 Oct 2026 and absent on 17–19 Oct 2026), the E15 is a vision-only mower: no wire and no RTK, with an 8-inch cut and 1–3 in height. The catch is how narrow the fit is. It is rated for 0.2 acre, slopes under 18°, and mostly flat ground (bumps under 1.2 in), and eufy says it is not suitable for St. Augustine or dense Zoysia."
+cardSummary: "Camera-only mower for lawns up to 0.2 acre, with no wire and no RTK. The catch is gentle slopes and no St. Augustine or Zoysia."
 affiliateUrl: ""
 officialUrl: https://www.eufy.com/products/t28801a1?variant=44697729269946
 image: /mowers/eufy-e15.webp

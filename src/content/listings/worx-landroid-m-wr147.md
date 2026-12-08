@@ -13,6 +13,7 @@ navigation:
 wireFree: false
 whoItsFor: Quarter-acre lawns that will bury perimeter wire and already live in the Worx 20V PowerShare system.
 verdict: A wire-install quarter-acre Landroid with pegs in the box — 30% slope and an 18 cm deck are the hard limits.
+cardSummary: "Boundary-wire mower for a quarter acre in the Worx system, pegs in the box. The catch is a 30% slope and an 18 cm deck."
 affiliateUrl: ""
 officialUrl: https://www.worx.com/landroid-m-1-4-acre-20v-cordless-robotic-lawn-mower-wr147.html
 image: /mowers/worx-landroid-m-wr147.webp

@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Small, fairly flat suburban lawns up to 0.2 acre that want wire-free 360° LiDAR + AI vision mapping with no RTK antenna or boundary wire. The limits are 0.2 acre per map, 45% slopes on rear-wheel drive, and a published edge gap of under 4.3 inches, so plan to string-trim the borders.
 verdict: A $1,099 wire-free LiDAR mower for 0.2-acre yards with a 7.9-inch cut and a 45% climb rating. The catch is that MOVA's own LiDAX Ultra 1000 ($1,299 official list in the same US cart on 2 Dec 2026, $200 more) is rated for 0.25 acre with an edge gap under 2 inches.
+cardSummary: "Wire-free LiDAR mower for fairly flat lawns up to 0.2 acre. The catch is rear-wheel drive, a 45% slope, and an edge you still trim."
 affiliateUrl: ""
 officialUrl: https://us.mova.tech/products/mova-lidax-pro-800-robotic-lawn-mower?variant=47666572099820
 image: /mowers/mova-lidax-pro-800.webp

@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Large wire-free yards up to Yarbo’s marketed Max Mowing Size of 6 acres (25,000 m²) that will run the modular Yarbo Core with the Lawn Mower Pro deck and site the included Data Center (local RTK) or use NetRTK where available — hard limits are that 6-acre ceiling, 70% (35°) max climbing ability, and the premium modular system price/weight.
 verdict: A modular tracked-core + Lawn Mower Pro deck for very large lawns with official US cart pricing and published RTK + vision (PPVS) navigation — the catch is you are buying a Core-plus-module system (not a one-piece mower), and max coverage/slope are the hard yard-fit gates.
+cardSummary: "Modular core plus mower deck for very large wire-free lawns, up to six acres. The catch is a system, not a one-piece mower."
 affiliateUrl: ""
 officialUrl: https://www.yarbo.com/products/yarbo-lawn-mower-pro
 image: /mowers/yarbo-lawn-mower-pro.webp

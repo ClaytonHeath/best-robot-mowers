@@ -15,6 +15,7 @@ navigation:
 wireFree: true
 whoItsFor: Large or divided lawns up to 1.25 acres that need all-wheel drive, 50-zone management, and LiDAR-backed NetRTK navigation without a perimeter wire.
 verdict: The 5000 Standard is the acre-class LUBA 3, but its $3,299 price (guest cart accepted 20 Nov 2026; product.js unavailable; it was sold out on 14 Oct 2026) and 1.0–2.7-inch cutting range make it a poor fit for smaller lawns or grass kept above 2.7 inches.
+cardSummary: "All-wheel-drive LiDAR mower for divided lawns up to 1.25 acres. The catch is cutting stops at 2.7 inches, a poor fit for taller grass."
 affiliateUrl: ""
 officialUrl: https://us.mammotion.com/products/luba-3-awd-robot-lawn-mower?variant=50985073443114
 image: /mowers/mammotion-luba-3-awd-5000.webp

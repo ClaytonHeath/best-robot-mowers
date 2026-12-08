@@ -15,6 +15,7 @@ navigation:
 wireFree: true
 whoItsFor: "Lawns up to about a quarter acre with trees, narrow side passages or patchy satellite signal, where you want LiDAR plus network RTK plus camera navigation with no boundary wire and no antenna to site. The hard limit: it is rated for 45% inside the work area but only 25% at the boundary, and it is not AWD."
 verdict: "At $1,799, the H210 is the quarter-acre H2. It has solid-state LiDAR, network RTK and vision with no wire and no antenna, an 8.66-inch cut, IP66 and 60 dB(A). The 5.1 Ah pack is rated for about 110 minutes per charge. The catch: it is not AWD, it is rated for 25% at the boundary (45% inside), and the standard deck starts at 2 inches unless you fit the included low-cutting kit."
+cardSummary: "LiDAR, network RTK, and vision for a quarter acre, with no antenna. The catch is no all-wheel drive, and only 25% slope at the boundary."
 affiliateUrl: ""
 officialUrl: https://navimow.com/products/navimow-h2-robot-lawn-mower?variant=45014291382409
 image: /mowers/segway-navimow-h210.webp

@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: "Half-acre lawns with slopes up to 60% (30°), trees, and several zones, where AWD and wire-free RTK + vision navigation are wanted for well under $2,000. You need a spot with a clear view of the sky for the RTK antenna and Wi-Fi at the charging base. The limits are the 0.5-acre rating, an 8.6 in cut, and a 1.6–3.2 in height range."
 verdict: "At $1,999.99 official list (5 Dec 2026; it was $1,399.99 on sale from $1,999.99 on 15 Nov 2026, $1,499.99 on 17 Oct 2026 and $1,399.99 on 12 Oct 2026), the X5 is an AWD, wire-free RTK + vision mower rated for half an acre and 60% (30°) slopes, with an offset edge blade and up to 100 zones. The catches are the narrow 8.6 in cut and the RTK antenna you have to site. Sunseeker's US page also doesn't publish weight, noise, battery, or ingress rating."
+cardSummary: "All-wheel-drive RTK and vision for half an acre, slopes up to 60%. The catch is a narrow cut and an antenna you have to site."
 affiliateUrl: ""
 officialUrl: https://shopsunseekertech.com/products/x5-wireless-robot-lawn-mower-0-5-acres?variant=50356347830589
 image: /mowers/sunseeker-x5.webp

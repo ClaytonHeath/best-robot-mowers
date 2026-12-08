@@ -12,6 +12,7 @@ navigation: vision
 wireFree: true
 whoItsFor: "Small, simple lawns up to 0.15 acre with clear edges and slopes under 42% (22°), where you want a camera-guided mower with no wire, no RTK antenna and a plug-in-and-start setup for under $1,000. Open or unclear boundaries need the included magnetic strips. Sunseeker says daylight use works best and the lawn should be kept clear of toys, branches and debris."
 verdict: "At $999.99 official list (5 Dec 2026; it was $799.99 on sale from $999.99 on 15 Oct 2026), the V3 is Sunseeker's entry vision-only mower. It rates 0.15 acre and 42% (22°) slopes, runs at 55 dB(A) with IPX5 and 100 zones, and comes with magnetic strips for unclear edges. The catches are the small rating, a daylight-preferred camera system, and a US page that doesn't publish cutting width, cutting height, weight or battery."
+cardSummary: "Vision-only mower for simple lawns up to 0.15 acre, no wire or antenna. The catch is that small rating and strips when edges are unclear."
 affiliateUrl: ""
 officialUrl: https://shopsunseekertech.com/products/v3-robot-lawn-mower-0-15acre-readygo?variant=49970131894589
 image: /mowers/sunseeker-v3.webp

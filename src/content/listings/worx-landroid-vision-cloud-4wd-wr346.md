@@ -14,6 +14,7 @@ navigation:
 wireFree: true
 whoItsFor: Sloped or multi-zone lawns up to 1.5 acres where RTK Cloud reaches your address and you want four-wheel drive with built-in 4G, an 8 Ah PowerShare battery, and no yard RTK antenna or perimeter wire, knowing the cutting disc is still only 8.7 inches wide.
 verdict: "At $3,699.99, the WR346 is the 1.5-acre flagship of Worx's Vision Cloud 4WD lineup: RTK Cloud plus stereo vision, four-wheel drive rated for 84% slopes, built-in 4G, and an 8 Ah battery with a 230 W / 7 A charger (65-minute charge) for $700 more than the 1-acre WR344. The catches are that RTK Cloud must cover your address, the 8.7-inch cut is narrow for 1.5 acres, and Worx's manual advises against slopes over 15° with the included Cut-to-Zero edge module fitted."
+cardSummary: "Four-wheel-drive cloud RTK for sloped lawns up to 1.5 acres, cellular built in. The catch is cloud coverage and a narrow cut."
 affiliateUrl: ""
 officialUrl: https://www.worx.com/en-us/worxus/landroid-vision-cloud-4wd-1-1-2-acre
 image: /mowers/worx-landroid-vision-cloud-4wd-wr346.webp
