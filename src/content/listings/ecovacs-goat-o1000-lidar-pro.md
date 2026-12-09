@@ -4,19 +4,19 @@ brand: ECOVACS
 slug: ecovacs-goat-o1000-lidar-pro
 model: GOAT O1000 LiDAR PRO (MR2508C, SKU GO1000LP)
 status: published
-priceUsd: 1499.99
-priceNote: "Official US store / __NEXT_DATA__ and schema.org Offer price on 2 Dec 2026 (AWST) for the mower-only GOAT O1000 LiDAR PRO (SKU GO1000LP, UPC 850077202353, ECOVACS product id 1193): $1,499.99 present / $1,499.99 origin, off $0.00, no coupons, can_add_cart Y (the $949.00 present / $1,499.99 origin, off $551.00, sale has ended on the official PDP). Tax and shipping are excluded. It was $949.00 present / $1,499.99 origin, off $551.00, with no coupons on 20 Nov 2026. It was $1,499.99 for both original and present price, with no discount, on 29 Sep 2026. The same page also sells an 'O1000 LiDAR PRO & Accessories' bundle and the separate O1000 RTK Care Kit, which is the RTK-navigation O1000 plus a spare blade kit ($999.99 official list in ECOVACS' US store on 2 Dec 2026; it was $630.00 against a $999.99 origin on 20 Nov 2026). Neither is this listing."
+priceUsd: 949
+priceNote: "Official US store / __NEXT_DATA__ and schema.org Offer price on 9 Dec 2026 (AWST) for the mower-only GOAT O1000 LiDAR PRO (SKU GO1000LP, UPC 850077202353, ECOVACS product id 1193): $949.00 present / $1,499.99 origin, off $551.00, can_add_cart Y (schema.org Offer $949 InStock), on ECOVACS' official 'Daily Sale' (activity 19311), which runs 8 Dec 2026 00:00 to 10 Dec 2026 23:59 US Pacific (11 Dec 2026 15:59 AWST); the sale ends 10 Dec 2026. It was $1,499.99 present / $1,499.99 origin, off $0.00, no coupons, on 2 Dec 2026. Tax and shipping are excluded. It was $949.00 present / $1,499.99 origin, off $551.00, with no coupons on 20 Nov 2026. It was $1,499.99 for both original and present price, with no discount, on 29 Sep 2026. The same page also sells an 'O1000 LiDAR PRO & Accessories' bundle and the separate O1000 RTK Care Kit, which is the RTK-navigation O1000 plus a spare blade kit ($630.00 against a $999.99 origin on the same Daily Sale on 9 Dec 2026; it was $999.99 official list on 2 Dec 2026 and $630.00 on 20 Nov 2026). Neither is this listing."
 coverageAcres: 0.25
 slopePercent: 45
 navigation: lidar
 wireFree: true
 whoItsFor: "Small lawns up to about a quarter acre (1,000 m²) that want wire-free LiDAR mapping and a built-in edge trimmer, with no RTK antenna to install. The limits are the 0.25-acre rating, a 45% (24°) work-area slope, and an 8.66 in cut."
-verdict: "A $1,499.99 official-list dual-LiDAR mower with a TruEdge string trimmer and no RTK station or perimeter wire, rated for 1/4 acre and 45% (24°) slopes. The catch is price per acre: the listed ecovacs-goat-a2000-lidar-pro is $1,999.99 official list for a 1/2-acre rating on 2 Dec 2026 (it was $1,329.00 against a $1,999.99 origin on 20 Nov 2026; its $1,452 promo of 30 Sep 2026 has ended)."
+verdict: "A $949.00 Daily Sale dual-LiDAR mower ($1,499.99 origin on 9 Dec 2026; the sale ends 10 Dec 2026; it was $1,499.99 official list on 2 Dec 2026) with a TruEdge string trimmer and no RTK station or perimeter wire, rated for 1/4 acre and 45% (24°) slopes. The catch is price per acre: the listed ecovacs-goat-a2000-lidar-pro is $1,999.99 official list for a 1/2-acre rating on 2 Dec 2026 (it was $1,329.00 against a $1,999.99 origin on 20 Nov 2026; its $1,452 promo of 30 Sep 2026 has ended)."
 cardSummary: "Wire-free dual-LiDAR mower with an edge trimmer for a quarter acre and no RTK antenna. The catch is that quarter-acre rating and a 45% slope."
 affiliateUrl: ""
 officialUrl: https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-o1000-lidar-pro
 image: /mowers/ecovacs-goat-o1000-lidar-pro.webp
-updated: 2026-12-02
+updated: 2026-12-09
 cuttingWidthIn: 8.66
 cuttingHeight: "1.18–3.15 in (30–80 mm), electric adjustment"
 noiseDb: 61

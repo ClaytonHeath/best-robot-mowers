@@ -4,7 +4,7 @@ brand: Worx
 slug: worx-landroid-m-wr147
 model: WR147
 status: published
-priceUsd: 1199
+priceUsd: 1199.99
 priceNote: Official Worx US Display/Offer $1,199.99 for WR147 (Landroid M – 1/4 Acre, catalog entry 3074457345616683690) on 27 Oct 2026 (AWST), unchanged from 5 Sep 2026; list and offer are the same on the selected SKU. Inventory API reports Unavailable (availableQuantity 0.0) — out of stock, but the official price is published. Same configurable S/M/L PDP also sells WR165 ($999.99) and WR155 ($1,499.99 list). Parent “as low as” $999.99 is WR165 — use the WR147 selected-SKU price, not the family floor.
 coverageAcres: 0.25
 slopePercent: 30
