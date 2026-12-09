@@ -106,7 +106,7 @@ function yarboFaqs(listing: Listing): FaqItem[] {
   return [
     {
       question: "How much does the Yarbo Lawn Mower Pro cost?",
-      answer: `The official US cart price recorded here is ${price} on ${checked} for SKU YAR-Y40-LM, the Yarbo Core plus Lawn Mower Pro module, against a $5,999.00 compare-at (sale price as of 5 Dec 2026; no fixed end date published). It was $4,899.00 against a $5,999.00 compare-at on 20 Nov 2026. It was $5,999.00 with no compare-at on 4 Nov 2026. It was $5,499.00 against a $5,999.00 compare-at on 8 Sep 2026, so that sale has ended.${stockSentence(note)} This SKU is not the $7,199 All-Season Pro 4-in-1 (Lawn Mower Pro + Snow Blower + Blower).`,
+      answer: `The official US cart price recorded here is ${price} on ${checked} for SKU YAR-Y40-LM, the Yarbo Core plus Lawn Mower Pro module, with no compare-at (the $5,099.00 sale against a $5,999.00 compare-at has ended). It was $5,099.00 against a $5,999.00 compare-at on 5 Dec 2026. It was $4,899.00 against a $5,999.00 compare-at on 20 Nov 2026. It was $5,999.00 with no compare-at on 4 Nov 2026. It was $5,499.00 against a $5,999.00 compare-at on 8 Sep 2026, so that sale has ended.${stockSentence(note)} This SKU is not the $7,199 All-Season Pro 4-in-1 (Lawn Mower Pro + Snow Blower + Blower).`,
     },
     {
       question: "How large a lawn is the Yarbo Lawn Mower Pro rated for?",
@@ -375,7 +375,7 @@ function a3Awd1000Faqs(listing: Listing): FaqItem[] {
   if (!body) throw new Error("A3 AWD 1000 listing body is missing; FAQ cannot be checked against it.");
   const note = data.priceNote;
   const label = "A3 AWD 1000 FAQ";
-  if (data.priceUsd !== 1399.99) throw new Error(`${label} expected priceUsd 1399.99`);
+  if (data.priceUsd !== 1099.99) throw new Error(`${label} expected priceUsd 1099.99`);
   if (data.coverageAcres !== 0.25) throw new Error(`${label} expected coverageAcres 0.25`);
   if (data.slopePercent !== 80) throw new Error(`${label} expected slopePercent 80`);
   if (data.cuttingWidthIn !== 7.9) throw new Error(`${label} expected cuttingWidthIn 7.9`);
@@ -431,7 +431,7 @@ function a3Awd1000Faqs(listing: Listing): FaqItem[] {
     },
     {
       question: "How much does the Dreame A3 AWD 1000 cost?",
-      answer: `The official US cart price recorded here is ${price} on ${checked} for SKU 010901AA000225, variant A3 AWD 1000 - 0.25 Acre, against a $1,999.99 compare-at (sale price as of 5 Dec 2026; no fixed end date published). It was $1,099.99 on 20 Nov 2026, $1,399.99 on 16 Oct 2026 and $1,599.99 on 18 Sep 2026. Not labeled MSRP.`,
+      answer: `The official US cart price recorded here is ${price} on ${checked} for SKU 010901AA000225, variant A3 AWD 1000 - 0.25 Acre, against a $1,999.99 compare-at (sale price as of 9 Dec 2026; no fixed end date published). It was $1,399.99 on 5 Dec 2026, $1,099.99 on 20 Nov 2026, $1,399.99 on 16 Oct 2026 and $1,599.99 on 18 Sep 2026. Not labeled MSRP.`,
     },
     {
       question: "How does the Dreame A3 AWD 1000 compare with the listed A3 AWD 2000 and A3 AWD Pro 3500?",
@@ -454,7 +454,7 @@ function a3Awd2000Faqs(listing: Listing): FaqItem[] {
   if (!body) throw new Error("A3 AWD 2000 listing body is missing; FAQ cannot be checked against it.");
   const note = data.priceNote;
   const label = "A3 AWD 2000 FAQ";
-  if (data.priceUsd !== 1699.99) throw new Error(`${label} expected priceUsd 1699.99`);
+  if (data.priceUsd !== 1529.99) throw new Error(`${label} expected priceUsd 1529.99`);
   if (data.coverageAcres !== 0.5) throw new Error(`${label} expected coverageAcres 0.5`);
   if (data.slopePercent !== 80) throw new Error(`${label} expected slopePercent 80`);
   if (data.cuttingWidthIn !== 7.9) throw new Error(`${label} expected cuttingWidthIn 7.9`);
@@ -510,7 +510,7 @@ function a3Awd2000Faqs(listing: Listing): FaqItem[] {
     },
     {
       question: "How much does the Dreame A3 AWD 2000 cost?",
-      answer: `The official US cart price recorded here is ${price} on ${checked} for SKU 010901AA000224, variant A3 AWD 2000 - 0.50 Acre, against a $2,199.99 compare-at (sale price as of 5 Dec 2026; no fixed end date published). It was $1,459.99 on 20 Nov 2026, $1,699.99 on 16 Oct 2026 and $1,899.99 on 17 Sep 2026. Not labeled MSRP.`,
+      answer: `The official US cart price recorded here is ${price} on ${checked} for SKU 010901AA000224, variant A3 AWD 2000 - 0.50 Acre, against a $2,199.99 compare-at (sale price as of 9 Dec 2026; no fixed end date published). It was $1,699.99 on 5 Dec 2026, $1,459.99 on 20 Nov 2026, $1,699.99 on 16 Oct 2026 and $1,899.99 on 17 Sep 2026. Not labeled MSRP.`,
     },
     {
       question: "How does the Dreame A3 AWD 2000 compare with the listed A3 AWD 1000 and A3 AWD Pro 3500?",
@@ -764,7 +764,7 @@ function lymowOnePlus5aFaqs(listing: Listing): FaqItem[] {
   if (!body) throw new Error("One Plus 5A listing body is missing; FAQ cannot be checked against it.");
   const note = data.priceNote;
   const label = "One Plus 5A FAQ";
-  if (data.priceUsd !== 2999) throw new Error(`${label} expected priceUsd 2999`);
+  if (data.priceUsd !== 2499) throw new Error(`${label} expected priceUsd 2499`);
   if (data.coverageAcres !== 1.1) throw new Error(`${label} expected coverageAcres 1.1`);
   if (data.slopePercent !== 100) throw new Error(`${label} expected slopePercent 100`);
   if (data.cuttingWidthIn !== 16) throw new Error(`${label} expected cuttingWidthIn 16`);
@@ -850,7 +850,7 @@ function lymowOnePlus5aFaqs(listing: Listing): FaqItem[] {
     },
     {
       question: "How much does the Lymow One Plus 5A cost?",
-      answer: `The official US cart price recorded here is ${price} on ${checked} for variant 47332598710507 (SKU LM1PLUSUS5A, 5A | 1.1 Acres/Day): $2,999.00 official list with compare-at also $2,999.00 (the $2,399.00 sale against a $2,999.00 compare-at has ended). History: $2,399.00 sale against a $2,999.00 compare-at on 11 Nov 2026, $2,499 sale on 21 Oct 2026 and 3 Oct 2026, $2,999 full price on 14 Oct 2026. A $50 first-order coupon for newsletter sign-ups is offered on the page; it is not applied in the cart. The 10A version (variant 47332598743275, SKU LM1PLUSUS10A) is $3,199.00 official list on 2 Dec 2026; it cart-read at $2,499.00 against a $3,199.00 compare-at on 11 Nov 2026.`,
+      answer: `The official US cart price recorded here is ${price} on ${checked} for variant 47332598710507 (SKU LM1PLUSUS5A, 5A | 1.1 Acres/Day): $2,499.00 sale against a $2,999.00 compare-at (sale price as of 9 Dec 2026; no fixed end date published). History: $2,999.00 official list on 2 Dec 2026, $2,399.00 sale against a $2,999.00 compare-at on 11 Nov 2026, $2,499 sale on 21 Oct 2026 and 3 Oct 2026, $2,999 full price on 14 Oct 2026. A $50 first-order coupon for newsletter sign-ups is offered on the page; it is not applied in the cart. The 10A version (variant 47332598743275, SKU LM1PLUSUS10A) is $2,599.00 against a $3,199.00 compare-at on 9 Dec 2026 ($3,199.00 official list on 2 Dec 2026); it cart-read at $2,499.00 against a $3,199.00 compare-at on 11 Nov 2026.`,
     },
     {
       question: "How does the Lymow One Plus 5A compare with the listed One Plus 10A?",
