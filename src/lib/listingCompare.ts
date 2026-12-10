@@ -367,11 +367,11 @@ export function i110Comparison(listings: Listing[]): ListingComparison {
   );
   requireText(
     subject.body,
-    `all-wheel drive at ${priceOn(i210)} on sale with a 45% slope rating`,
+    `all-wheel drive at ${priceOn(i210)} with no compare-at and a 45% slope rating`,
     "i110 choosing copy",
   );
   requireText(subject.body, `${priceOn(h210)} with LiDAR, RTK, and vision`, "i110 choosing copy");
-  requireText(subject.body, `0.37-acre LiDAR + vision cart at ${priceOn(i215)} on sale`, "i110 choosing copy");
+  requireText(subject.body, `0.37-acre LiDAR + vision cart at ${priceOn(i215)}, with no compare-at`, "i110 choosing copy");
   requireText(
     subject.body,
     `1-acre X3 at ${priceOn(x330)}, rear-wheel drive, with a 50% work-area slope`,
@@ -586,7 +586,7 @@ export function x430Comparison(listings: Listing[]): ListingComparison {
   );
   requireText(
     subject.body,
-    `0.25-acre all-wheel drive at ${x430Price(i210)} on sale with a 45% slope`,
+    `0.25-acre all-wheel drive at ${x430Price(i210)} with no compare-at and a 45% slope`,
     "X430 choosing copy",
   );
 
