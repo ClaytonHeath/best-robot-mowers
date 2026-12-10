@@ -168,9 +168,9 @@ function i110Faqs(listing: Listing): FaqItem[] {
     "body",
     label,
   );
-  mustInclude(body, "all-wheel drive at $999 (20 Nov 2026) on sale with a 45% slope rating", "body", label);
+  mustInclude(body, "all-wheel drive at $1,299 (10 Dec 2026) with no compare-at and a 45% slope rating", "body", label);
   mustInclude(body, "$1,799 (16 Oct 2026) with LiDAR, RTK, and vision", "body", label);
-  mustInclude(body, "0.37-acre LiDAR + vision cart at $1,329 (20 Nov 2026) on sale", "body", label);
+  mustInclude(body, "0.37-acre LiDAR + vision cart at $1,599 (10 Dec 2026), with no compare-at", "body", label);
   mustInclude(
     body,
     "1-acre X3 at $2,299 (17 Oct 2026), rear-wheel drive, with a 50% work-area slope",
@@ -211,7 +211,7 @@ function i110Faqs(listing: Listing): FaqItem[] {
     {
       question: "How does the Segway Navimow i110 compare with the listed i210 AWD, H210, and i215 LiDAR?",
       answer:
-        "The same-acreage i210 AWD is all-wheel drive at $999 (20 Nov 2026) on sale with a 45% slope rating. The same-acreage H210 is $1,799 (16 Oct 2026) with LiDAR, RTK, and vision. The i215 LiDAR is the 0.37-acre LiDAR + vision cart at $1,329 (20 Nov 2026) on sale.",
+        "The same-acreage i210 AWD is all-wheel drive at $1,299 (10 Dec 2026) with no compare-at and a 45% slope rating. The same-acreage H210 is $1,799 (16 Oct 2026) with LiDAR, RTK, and vision. The i215 LiDAR is the 0.37-acre LiDAR + vision cart at $1,599 (10 Dec 2026), with no compare-at.",
     },
   ];
 }
@@ -948,7 +948,7 @@ function x430Faqs(listing: Listing, listings: readonly Listing[]): FaqItem[] {
   const x350Choice = `1.5-acre X3 at ${priceOn(x350, label)}, rear-wheel drive, with a 50% slope`;
   const x390Choice = `2.5-acre X3 at ${priceOn(x390, label)}, rear-wheel drive, with a 50% slope`;
   const h220Choice = `0.5-acre cart at ${priceOn(h220, label)} with LiDAR, RTK, and vision and a 45% slope`;
-  const i210Choice = `0.25-acre all-wheel drive at ${priceOn(i210, label)} on sale with a 45% slope`;
+  const i210Choice = `0.25-acre all-wheel drive at ${priceOn(i210, label)} with no compare-at and a 45% slope`;
   mustInclude(
     body,
     "Choose a listed Navimow sibling when the lawn does not match this 1-acre all-wheel-drive cart.",

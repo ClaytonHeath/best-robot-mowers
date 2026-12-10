@@ -4,8 +4,8 @@ brand: Segway Navimow
 slug: segway-navimow-i215-lidar
 model: i215 LiDAR
 status: published
-priceUsd: 1329
-priceNote: Official US cart on 20 Nov 2026 (AWST) for variant 45014721724553 (SKU AA.12.04.02.0002, “Navimow i215 LiDAR | 0.37 acre”) — $1,329.00 sale against a $1,599.00 compare-at; guest cart/add.js accepted the mower-only line at $1,329.00 USD with no discount; available=true. Tax and shipping excluded. It was $1,399.00 sale against $1,599.00 on 5 Nov 2026, $1,599.00 with no compare-at on 17 Oct 2026, and $1,329.00 sale ($1,599.00 compare-at) on 9 Oct 2026. On 9 Oct 2026 the separate i215 LiDAR + Garage Bundle product (variant 46839863705737) was $1,578.99 with a $1,848.99 compare-at, a different cart line.
+priceUsd: 1599
+priceNote: Official US cart on 10 Dec 2026 (AWST) for variant 45014721724553 (SKU AA.12.04.02.0002, “Navimow i215 LiDAR | 0.37 acre”) — $1,599.00 with no compare-at (the sale has ended); a warmed guest cart/add.js accepted the mower-only line at $1,599.00 USD with no discount, and product JSON read $1,599.00, available=true, schema.org Offer InStock. Tax and shipping excluded. It was $1,329.00 sale against a $1,599.00 compare-at on 20 Nov 2026 (guest cart $1,329.00). It was $1,399.00 sale against $1,599.00 on 5 Nov 2026, $1,599.00 with no compare-at on 17 Oct 2026, and $1,329.00 sale ($1,599.00 compare-at) on 9 Oct 2026. On 9 Oct 2026 the separate i215 LiDAR + Garage Bundle product (variant 46839863705737) was $1,578.99 with a $1,848.99 compare-at, a different cart line.
 coverageAcres: 0.37
 slopePercent: 45
 navigation:
@@ -13,12 +13,12 @@ navigation:
   - vision
 wireFree: true
 whoItsFor: US lawns up to about 0.37 acre that want wire-free LiDAR + vision (no perimeter wire, no local RTK antenna to site), a wider 8.66-inch deck than the i105/i110, and a published 45% work-area climb. Skip it if the yard needs all-wheel drive or an 80% slope rating, or if 0.25 acre or less is enough for the cheaper i110 / i105.
-verdict: The US i215 LiDAR is the 0.37-acre LiDAR + vision i2 cart at $1,329 on sale from $1,599 on 20 Nov 2026 (it was $1,399 on sale from $1,599 on 5 Nov 2026, $1,599 with no compare-at on 17 Oct 2026, and $1,329 on sale on 9 Oct 2026), with an 8.66-inch deck, 7.65 Ah pack, and 45% work-area / 25% boundary slopes; the catch is it is not AWD, so a same-acreage hilly yard may still want the LUBA mini 2 AWD 1500H ($1,599 on 11 Nov 2026) — and it is not the RTK + vision i105/i110.
+verdict: The US i215 LiDAR is the 0.37-acre LiDAR + vision i2 cart at $1,599 with no compare-at on 10 Dec 2026 (its sale has ended; it was $1,329 on sale from $1,599 on 20 Nov 2026, $1,399 on sale from $1,599 on 5 Nov 2026, $1,599 with no compare-at on 17 Oct 2026, and $1,329 on sale on 9 Oct 2026), with an 8.66-inch deck, 7.65 Ah pack, and 45% work-area / 25% boundary slopes; the catch is it is not AWD, so a same-acreage hilly yard may still want the LUBA mini 2 AWD 1500H ($1,699 on sale on 10 Dec 2026) — and it is not the RTK + vision i105/i110.
 cardSummary: "LiDAR and vision for lawns up to 0.37 acre, with a wider deck than the smaller i-series. The catch is it is not all-wheel drive."
 affiliateUrl: ""
 officialUrl: https://navimow.com/products/navimow-i2-lidar-robot-lawn-mower?variant=45014721724553
 image: /mowers/segway-navimow-i215-lidar.webp
-updated: 2026-11-20
+updated: 2026-12-10
 cuttingWidthIn: 8.66
 cuttingHeight: 2–4 in
 noiseDb: 59
@@ -71,4 +71,4 @@ Sources: [Navimow i2 LiDAR US product / cart page](https://navimow.com/products/
 
 ## Honest verdict
 
-Pay the **$1,329** US cart (sale from $1,599 on 20 Nov 2026; it was $1,399 against $1,599 on 5 Nov 2026, $1,599 with no compare-at on 17 Oct 2026, and $1,329 on sale on 9 Oct 2026) if the lawn is actually around **0.37 acre**, you want **LiDAR + vision** without burying wire or siting an antenna, and a **45%** work-area rating with an **8.66-inch** deck is enough. Prefer the listed [i110](https://www.bestlawnrobots.com/mowers/segway-navimow-i110/) (`segway-navimow-i110`) or [i105](https://www.bestlawnrobots.com/mowers/segway-navimow-i105/) (`segway-navimow-i105`) if the yard is **0.25 acre** or smaller and RTK + vision is fine. If the same **0.37 acre** is hilly enough to need **AWD** and an **80%** figure, compare the [LUBA mini 2 AWD 1500H](https://www.bestlawnrobots.com/mowers/mammotion-luba-mini-2-awd-1500h/) (`mammotion-luba-mini-2-awd-1500h`) at **$1,599** (11 Nov 2026) — about **$270** more for four-wheel drive at the 20 Nov 2026 i215 cart. Skip the Garage Bundle price if you only need the mower; that **$1,578.99** (compare-at $1,848.99 on 9 Oct 2026) is a different cart line.
+Pay the **$1,599** US cart (no compare-at on 10 Dec 2026; the sale has ended; it was $1,329 on sale from $1,599 on 20 Nov 2026, $1,399 against $1,599 on 5 Nov 2026, $1,599 with no compare-at on 17 Oct 2026, and $1,329 on sale on 9 Oct 2026) if the lawn is actually around **0.37 acre**, you want **LiDAR + vision** without burying wire or siting an antenna, and a **45%** work-area rating with an **8.66-inch** deck is enough. Prefer the listed [i110](https://www.bestlawnrobots.com/mowers/segway-navimow-i110/) (`segway-navimow-i110`) or [i105](https://www.bestlawnrobots.com/mowers/segway-navimow-i105/) (`segway-navimow-i105`) if the yard is **0.25 acre** or smaller and RTK + vision is fine. If the same **0.37 acre** is hilly enough to need **AWD** and an **80%** figure, compare the [LUBA mini 2 AWD 1500H](https://www.bestlawnrobots.com/mowers/mammotion-luba-mini-2-awd-1500h/) (`mammotion-luba-mini-2-awd-1500h`) at **$1,699** (sale price on 10 Dec 2026) — about **$100** more for four-wheel drive at the 10 Dec 2026 i215 cart. Skip the Garage Bundle price if you only need the mower; that **$1,578.99** (compare-at $1,848.99 on 9 Oct 2026) is a different cart line.
