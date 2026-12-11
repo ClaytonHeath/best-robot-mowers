@@ -5,7 +5,7 @@ slug: dreame-a3-awd-pro-3500
 model: A3 AWD Pro 3500
 status: published
 priceUsd: 1889.99
-priceNote: Official US store / product.js price on 9 Dec 2026 (AWST) for variant “A3 AWD Pro 3500 - 0.87 Acre” (48120972116225, SKU 010901AA000106) — $1,889.99 sale, $3,199.99 compare-at (schema.org Offer $1,889.99 InStock; sale price as of 9 Dec 2026; no fixed end date published (the schema.org priceValidUntil rolls forward day to day, so it is not treated as an end date)). Official guest cart/add.js accepted this variant at $1,889.99 USD with no discount. It was $2,279.99 sale against $3,199.99 on 5 Dec 2026. It was $1,889.99 sale against $3,199.99 on 20 Nov 2026. It was $2,399.99 sale against $3,199.99 on 5 Nov 2026 (and $2,599.99 against $3,199.99 on 16 Oct 2026, up from the $2,399.99 sale recorded on 15 Sep 2026). Not labeled MSRP.
+priceNote: Official US store / product.js price on 11 Dec 2026 (AWST) for variant “A3 AWD Pro 3500 - 0.87 Acre” (48120972116225, SKU 010901AA000106) — $1,889.99 sale, $3,199.99 compare-at (schema.org Offer $1,889.99 OutOfStock and product.js available=false on 11 Dec 2026, it was InStock on 10 Dec 2026; sale price as of 9 Dec 2026, unchanged on 11 Dec 2026; no fixed end date published (the schema.org priceValidUntil rolls forward day to day, so it is not treated as an end date)). Official guest cart/add.js accepted this variant at $1,889.99 USD with no discount on 11 Dec 2026, even though the page and product.js reported it out of stock. It was $2,279.99 sale against $3,199.99 on 5 Dec 2026. It was $1,889.99 sale against $3,199.99 on 20 Nov 2026. It was $2,399.99 sale against $3,199.99 on 5 Nov 2026 (and $2,599.99 against $3,199.99 on 16 Oct 2026, up from the $2,399.99 sale recorded on 15 Sep 2026). Not labeled MSRP.
 coverageAcres: 0.87
 slopePercent: 80
 navigation:
@@ -18,7 +18,7 @@ cardSummary: "Wire-free all-wheel-drive LiDAR mower for about 0.87 acre and stee
 affiliateUrl: ""
 officialUrl: https://yardcare.dreametech.com/products/a3-awd-pro-robot-lawn-mower?variant=48120972116225
 image: /mowers/dreame-a3-awd-pro-3500.webp
-updated: 2026-12-09
+updated: 2026-12-11
 cuttingWidthIn: 15.8
 cuttingHeight: 1.2–3.9 in (3–10 cm)
 noiseDb: 65
