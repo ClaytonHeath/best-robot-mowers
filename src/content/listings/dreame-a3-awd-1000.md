@@ -5,7 +5,7 @@ slug: dreame-a3-awd-1000
 model: A3 AWD 1000
 status: published
 priceUsd: 1099.99
-priceNote: Official US store / product.js price on 9 Dec 2026 (AWST) for variant “A3 AWD 1000 - 0.25 Acre” (48479673352449, SKU 010901AA000225) — $1,099.99 sale, $1,999.99 compare-at (schema.org Offer $1,099.99 InStock; sale price as of 9 Dec 2026; no fixed end date published (the schema.org priceValidUntil rolls forward day to day, so it is not treated as an end date)). Official guest cart/add.js was HTTP 429 after a warm (not treated as a stock change). It was $1,399.99 sale against $1,999.99 on 5 Dec 2026. It was $1,099.99 sale against $1,999.99 on 20 Nov 2026. It was $1,399.99 on 16 Oct 2026 and $1,599.99 on 18 Sep 2026. Not labeled MSRP.
+priceNote: Official US store / product.js price on 11 Dec 2026 (AWST) for variant “A3 AWD 1000 - 0.25 Acre” (48479673352449, SKU 010901AA000225) — $1,099.99 sale, $1,999.99 compare-at (schema.org Offer $1,099.99 OutOfStock and product.js available=false on 11 Dec 2026, it was InStock on 10 Dec 2026; sale price as of 9 Dec 2026, unchanged on 11 Dec 2026; no fixed end date published (the schema.org priceValidUntil rolls forward day to day, so it is not treated as an end date)). A warmed official guest cart/add.js accepted this variant at $1,099.99 USD with no discount on 11 Dec 2026, even though the page and product.js reported it out of stock. It was $1,399.99 sale against $1,999.99 on 5 Dec 2026. It was $1,099.99 sale against $1,999.99 on 20 Nov 2026. It was $1,399.99 on 16 Oct 2026 and $1,599.99 on 18 Sep 2026. Not labeled MSRP.
 coverageAcres: 0.25
 slopePercent: 80
 navigation:
@@ -18,7 +18,7 @@ cardSummary: "Wire-free LiDAR and vision with all-wheel drive for a quarter acre
 affiliateUrl: ""
 officialUrl: https://yardcare.dreametech.com/products/a3-awd-robot-lawn-mower?variant=48479673352449
 image: /mowers/dreame-a3-awd-1000.webp
-updated: 2026-12-09
+updated: 2026-12-11
 cuttingWidthIn: 7.9
 cuttingHeight: "1.2–3.9 in (3–10 cm)"
 noiseDb: 62.8

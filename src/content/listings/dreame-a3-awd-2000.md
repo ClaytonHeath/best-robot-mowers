@@ -5,7 +5,7 @@ slug: dreame-a3-awd-2000
 model: A3 AWD 2000
 status: published
 priceUsd: 1529.99
-priceNote: Official US store / product.js price on 9 Dec 2026 (AWST) for variant “A3 AWD 2000 - 0.50 Acre” (48479673385217, SKU 010901AA000224) — $1,529.99 sale, $2,199.99 compare-at (schema.org Offer $1,529.99 InStock; sale price as of 9 Dec 2026; no fixed end date published (the schema.org priceValidUntil rolls forward day to day, so it is not treated as an end date)). Official guest cart/add.js accepted this variant at $1,529.99 USD with no discount. It was $1,699.99 sale against $2,199.99 on 5 Dec 2026. It was $1,459.99 sale against $2,199.99 on 20 Nov 2026. Down from the $1,699.99 sale recorded on 16 Oct 2026 (it was $1,899.99 on 17 Sep 2026). Not labeled MSRP.
+priceNote: Official US store / product.js price on 11 Dec 2026 (AWST) for variant “A3 AWD 2000 - 0.50 Acre” (48479673385217, SKU 010901AA000224) — $1,529.99 sale, $2,199.99 compare-at (schema.org Offer $1,529.99 OutOfStock and product.js available=false on 11 Dec 2026, it was InStock on 10 Dec 2026; sale price as of 9 Dec 2026, unchanged on 11 Dec 2026; no fixed end date published (the schema.org priceValidUntil rolls forward day to day, so it is not treated as an end date)). Official guest cart/add.js accepted this variant at $1,529.99 USD with no discount on 11 Dec 2026, even though the page and product.js reported it out of stock. It was $1,699.99 sale against $2,199.99 on 5 Dec 2026. It was $1,459.99 sale against $2,199.99 on 20 Nov 2026. Down from the $1,699.99 sale recorded on 16 Oct 2026 (it was $1,899.99 on 17 Sep 2026). Not labeled MSRP.
 coverageAcres: 0.5
 slopePercent: 80
 navigation:
@@ -18,7 +18,7 @@ cardSummary: "Wire-free LiDAR and vision with all-wheel drive for about half an 
 affiliateUrl: ""
 officialUrl: https://yardcare.dreametech.com/products/a3-awd-robot-lawn-mower?variant=48479673385217
 image: /mowers/dreame-a3-awd-2000.webp
-updated: 2026-12-09
+updated: 2026-12-11
 cuttingWidthIn: 7.9
 cuttingHeight: "1.2–3.9 in (3–10 cm)"
 noiseDb: 62.8
