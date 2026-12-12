@@ -20,8 +20,6 @@ sources:
     href: https://www.husqvarna.com/uk/support/complete-winter-storage-guide-for-your-automower-robotic-lawn-mower-ka-70051/
   - name: Husqvarna, operating, storage, and charging temperatures
     href: https://www.husqvarna.com/uk/support/at-what-temperature-can-i-use-charge-and-store-my-automower-robotic-lawn-mower-ka-70058/
-  - name: Husqvarna, seasonal support guide
-    href: https://www.husqvarna.com/uk/support/automower-support-guide-by-season-ka-70343/
   - name: Navimow i-series user manual
     href: https://navimow-support.zendesk.com/hc/en-us/article_attachments/55977672431257
   - name: Navimow i, winter storage guide
@@ -64,7 +62,7 @@ The English text of the WR140-family PDF prints a Fahrenheit storage range that 
 
 ## Cleaning
 
-Husqvarna’s winter guide says to clean the body, chassis, and blade disc, clear the charging contacts, and fit new blades and screws before storage so the disc does not sit in rust. The seasonal guide says the same, and it says settings and the schedule stay in the app and in the mower when it is switched off.
+Husqvarna’s winter guide says to clean the body, chassis, and blade disc, clear the charging contacts, and fit new blades and screws before storage so the disc does not sit in rust.
 
 Navimow’s i-series and X4 winter steps say to wear gloves, remove the blades, turn the mower over, brush it, hose the dirt off, and let it dry. In spring, the same manuals say to check the blades and clean the camera lens. The i-series manual says the charging station should land within 5 cm of last year’s position. The X4 manual says that if the station is not in the same place, update it in the app under Relocate charging station. Those are different instructions.
 
