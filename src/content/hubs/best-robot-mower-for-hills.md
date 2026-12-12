@@ -90,7 +90,7 @@ Only models with a published listing on this site are listed. Prices are from th
 #### [Yarbo Lawn Mower Pro](/mowers/yarbo-lawn-mower-pro/)
 - **Slope:** 70% (35°) max climbing ability · **Coverage:** 6 acres max
 - **Nav:** RTK + vision · wire-free · **Drive:** Dual drive motors (modular Core + deck)
-- **Price (listing):** $5,999 with no compare-at (9 Dec 2026; the sale has ended; it was $5,099 against $5,999 on 5 Dec 2026, $4,899 against $5,999 on 20 Nov 2026, $5,999 with no compare-at on 4 Nov 2026, and $5,399 on sale on 23 Oct 2026)
+- **Price (listing):** $5,199 against a $5,999 compare-at (sale price as of 12 Dec 2026; no fixed end date published; it was $5,999 with no compare-at on 9 Dec 2026, $5,099 against $5,999 on 5 Dec 2026, $4,899 against $5,999 on 20 Nov 2026, $5,999 with no compare-at on 4 Nov 2026, and $5,399 on sale on 23 Oct 2026)
 - Estate / very large lawn fit. Modular system weight (~216 lb) and Core-plus-module purchase model are the other gates.
 
 ### High slope without AWD (weaker hillside match)

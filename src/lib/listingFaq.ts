@@ -106,7 +106,7 @@ function yarboFaqs(listing: Listing): FaqItem[] {
   return [
     {
       question: "How much does the Yarbo Lawn Mower Pro cost?",
-      answer: `The official US cart price recorded here is ${price} on ${checked} for SKU YAR-Y40-LM, the Yarbo Core plus Lawn Mower Pro module, with no compare-at (the $5,099.00 sale against a $5,999.00 compare-at has ended). It was $5,099.00 against a $5,999.00 compare-at on 5 Dec 2026. It was $4,899.00 against a $5,999.00 compare-at on 20 Nov 2026. It was $5,999.00 with no compare-at on 4 Nov 2026. It was $5,499.00 against a $5,999.00 compare-at on 8 Sep 2026, so that sale has ended.${stockSentence(note)} This SKU is not the $7,199 All-Season Pro 4-in-1 (Lawn Mower Pro + Snow Blower + Blower).`,
+      answer: `The official US cart price recorded here is ${price} on ${checked} for SKU YAR-Y40-LM, the Yarbo Core plus Lawn Mower Pro module, against a $5,999.00 compare-at (sale price as of 12 Dec 2026; no fixed end date published). It was $5,999.00 with no compare-at on 9 Dec 2026. It was $5,099.00 against a $5,999.00 compare-at on 5 Dec 2026. It was $4,899.00 against a $5,999.00 compare-at on 20 Nov 2026. It was $5,999.00 with no compare-at on 4 Nov 2026. It was $5,499.00 against a $5,999.00 compare-at on 8 Sep 2026, so that sale has ended.${stockSentence(note)} This SKU is not the $7,199 All-Season Pro 4-in-1 (Lawn Mower Pro + Snow Blower + Blower).`,
     },
     {
       question: "How large a lawn is the Yarbo Lawn Mower Pro rated for?",
