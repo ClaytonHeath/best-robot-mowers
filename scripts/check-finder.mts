@@ -1,6 +1,8 @@
 /**
- * Ranking invariants for /finder/. Reads published listing frontmatter.
- * Does not rewrite listings or prices.
+ * Ranking invariants for /finder/.
+ * Published listings are checked only for well-formed frontmatter and spec gaps.
+ * Match, near-miss, empty-result, and filter assertions use the fixture catalog
+ * in this file, so a live price or stock edit cannot fail this check.
  */
 import { readdirSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -159,27 +161,11 @@ if (publishedAwd("Rear-wheel drive") !== false) fail("rear-wheel drive is not AW
 if (publishedAwd("Dual drive motors") !== false) fail("dual drive is not guessed as AWD");
 if (publishedAwd(null) !== null) fail("missing drive must stay unpublished");
 
-const sample = queryOf("acres=0.5&slope=steep&budget=2000");
-const sampleResult = rankFinder(listings, sample);
-assertMatchGates(listings, sample, sampleResult);
-if (sampleResult.matches.length === 0) fail("0.5 acre, steep, $2,000 produced no matches");
-console.log(`sample matches ${sampleResult.matches.length}, near ${sampleResult.near.length}`);
-for (const match of sampleResult.matches.slice(0, 8)) {
-  console.log(`  ${match.comfortable ? "comfort" : "limit  "} ${match.listing.priceUsd} ${match.listing.slug}: ${match.why}`);
-}
-if (sampleResult.near.length) {
-  console.log("sample near:");
-  for (const miss of sampleResult.near) console.log(`  ${miss.listing.slug}: ${miss.why}`);
-}
-
-const eufy = rankFinder(
-  listings.filter((listing) => listing.slug === "eufy-e15"),
-  queryOf("acres=0.1&slope=steep"),
-);
-const eufyHit = [...eufy.matches, ...eufy.near, ...eufy.closest].find((item) => item.listing.slug === "eufy-e15");
-if (!eufyHit) fail("eufy-e15 should appear for a small steep lawn");
-if (eufy.matches.some((item) => item.listing.slug === "eufy-e15")) fail("eufy-e15 has no published slope and must not match");
-if (!eufyHit.why.toLowerCase().includes("slope not published")) fail("eufy-e15 line must say slope not published");
+// Gates only. A live price or stock edit must not be required to produce a match.
+const liveSample = queryOf("acres=0.5&slope=steep&budget=2000");
+const liveResult = rankFinder(listings, liveSample);
+assertMatchGates(listings, liveSample, liveResult);
+console.log(`live sample matches ${liveResult.matches.length}, near ${liveResult.near.length}`);
 
 const round = paramsFromState(stateFromParams(new URLSearchParams("acres=0.5&slope=steep&budget=2000")));
 if (round.toString() !== "acres=0.5&slope=steep&budget=2000") fail(`url round trip ${round.toString()}`);
@@ -211,39 +197,125 @@ function fixture(over: Partial<FinderListing>): FinderListing {
   return listing;
 }
 
-const base = listings.filter((listing) => listing.slug !== "fixture");
-const overBudget = rankFinder([...base, fixture({ slug: "over-budget", priceUsd: 2300 })], sample);
-if (overBudget.matches.some((item) => item.listing.slug === "over-budget")) fail("$2,300 must not match a $2,000 budget");
-if (!overBudget.near.some((item) => item.listing.slug === "over-budget")) fail("$2,300 should be a near miss, 15% over");
-const tooFar = rankFinder([...base, fixture({ slug: "too-far", priceUsd: 2400 })], sample);
-if (tooFar.near.some((item) => item.listing.slug === "too-far")) fail("$2,400 is more than 15% over and is not a near miss");
+function slugs(items: { listing: FinderListing }[]): string {
+  return items.map((item) => item.listing.slug).join(",");
+}
 
-const short = rankFinder(
-  [...base, fixture({ slug: "short-lawn", coverageAcres: 0.43, slopePercent: 60, priceUsd: 1500 })],
-  sample,
+function ranked(catalog: FinderListing[], query: FinderQuery) {
+  const result = rankFinder(catalog, query);
+  assertMatchGates(catalog, query, result);
+  return result;
+}
+
+/**
+ * Closed catalog for ranking assertions. Nothing here is a real listing.
+ * True matches for 0.5 acre, steep (50%), and $2,000 all cost more than $1,500,
+ * so that same lawn at $1,500 is an empty result. Near misses sit on the
+ * documented borders: 15% over budget, 85% of the lawn, and 10 slope points.
+ */
+const fixtureListings: FinderListing[] = [
+  fixture({ slug: "comfort-low", title: "Comfort Low", priceUsd: 1700, coverageAcres: 1, slopePercent: 60 }),
+  fixture({ slug: "comfort-high", title: "Comfort High", priceUsd: 1900, coverageAcres: 1.5, slopePercent: 80 }),
+  fixture({ slug: "tight-low", title: "Tight Low", priceUsd: 1600, coverageAcres: 0.5, slopePercent: 50 }),
+  fixture({ slug: "tight-high", title: "Tight High", priceUsd: 2000, coverageAcres: 0.55, slopePercent: 55 }),
+  fixture({ slug: "over-budget", title: "Over Budget", priceUsd: 2300, coverageAcres: 1, slopePercent: 60 }),
+  fixture({ slug: "too-far", title: "Too Far", priceUsd: 2400, coverageAcres: 1, slopePercent: 60 }),
+  fixture({ slug: "short-lawn", title: "Short Lawn", priceUsd: 1500, coverageAcres: 0.43, slopePercent: 60 }),
+  fixture({ slug: "too-short", title: "Too Short", priceUsd: 1500, coverageAcres: 0.42, slopePercent: 60 }),
+  fixture({ slug: "slope-near", title: "Slope Near", priceUsd: 1500, coverageAcres: 1, slopePercent: 40 }),
+  fixture({ slug: "slope-far", title: "Slope Far", priceUsd: 1500, coverageAcres: 1, slopePercent: 39 }),
+  fixture({ slug: "no-slope", title: "No Slope", priceUsd: 1500, coverageAcres: 1, slopePercent: null }),
+  fixture({ slug: "no-price", title: "No Price", priceUsd: null, coverageAcres: 1, slopePercent: 60 }),
+];
+
+const sample = queryOf("acres=0.5&slope=steep&budget=2000");
+const sampleResult = rankFinder(fixtureListings, sample);
+assertMatchGates(fixtureListings, sample, sampleResult);
+if (slugs(sampleResult.matches) !== "comfort-low,comfort-high,tight-low,tight-high") {
+  fail(`fixture match order ${slugs(sampleResult.matches) || "none"}`);
+}
+console.log(`fixture matches ${sampleResult.matches.length}, near ${sampleResult.near.length}`);
+for (const match of sampleResult.matches) {
+  console.log(`  ${match.comfortable ? "comfort" : "limit  "} ${match.listing.priceUsd} ${match.listing.slug}: ${match.why}`);
+}
+
+if (sampleResult.matches.some((item) => item.listing.slug === "over-budget")) fail("$2,300 must not match a $2,000 budget");
+if (!sampleResult.near.some((item) => item.listing.slug === "over-budget")) fail("$2,300 should be a near miss, 15% over");
+if (sampleResult.near.some((item) => item.listing.slug === "too-far")) fail("$2,400 is more than 15% over and is not a near miss");
+if (sampleResult.matches.some((item) => item.listing.slug === "short-lawn")) fail("0.43 acres must not match a 0.5 acre lawn");
+if (!sampleResult.near.some((item) => item.listing.slug === "short-lawn")) fail("0.43 acres should be a coverage near miss");
+if (sampleResult.near.some((item) => item.listing.slug === "too-short")) {
+  fail("0.42 acres is under 85% coverage and is not a near miss");
+}
+if (!sampleResult.near.some((item) => item.listing.slug === "slope-near")) {
+  fail("40% slope should be a near miss, within 10 points of 50%");
+}
+if (sampleResult.near.some((item) => item.listing.slug === "slope-far")) {
+  fail("39% slope is more than 10 points under and is not a near miss");
+}
+const noSlope = sampleResult.near.find((item) => item.listing.slug === "no-slope");
+if (sampleResult.matches.some((item) => item.listing.slug === "no-slope")) fail("missing slope must not match");
+if (!noSlope?.why.toLowerCase().includes("slope not published")) fail("missing slope near miss should say not published");
+const noPrice = sampleResult.near.find((item) => item.listing.slug === "no-price");
+if (sampleResult.matches.some((item) => item.listing.slug === "no-price")) fail("missing price must not match a budget");
+if (!noPrice?.why.includes("Price not published")) fail("missing price near miss should say not published");
+if (slugs(sampleResult.near) !== "over-budget,slope-near,short-lawn,no-slope,no-price") {
+  fail(`fixture near order ${slugs(sampleResult.near) || "none"}`);
+}
+console.log("fixture near:");
+for (const miss of sampleResult.near) console.log(`  ${miss.listing.slug}: ${miss.why}`);
+
+const unpublishedSlope = ranked(
+  [fixture({ slug: "unpublished-slope", slopePercent: null, coverageAcres: 0.25, priceUsd: 900 })],
+  queryOf("acres=0.1&slope=steep"),
 );
-if (short.matches.some((item) => item.listing.slug === "short-lawn")) fail("0.43 acres must not match a 0.5 acre lawn");
-if (!short.near.some((item) => item.listing.slug === "short-lawn")) fail("0.43 acres should be a coverage near miss");
-
-const noSlope = rankFinder([...base, fixture({ slug: "no-slope", slopePercent: null })], sample);
-if (noSlope.matches.some((item) => item.listing.slug === "no-slope")) fail("missing slope must not match");
-if (!noSlope.near.some((item) => item.why.includes("Slope not published"))) fail("missing slope near miss should say not published");
+const slopeHit = [...unpublishedSlope.matches, ...unpublishedSlope.near, ...unpublishedSlope.closest].find(
+  (item) => item.listing.slug === "unpublished-slope",
+);
+if (!slopeHit) fail("a listing with no published slope should appear for a small steep lawn");
+if (unpublishedSlope.matches.length !== 0) fail("a listing with no published slope must not match");
+if (!slopeHit.why.toLowerCase().includes("slope not published")) fail("unpublished slope line must say slope not published");
 
 const awdQuery = queryOf("acres=0.5&slope=steep&budget=5000&awd=1");
-const unpublishedDrive = rankFinder(
-  [...base, fixture({ slug: "no-drive", driveType: null, awd: null, slopePercent: 70, coverageAcres: 1, priceUsd: 1900 })],
+const awdResult = ranked(
+  [
+    fixture({ slug: "awd-match", slopePercent: 70, coverageAcres: 1, priceUsd: 1900 }),
+    fixture({ slug: "no-drive", driveType: null, awd: null, slopePercent: 70, coverageAcres: 1, priceUsd: 1900 }),
+    fixture({ slug: "rear-drive", driveType: "Rear-wheel drive", slopePercent: 70, coverageAcres: 1, priceUsd: 1800 }),
+  ],
   awdQuery,
 );
-if (unpublishedDrive.matches.some((item) => item.listing.slug === "no-drive")) fail("missing drive must not match an AWD filter");
-if (unpublishedDrive.omittedDrive < 1) fail("missing drive should be counted when it otherwise passes");
+if (!awdResult.matches.some((item) => item.listing.slug === "awd-match")) fail("published all-wheel drive should match an AWD filter");
+if (awdResult.matches.some((item) => item.listing.slug === "no-drive")) fail("missing drive must not match an AWD filter");
+if (awdResult.matches.some((item) => item.listing.slug === "rear-drive")) fail("rear-wheel drive must not match an AWD filter");
+if (awdResult.omittedDrive !== 1) fail("missing drive should be counted when it otherwise passes");
 
-const very = queryOf("acres=0.25&slope=very&budget=8000");
-const veryResult = rankFinder(
+const wireResult = ranked(
+  [
+    fixture({ slug: "wire-free", priceUsd: 1800, coverageAcres: 1, slopePercent: 60 }),
+    fixture({ slug: "uses-wire", wireFree: false, priceUsd: 1700, coverageAcres: 1, slopePercent: 60 }),
+  ],
+  queryOf("acres=0.5&slope=steep&budget=5000&wire=1"),
+);
+if (!wireResult.matches.some((item) => item.listing.slug === "wire-free")) fail("wire-free listing should match a wire-free filter");
+if (wireResult.matches.some((item) => item.listing.slug === "uses-wire")) fail("a wired listing must not match a wire-free filter");
+
+const navResult = ranked(
+  [
+    fixture({ slug: "has-lidar", navigation: ["lidar"], priceUsd: 1800, coverageAcres: 1, slopePercent: 60 }),
+    fixture({ slug: "rtk-only", navigation: ["rtk"], priceUsd: 1700, coverageAcres: 1, slopePercent: 60 }),
+  ],
+  queryOf("acres=0.5&slope=steep&budget=5000&nav=lidar"),
+);
+if (!navResult.matches.some((item) => item.listing.slug === "has-lidar")) fail("LiDAR listing should match a LiDAR filter");
+if (navResult.matches.some((item) => item.listing.slug === "rtk-only")) fail("RTK-only listing must not match a LiDAR filter");
+
+const veryResult = ranked(
   [
     fixture({ slug: "at-50", slopePercent: 50, coverageAcres: 0.5, priceUsd: 1500 }),
     fixture({ slug: "above-50", slopePercent: 60, coverageAcres: 0.5, priceUsd: 1600 }),
   ],
-  very,
+  queryOf("acres=0.25&slope=very&budget=8000"),
 );
 if (veryResult.matches.some((item) => item.listing.slug === "at-50")) fail("50% must not match very steep");
 if (!veryResult.matches.some((item) => item.listing.slug === "above-50")) fail("60% should match very steep");
@@ -251,8 +323,8 @@ if (!veryResult.near.some((item) => item.listing.slug === "at-50" && item.why.in
   fail("50% on a very steep yard should be a near miss");
 }
 
-const empty = rankFinder(listings, queryOf("acres=0.5&slope=steep&budget=1500"));
-if (empty.matches.length !== 0) fail("8 acres, very steep, $400 should have no matches");
+const empty = rankFinder(fixtureListings, queryOf("acres=0.5&slope=steep&budget=1500"));
+if (empty.matches.length !== 0) fail("0.5 acre, steep, $1,500 should have no matches");
 if (empty.closest.length === 0) fail("empty state should still offer closest options");
 console.log(`empty closest ${empty.closest.length}: ${empty.closest.map((item) => item.listing.slug).join(", ")}`);
 
