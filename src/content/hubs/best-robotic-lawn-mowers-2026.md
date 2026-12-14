@@ -36,7 +36,7 @@ Fits compact suburban and townhouse lawns when the published coverage is at or u
 | Vision + cloud RTK | [Worx Landroid Vision Cloud WR310.1](/mowers/worx-landroid-vision-cloud-wr310/) | 0.25 acre | 30% | Vision + RTK | Wire-free | $1,199.99 |
 | RTK + vision RWD | [Roborock RockNeo Q1](/mowers/roborock-rockneo-q1/) | 0.25 acre | 45% | RTK + vision | Wire-free | $1,299 |
 | Small AWD / steep patches | [Dreame A3 AWD 1000](/mowers/dreame-a3-awd-1000/) | 0.25 acre | 80% | LiDAR + vision | Wire-free | $1,099.99 official sale price as of 9 Dec 2026 (no fixed end date published) |
-| Mid Genie (rec. 1/4 acre) | [Anthbot Genie 1000](/mowers/anthbot-genie-1000/) | 0.25 acre recommended (variant markets 0.49) | 45% | RTK + vision | Wire-free | $799 (30 Oct 2026; was $669 on sale 23 Oct) |
+| Mid Genie (rec. 1/4 acre) | [Anthbot Genie 1000](/mowers/anthbot-genie-1000/) | 0.25 acre recommended (variant markets 0.49) | 45% | RTK + vision | Wire-free | $799 (30 Oct 2026) |
 
 **Yard-fit note:** If the lawn is truly ≤0.125 acre and relatively flat, i105 or M5 / Genie 600e are the catalog’s small end. If you need AWD toward 80% inside a quarter acre, Dreame A3 AWD 1000 is the small-yard AWD card — not the larger Pro or 2000 SKUs.
 
