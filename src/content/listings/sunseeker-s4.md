@@ -18,7 +18,7 @@ cardSummary: "LiDAR and vision for a quarter acre with no antenna. The catch is 
 affiliateUrl: ""
 officialUrl: https://shopsunseekertech.com/products/sunseeker-s4-wireless-robot-lawn-mower-l-0-25-acre?variant=51334659866941
 image: /mowers/sunseeker-s4.webp
-updated: 2026-12-04
+updated: 2026-12-14
 cuttingWidthIn: 7
 cuttingHeight: "1.6–3.2 in"
 driveType: Rear-wheel drive
