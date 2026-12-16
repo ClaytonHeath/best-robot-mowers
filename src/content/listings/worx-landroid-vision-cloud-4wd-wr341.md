@@ -5,7 +5,7 @@ slug: worx-landroid-vision-cloud-4wd-wr341
 model: WR341
 status: published
 priceUsd: 1999.99
-priceNote: "Official Worx US cart on 28 Oct 2026 (AWST) for partNumber / SKU WR341 (Landroid Vision Cloud 4WD ¼ Acre), catalog entry id 3074457345616683942 (parent product 3074457345616683236): $1,999.99 USD in a live guest cart (/wcs/resources/store/716000101/cart/@self unitPrice 1999.99000 USD, orderItemPrice 1999.99000 USD, quantity 1.0, orderItemInventoryStatus Available), matching the $1,999.99 Display and Offer on the page with no separate compare-at or struck price. Worx's US inventory endpoint returned inventoryStatus Available (availableQuantity 14.0) for WR341 the same morning. Tax and shipping excluded."
+priceNote: "Official Worx US Display price $1,999.99 for WR341 on 16 Dec 2026 (AWST); unavailable on Worx US as of 16 Dec 2026 (inventoryavailability returns Unavailable, availableQuantity 0.0; the PDP shows Sold out / Notify Me). Official Worx US cart on 28 Oct 2026 (AWST) for partNumber / SKU WR341 (Landroid Vision Cloud 4WD ¼ Acre), catalog entry id 3074457345616683942 (parent product 3074457345616683236): $1,999.99 USD in a live guest cart (/wcs/resources/store/716000101/cart/@self unitPrice 1999.99000 USD, orderItemPrice 1999.99000 USD, quantity 1.0, orderItemInventoryStatus Available), matching the $1,999.99 Display and Offer on the page with no separate compare-at or struck price. Worx's US inventory endpoint returned inventoryStatus Available (availableQuantity 14.0) for WR341 the same morning. Tax and shipping excluded."
 coverageAcres: 0.25
 slopePercent: 84
 navigation:
@@ -18,7 +18,7 @@ cardSummary: "Four-wheel drive and cloud RTK for a sloped quarter acre, no yard 
 affiliateUrl: ""
 officialUrl: https://www.worx.com/en-us/worxus/landroid-vision-cloud-4wd-1-4-acre
 image: /mowers/worx-landroid-vision-cloud-4wd-wr341.webp
-updated: 2026-10-28
+updated: 2026-12-16
 cuttingWidthIn: 8.7
 cuttingHeight: "1.57–3.54 in"
 weightLbs: 37.3
@@ -66,7 +66,7 @@ Skip it if your mowable area exceeds 0.25 acre, if RTK Cloud does not cover your
 - **Slope and the Cut-to-Zero catch:** The spec table and manual both rate the 4WD drive system for **84% (40°)** slopes, with a terrain-adaptive chassis and front steering. However, the manual's technical data carries the same footnote as WR342 and WR344: **if the mower is equipped with the Cut-to-Zero module, Worx does not recommend operating it on slopes greater than 15°**. The Cut-to-Zero module (**110 mm** width; three manual heights of **2.6, 3.0, and 3.4 in** / 65, 75, and 85 mm) comes in the box, so steep yards have to choose between close border trimming and the full slope rating.
 - **In the box:** Both the US `What's Included` tab and the WR341 column of the WR341/WR342 manual list: Worx Landroid Vision Cloud WR341 robotic mower ×1, charging tower ×1, charging base plate ×1, power supply / charger (**WA3752**) ×1, **20 V 4.0 Ah** PowerShare battery (**WA3674**) ×1, Cut-to-Zero module ×1, spare blades ×8, hex key ×1, lawn screws ×8, magnetic No-Go Line **19.7 ft (6 m)**, and lawn stakes / pegs ×10.
 - **Warranty and returns:** 3-year warranty and 30-day money-back guarantee on the official US listing.
-- **Purchase terms on this date:** $1,999.99 Display and Offer on the official US store, with no separate compare-at price. A live US guest cart accepted partNumber WR341 at **$1,999.99 USD** (`orderItemInventoryStatus: Available`) on 28 Oct 2026 (AWST), and the US inventory endpoint reported **Available** (`availableQuantity: 14.0`). Tax and shipping are excluded.
+- **Purchase terms on this date:** $1,999.99 Display on the official US store, with no separate compare-at price; unavailable on Worx US as of 16 Dec 2026 (inventory endpoint Unavailable, `availableQuantity: 0.0`; PDP Sold out / Notify Me). Earlier, a live US guest cart accepted partNumber WR341 at **$1,999.99 USD** (`orderItemInventoryStatus: Available`) on 28 Oct 2026 (AWST), and the US inventory endpoint reported **Available** (`availableQuantity: 14.0`). Tax and shipping are excluded.
 
 Page / source notes:
 
@@ -74,7 +74,7 @@ Page / source notes:
 - **Weight:** The US spec table lists **37.3 lbs** with battery for WR341, the top-level catalog attribute carries **39.9 lbs**, and the WR341/WR342 manual lists **41.9 lb (19 kg)** machinery weight. This listing sets `weightLbs` to the US spec table's **37.3** and notes all three figures.
 - **Noise:** Neither the US spec table nor the WR341/WR342 manual publishes a sound level, so `noiseDb` is omitted.
 
-Sources: [official Worx US product page, Landroid Vision Cloud 4WD ¼ Acre (WR341)](https://www.worx.com/en-us/worxus/landroid-vision-cloud-4wd-1-4-acre), including the WR341 specifications, What's included, and key features, the [WR341/WR342 owner's manual (`Manual-WR341.pdf`)](https://www.worx.com/media/wysiwyg/pdp-pages/manuals/Manual-WR341.pdf), and Worx's live US guest cart, catalog price, and inventory responses for partNumber WR341 (catalog entry `3074457345616683942`), checked **28 Oct 2026** (AWST).
+Sources: [official Worx US product page, Landroid Vision Cloud 4WD ¼ Acre (WR341)](https://www.worx.com/en-us/worxus/landroid-vision-cloud-4wd-1-4-acre), including the WR341 specifications, What's included, and key features, the [WR341/WR342 owner's manual (`Manual-WR341.pdf`)](https://www.worx.com/media/wysiwyg/pdp-pages/manuals/Manual-WR341.pdf), and Worx's live US guest cart, catalog price, and inventory responses for partNumber WR341 (catalog entry `3074457345616683942`), checked **28 Oct 2026** (AWST); stock rechecked on the official page and inventory endpoint on **16 Dec 2026** (AWST).
 
 ## Honest verdict
 
