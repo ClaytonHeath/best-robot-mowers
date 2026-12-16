@@ -222,7 +222,7 @@ function a2000Faqs(listing: Listing): FaqItem[] {
   if (!body) throw new Error("A2000 listing body is missing; FAQ cannot be checked against it.");
   const note = data.priceNote;
   const label = "A2000 FAQ";
-  if (data.priceUsd !== 1999.99) throw new Error(`${label} expected priceUsd 1999.99`);
+  if (data.priceUsd !== 1329) throw new Error(`${label} expected priceUsd 1329`);
   if (data.coverageAcres !== 0.5) throw new Error(`${label} expected coverageAcres 0.5`);
   if (data.slopePercent !== 50) throw new Error(`${label} expected slopePercent 50`);
   if (data.cuttingWidthIn !== 12.96) throw new Error(`${label} expected cuttingWidthIn 12.96`);
@@ -266,7 +266,7 @@ function a2000Faqs(listing: Listing): FaqItem[] {
   return [
     {
       question: "How much does the ECOVACS GOAT A2000 LiDAR PRO cost?",
-      answer: `The official US cart price recorded here is ${price} on ${checked} for SKU GA2000LP, the mower-only GOAT A2000 LiDAR PRO. Present is ${price} against a $1,999.99 origin, off $0.00, with no coupons (official regular price as of 14 Dec 2026; the $1,329.00 / off $671.00 sale ended 14 Dec 2026, 3:59 PM AWST).${stockSentence(note)} It was $1,329.00 present against $1,999.99 origin, off $671.00, with no coupons on 14 Dec 2026 before the sale ended. It was $1,999.99 present and origin, off $0.00, with no coupons on 2 Dec 2026. It was $1,329.00 present against $1,999.99 origin, off $671.00, with no coupons on 20 Nov 2026. It was $1,999.99 present and origin, off $0.00, with no coupons on 21 Oct 2026. It was $1,452.00 present against $1,999.99 origin on 30 Sep 2026, so that promotion has ended.`,
+      answer: `The official US cart price recorded here is ${price} on ${checked} for SKU GA2000LP, the mower-only GOAT A2000 LiDAR PRO. Present is ${price} against a $1,999.99 regular origin, off $671.00, with no coupons (sale price as of 16 Dec 2026; ECOVACS activity 19343, 15 Dec 2026 4:00 PM AWST to 22 Dec 2026 3:59 PM AWST (11:59 PM PT, 21 Dec)).${stockSentence(note)} It was $1,999.99 present and origin, off $0.00, with no coupons as the official regular price on 14 Dec 2026 after the previous sale ended 14 Dec 2026, 3:59 PM AWST. It was $1,329.00 present against $1,999.99 origin, off $671.00, with no coupons on 14 Dec 2026 before the sale ended. It was $1,999.99 present and origin, off $0.00, with no coupons on 2 Dec 2026. It was $1,329.00 present against $1,999.99 origin, off $671.00, with no coupons on 20 Nov 2026. It was $1,999.99 present and origin, off $0.00, with no coupons on 21 Oct 2026. It was $1,452.00 present against $1,999.99 origin on 30 Sep 2026, so that promotion has ended.`,
     },
     {
       question: "How large a lawn is the ECOVACS GOAT A2000 LiDAR PRO rated for?",
