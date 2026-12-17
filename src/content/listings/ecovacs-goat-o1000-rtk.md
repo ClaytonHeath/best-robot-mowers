@@ -18,7 +18,7 @@ cardSummary: "RTK mower for a quarter acre if you can mount the antenna. The cat
 affiliateUrl: ""
 officialUrl: https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-o1000-rtk
 image: /mowers/ecovacs-goat-o1000-rtk.webp
-updated: 2026-12-14
+updated: 2026-12-16
 cuttingWidthIn: 8.66
 cuttingHeight: "1.2–3.2 in, manual adjustment"
 noiseDb: 57
