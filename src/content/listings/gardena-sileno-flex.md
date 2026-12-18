@@ -16,7 +16,7 @@ cardSummary: "Boundary-wire mower for compact lawns, with the wire kit in the bo
 affiliateUrl: ""
 officialUrl: https://us.gardena.com/products/2025-sileno-flex-robotic-lawn-mower
 image: /mowers/gardena-sileno-flex.webp
-updated: 2026-11-15
+updated: 2026-12-18
 ---
 
 ## What it is
@@ -42,7 +42,7 @@ The official US page does not publish slope, cutting width, cutting height range
 
 Owners of compact US lawns that actually fit the **0.2–0.3 acre** band and who are willing to install the included boundary and guide wires. It suits a buyer who wants a simple, lower-priced wired mower with Bluetooth scheduling and the dual AllCut discs, and who can stay within 33 feet of the machine for app changes.
 
-It is the wrong listing if you want a wire-free map, a published slope rating before you buy, or a yard larger than **0.3 acre**. In that case look at the wire-free models already in this catalog, including the quarter-acre [Sunseeker S4](https://www.bestlawnrobots.com/mowers/sunseeker-s4/) ($999.99 on 15 Nov 2026).
+It is the wrong listing if you want a wire-free map, a published slope rating before you buy, or a yard larger than **0.3 acre**. In that case look at the wire-free models already in this catalog, including the quarter-acre [Sunseeker S4](https://www.bestlawnrobots.com/mowers/sunseeker-s4/) ($1,054.72 against a $1,799.99 compare-at, sale price as of 18 Dec 2026; it was $999.99 on 15 Nov 2026).
 
 ## Standout details
 
@@ -56,6 +56,6 @@ It is the wrong listing if you want a wire-free map, a published slope rating be
 
 ## Honest verdict
 
-At **$599** (15 Nov 2026), the SILENO flex is one of the cheaper official US-cart robot mowers you can actually add to a cart today, and it ships with the wire kit in the box. Pay it if the lawn is really in that 0.2–0.3 acre band and you do not mind a traditional wire install. If you want to skip burying wire, the listed [Sunseeker S4](https://www.bestlawnrobots.com/mowers/sunseeker-s4/) covers a similar compact yard without an antenna, at $999.99 on 15 Nov 2026. Skip this flex if you need a published slope figure, a wider cut, or a lawn over 0.3 acre.
+At **$599** (15 Nov 2026), the SILENO flex is one of the cheaper official US-cart robot mowers you can actually add to a cart today, and it ships with the wire kit in the box. Pay it if the lawn is really in that 0.2–0.3 acre band and you do not mind a traditional wire install. If you want to skip burying wire, the listed [Sunseeker S4](https://www.bestlawnrobots.com/mowers/sunseeker-s4/) covers a similar compact yard without an antenna, at $1,054.72 against a $1,799.99 compare-at (sale price as of 18 Dec 2026; it was $999.99 on 15 Nov 2026). Skip this flex if you need a published slope figure, a wider cut, or a lawn over 0.3 acre.
 
 Official source: [Gardena SILENO flex, US product page](https://us.gardena.com/products/2025-sileno-flex-robotic-lawn-mower), including the on-page feature copy, What's in the box list, and a guest cart add for variant 46393531269307, checked **15 Nov 2026** (AWST).
