@@ -293,7 +293,7 @@ function m5LidarFaqs(listing: Listing): FaqItem[] {
   if (!body) throw new Error("M5 LiDAR listing body is missing; FAQ cannot be checked against it.");
   const note = data.priceNote;
   const label = "M5 LiDAR FAQ";
-  if (data.priceUsd !== 759) throw new Error(`${label} expected priceUsd 759`);
+  if (data.priceUsd !== 949) throw new Error(`${label} expected priceUsd 949`);
   if (data.coverageAcres !== 0.12) throw new Error(`${label} expected coverageAcres 0.12`);
   if (data.slopePercent !== 45) throw new Error(`${label} expected slopePercent 45`);
   if (data.cuttingWidthIn !== 7.9) throw new Error(`${label} expected cuttingWidthIn 7.9`);
@@ -352,11 +352,11 @@ function m5LidarFaqs(listing: Listing): FaqItem[] {
     },
     {
       question: "How much does the Anthbot M5 LiDAR cost?",
-      answer: `The official US cart price recorded here is ${price} on ${checked} for SKU 105010083, against a $949.00 compare-at. It was $949.00 with compare-at also $949.00 (no sale) on 2 Nov 2026. The $799.00 sale against a $949.00 compare-at seen on 21 Oct 2026 had ended by 2 Nov. The M5 LiDAR + Garage bundle is not this SKU's price.`,
+      answer: `The official US cart price recorded here is ${price} on ${checked} for SKU 105010083, with compare-at also $949.00 (no sale). It was $759.00 against a $949.00 compare-at on 11 Nov 2026. It was $949.00 with compare-at also $949.00 (no sale) on 2 Nov 2026. The $799.00 sale against a $949.00 compare-at seen on 21 Oct 2026 had ended by 2 Nov. The M5 LiDAR + Garage bundle is not this SKU's price.`,
     },
     {
       question: "How does the Anthbot M5 LiDAR compare with the listed RTK base M5?",
-      answer: `The listed base Anthbot M5 is Full-Band RTK + Dual Vision, SKU 105010082, at $549 on 11 Nov 2026. This listing records the same published footprint class (up to 500 m²) and navigation of ${nav}: 360° LiDAR + Dual Vision, with no perimeter wire and no RTK station required. The M5 LiDAR price recorded here is ${price} on ${checked}.`,
+      answer: `The listed base Anthbot M5 is Full-Band RTK + Dual Vision, SKU 105010082, at $679 against a $799.00 compare-at on 22 Dec 2026 (it was $549 on 11 Nov 2026). This listing records the same published footprint class (up to 500 m²) and navigation of ${nav}: 360° LiDAR + Dual Vision, with no perimeter wire and no RTK station required. The M5 LiDAR price recorded here is ${price} on ${checked}.`,
     },
     {
       question: "What slope and cut does the Anthbot M5 LiDAR publish?",
