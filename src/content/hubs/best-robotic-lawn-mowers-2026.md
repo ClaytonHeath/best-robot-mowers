@@ -29,7 +29,7 @@ Fits compact suburban and townhouse lawns when the published coverage is at or u
 
 | Fit | Listing | Coverage | Slope | Nav | Wire | Price (listing) |
 | --- | --- | --- | --- | --- | --- | --- |
-| Tight urban | [Anthbot M5](/mowers/anthbot-m5/) | 0.12 acre | 45% | RTK + vision | Wire-free | $549 (11 Nov 2026) |
+| Tight urban | [Anthbot M5](/mowers/anthbot-m5/) | 0.12 acre | 45% | RTK + vision | Wire-free | $679 (sale price as of 22 Dec 2026; no fixed end date published; it was $549 on 11 Nov 2026) |
 | Small RTK Genie | [Anthbot Genie 600e (4G)](/mowers/anthbot-genie/) | 0.15 acre recommended (variant markets 0.22) | 45% | RTK + vision | Wire-free | $699 |
 | Eighth-acre Navimow | [Segway Navimow i105](/mowers/segway-navimow-i105/) | 0.125 acre | 30% | RTK + vision | Wire-free | $799 (official guest cart 27 Nov 2026, even though product.js reports available=false; was $669 on sale 23 Oct) |
 | Quarter-acre Navimow | [Segway Navimow i110](/mowers/segway-navimow-i110/) | 0.25 acre | 30% | RTK + vision | Wire-free | $1,099 (guest cart accepted 20 Nov 2026; product.js unavailable) |
