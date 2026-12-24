@@ -222,7 +222,7 @@ function a2000Faqs(listing: Listing): FaqItem[] {
   if (!body) throw new Error("A2000 listing body is missing; FAQ cannot be checked against it.");
   const note = data.priceNote;
   const label = "A2000 FAQ";
-  if (data.priceUsd !== 1329) throw new Error(`${label} expected priceUsd 1329`);
+  if (data.priceUsd !== 1999.99) throw new Error(`${label} expected priceUsd 1999.99`);
   if (data.coverageAcres !== 0.5) throw new Error(`${label} expected coverageAcres 0.5`);
   if (data.slopePercent !== 50) throw new Error(`${label} expected slopePercent 50`);
   if (data.cuttingWidthIn !== 12.96) throw new Error(`${label} expected cuttingWidthIn 12.96`);
@@ -266,7 +266,7 @@ function a2000Faqs(listing: Listing): FaqItem[] {
   return [
     {
       question: "How much does the ECOVACS GOAT A2000 LiDAR PRO cost?",
-      answer: `The official US cart price recorded here is ${price} on ${checked} for SKU GA2000LP, the mower-only GOAT A2000 LiDAR PRO. Present is ${price} against a $1,999.99 regular origin, off $671.00, with no coupons (sale price as of 23 Dec 2026; ECOVACS activity 19410, 22 Dec 2026 4:00 PM AWST to 29 Dec 2026 3:59 PM AWST (11:59 PM PT, 28 Dec); activity 19343 ran 15 Dec 2026 4:00 PM AWST to 22 Dec 2026 3:59 PM AWST (11:59 PM PT, 21 Dec) at the same prices).${stockSentence(note)} It was $1,999.99 present and origin, off $0.00, with no coupons as the official regular price on 14 Dec 2026 after the previous sale ended 14 Dec 2026, 3:59 PM AWST. It was $1,329.00 present against $1,999.99 origin, off $671.00, with no coupons on 14 Dec 2026 before the sale ended. It was $1,999.99 present and origin, off $0.00, with no coupons on 2 Dec 2026. It was $1,329.00 present against $1,999.99 origin, off $671.00, with no coupons on 20 Nov 2026. It was $1,999.99 present and origin, off $0.00, with no coupons on 21 Oct 2026. It was $1,452.00 present against $1,999.99 origin on 30 Sep 2026, so that promotion has ended.`,
+      answer: `The official US cart price recorded here is ${price} on ${checked} for SKU GA2000LP, the mower-only GOAT A2000 LiDAR PRO. Present is ${price} against a $1,999.99 origin, off $0.00, with no coupons (official regular price as of 24 Dec 2026; the $1,329.00 / off $671.00 sale price had ended by 24 Dec 2026, before its scheduled end of 29 Dec 2026 3:59 PM AWST, although it is still attached to ECOVACS activity 19410). It was $1,329.00 present against a $1,999.99 regular origin, off $671.00, with no coupons on 23 Dec 2026 (ECOVACS activity 19410, 22 Dec 2026 4:00 PM AWST to 29 Dec 2026 3:59 PM AWST (11:59 PM PT, 28 Dec); activity 19343 ran 15 Dec 2026 4:00 PM AWST to 22 Dec 2026 3:59 PM AWST (11:59 PM PT, 21 Dec) at the same prices).${stockSentence(note)} It was $1,999.99 present and origin, off $0.00, with no coupons as the official regular price on 14 Dec 2026 after the previous sale ended 14 Dec 2026, 3:59 PM AWST. It was $1,329.00 present against $1,999.99 origin, off $671.00, with no coupons on 14 Dec 2026 before the sale ended. It was $1,999.99 present and origin, off $0.00, with no coupons on 2 Dec 2026. It was $1,329.00 present against $1,999.99 origin, off $671.00, with no coupons on 20 Nov 2026. It was $1,999.99 present and origin, off $0.00, with no coupons on 21 Oct 2026. It was $1,452.00 present against $1,999.99 origin on 30 Sep 2026, so that promotion has ended.`,
     },
     {
       question: "How large a lawn is the ECOVACS GOAT A2000 LiDAR PRO rated for?",
@@ -764,7 +764,7 @@ function lymowOnePlus5aFaqs(listing: Listing): FaqItem[] {
   if (!body) throw new Error("One Plus 5A listing body is missing; FAQ cannot be checked against it.");
   const note = data.priceNote;
   const label = "One Plus 5A FAQ";
-  if (data.priceUsd !== 2499) throw new Error(`${label} expected priceUsd 2499`);
+  if (data.priceUsd !== 2999) throw new Error(`${label} expected priceUsd 2999`);
   if (data.coverageAcres !== 1.1) throw new Error(`${label} expected coverageAcres 1.1`);
   if (data.slopePercent !== 100) throw new Error(`${label} expected slopePercent 100`);
   if (data.cuttingWidthIn !== 16) throw new Error(`${label} expected cuttingWidthIn 16`);
@@ -850,7 +850,7 @@ function lymowOnePlus5aFaqs(listing: Listing): FaqItem[] {
     },
     {
       question: "How much does the Lymow One Plus 5A cost?",
-      answer: `The official US cart price recorded here is ${price} on ${checked} for variant 47332598710507 (SKU LM1PLUSUS5A, 5A | 1.1 Acres/Day): $2,499.00 sale against a $2,999.00 compare-at (sale price as of 9 Dec 2026; no fixed end date published). History: $2,999.00 official list on 2 Dec 2026, $2,399.00 sale against a $2,999.00 compare-at on 11 Nov 2026, $2,499 sale on 21 Oct 2026 and 3 Oct 2026, $2,999 full price on 14 Oct 2026. A $50 first-order coupon for newsletter sign-ups is offered on the page; it is not applied in the cart. The 10A version (variant 47332598743275, SKU LM1PLUSUS10A) is $2,599.00 against a $3,199.00 compare-at on 9 Dec 2026 ($3,199.00 official list on 2 Dec 2026); it cart-read at $2,499.00 against a $3,199.00 compare-at on 11 Nov 2026.`,
+      answer: `The official US cart price recorded here is ${price} on ${checked} for variant 47332598710507 (SKU LM1PLUSUS5A, 5A | 1.1 Acres/Day): $2,999.00 with compare-at also $2,999.00 (official list; the $2,499.00 sale against a $2,999.00 compare-at had ended by 24 Dec 2026). It was $2,499.00 sale against a $2,999.00 compare-at (sale price as of 9 Dec 2026; no fixed end date published). History: $2,999.00 official list on 2 Dec 2026, $2,399.00 sale against a $2,999.00 compare-at on 11 Nov 2026, $2,499 sale on 21 Oct 2026 and 3 Oct 2026, $2,999 full price on 14 Oct 2026. A $50 first-order coupon for newsletter sign-ups is offered on the page; it is not applied in the cart. The 10A version (variant 47332598743275, SKU LM1PLUSUS10A) is $3,199.00 with compare-at also $3,199.00 on 24 Dec 2026; it was $2,599.00 against a $3,199.00 compare-at on 9 Dec 2026 ($3,199.00 official list on 2 Dec 2026); it cart-read at $2,499.00 against a $3,199.00 compare-at on 11 Nov 2026.`,
     },
     {
       question: "How does the Lymow One Plus 5A compare with the listed One Plus 10A?",
