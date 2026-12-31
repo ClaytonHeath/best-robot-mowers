@@ -369,6 +369,121 @@ function m5LidarFaqs(listing: Listing): FaqItem[] {
   ];
 }
 
+function anthbotPeer(listings: readonly Listing[], slug: string, label: string): Listing {
+  const item = listings.find((entry) => entry.data.slug === slug);
+  if (!item) throw new Error(`${label} missing published listing ${slug}`);
+  if (item.data.brand !== "Anthbot") {
+    throw new Error(`${label} ${slug} is not an Anthbot listing`);
+  }
+  return item;
+}
+
+function m5Faqs(listing: Listing, listings: readonly Listing[]): FaqItem[] {
+  const data = listing.data;
+  const body = listing.body;
+  if (!body) throw new Error("M5 listing body is missing; FAQ cannot be checked against it.");
+  const note = data.priceNote;
+  const label = "M5 FAQ";
+  if (data.priceUsd !== 679) throw new Error(`${label} expected priceUsd 679`);
+  if (data.coverageAcres !== 0.12) throw new Error(`${label} expected coverageAcres 0.12`);
+  if (data.slopePercent !== 45) throw new Error(`${label} expected slopePercent 45`);
+  if (data.cuttingWidthIn !== 7.9) throw new Error(`${label} expected cuttingWidthIn 7.9`);
+  if (data.cuttingHeight !== "3–7 cm (1.2–2.8 in), app-adjusted") {
+    throw new Error(`${label} expected cuttingHeight`);
+  }
+  if (!data.wireFree) throw new Error(`${label} expected wireFree`);
+  if (data.driveType) throw new Error(`${label} expected no published driveType`);
+  if (data.navigation.join(",") !== "rtk,vision") throw new Error(`${label} expected rtk + vision`);
+
+  const checked = formatChecked(data.updated);
+  mustInclude(note, "$679.00", "priceNote", label);
+  mustInclude(note, "$799.00", "priceNote", label);
+  mustInclude(note, "105010082", "priceNote", label);
+  mustInclude(note, "$549.00", "priceNote", label);
+  mustInclude(note, "11 Nov 2026", "priceNote", label);
+  mustInclude(note, "$649.00", "priceNote", label);
+  mustInclude(note, "21 Oct 2026", "priceNote", label);
+  mustInclude(note, "11 Sep 2026", "priceNote", label);
+  mustInclude(note, "sale price as of 22 Dec 2026", "priceNote", label);
+  mustInclude(note, "no fixed end date published", "priceNote", label);
+  mustInclude(note, "M5 + Garage", "priceNote", label);
+  mustInclude(note, "not this SKU's price", "priceNote", label);
+  mustInclude(note, checked, "priceNote", label);
+
+  mustInclude(body, "Full-Band RTK + Dual Vision", "body", label);
+  mustInclude(body, "no perimeter wire", "body", label);
+  mustInclude(body, "built-in 4G", "body", label);
+  mustInclude(body, "Network RTK", "body", label);
+  mustInclude(body, "included at no extra cost", "body", label);
+  mustInclude(body, "RTK reference station", "body", label);
+  mustInclude(body, "up to 500 m²", "body", label);
+  mustInclude(body, "0.12 acre", "body", label);
+  mustInclude(body, "past **500 m²**", "body", label);
+  mustInclude(body, "1000 m²", "body", label);
+  mustInclude(body, "M5 LiDAR", "body", label);
+  mustInclude(body, "24° / 45%", "body", label);
+  mustInclude(body, "20 cm (7.9 in)", "body", label);
+  mustInclude(body, "5-blade disc", "body", label);
+  mustInclude(body, "3–7 cm", "body", label);
+
+  const lidar = anthbotPeer(listings, "anthbot-m5-lidar", label);
+  const pro = anthbotPeer(listings, "anthbot-m5-pro", label);
+  const m9 = anthbotPeer(listings, "anthbot-m9", label);
+  if (!lidar.body || !pro.body || !m9.body) {
+    throw new Error(`${label} missing a sibling listing body`);
+  }
+  if (lidar.data.coverageAcres !== 0.12 || lidar.data.navigation.join(",") !== "lidar,vision") {
+    throw new Error(`${label} expected M5 LiDAR at 0.12 acre with LiDAR + vision`);
+  }
+  if (pro.data.coverageAcres !== 0.125 || pro.data.navigation.join(",") !== "lidar,rtk,vision") {
+    throw new Error(`${label} expected M5 Pro at 0.125 acre with LiDAR, RTK, and vision`);
+  }
+  if (m9.data.coverageAcres !== 0.25 || m9.data.navigation.join(",") !== "rtk,vision") {
+    throw new Error(`${label} expected M9 at 0.25 acre with RTK + vision`);
+  }
+  mustInclude(lidar.body, "360° LiDAR + Dual Vision", "M5 LiDAR body", label);
+  mustInclude(lidar.body, "no RTK station required", "M5 LiDAR body", label);
+  mustInclude(lidar.body, "Same published footprint class as listed base M5", "M5 LiDAR body", label);
+  mustInclude(pro.body, "360° LiDAR, RTK/NetRTK and AI vision", "M5 Pro body", label);
+  mustInclude(pro.body, "500 m² (1/8 acre)", "M5 Pro body", label);
+  mustInclude(m9.body, "Recommended Mowing Area of 1000 m² (1/4 Acres)", "M9 body", label);
+  mustInclude(m9.body, "0.25 acre", "M9 body", label);
+
+  const price = formatPrice(data.priceUsd);
+  const coverage = formatAcres(data.coverageAcres);
+  const nav = formatNav(data.navigation);
+  const lidarNav = formatNav(lidar.data.navigation);
+  const proNav = formatNav(pro.data.navigation);
+  const m9Nav = formatNav(m9.data.navigation);
+
+  return [
+    {
+      question: "Does the Anthbot M5 need a boundary wire?",
+      answer: `No. It is wire-free. Navigation is ${nav}. This listing records Full-Band RTK + Dual Vision, with built-in 4G and no perimeter wire. Network RTK via built-in 4G is described as included at no extra cost. The packaging list includes an RTK reference station.`,
+    },
+    {
+      question: "How large a lawn is the Anthbot M5 rated for?",
+      answer: `The coverage figure is ${coverage}. That number is Anthbot’s published up to 500 m² design footprint (≈ 0.12 acre). The listing says it is the wrong machine if the measured yard is past 500 m², or if you need the larger M9 (1000 m² class).`,
+    },
+    {
+      question: "How much does the Anthbot M5 cost?",
+      answer: `The official US cart price recorded here is ${price} on ${checked} for SKU 105010082, against a $799.00 compare-at (sale price as of 22 Dec 2026; no fixed end date published). It was $549.00 against a $799.00 compare-at on 11 Nov 2026. It was $679.00 (compare-at $799.00) on 21 Oct 2026 and $649.00 (compare-at $799.00) on 11 Sep 2026. Sibling package rows on the same PDP, including M5 + Garage, are not this SKU's price.`,
+    },
+    {
+      question: "How does the Anthbot M5 differ from the listed M5 LiDAR and M5 Pro?",
+      answer: `This listing is ${nav}: Full-Band RTK + Dual Vision, at ${price} on ${checked}, with a coverage figure of ${coverage}. The listed M5 LiDAR is ${lidarNav} at ${priceOn(lidar, label)}, with a coverage figure of ${formatAcres(lidar.data.coverageAcres)}; that listing records 360° LiDAR + Dual Vision, with no RTK station required, and the same published footprint class as the listed base M5. The listed M5 Pro is ${proNav} at ${priceOn(pro, label)}, with a coverage figure of ${formatAcres(pro.data.coverageAcres)}; that listing records 360° LiDAR, RTK/NetRTK and AI vision for 500 m² (1/8 acre).`,
+    },
+    {
+      question: "How does the Anthbot M5 compare with the listed M9?",
+      answer: `The listed M9 is ${m9Nav} at ${priceOn(m9, label)}, with a coverage figure of ${formatAcres(m9.data.coverageAcres)}. That listing records a Recommended Mowing Area of 1000 m² (1/4 Acres) ≈ 0.25 acre. This listing’s coverage figure is ${coverage}, from the published up to 500 m² footprint.`,
+    },
+    {
+      question: "What slope and cut does the Anthbot M5 publish?",
+      answer: `Maximum slope ability is 24° / 45%. Drive is not listed on this listing. Cutting width is ${data.cuttingWidthIn} in (20 cm) on a 5-blade disc. Cutting height is ${data.cuttingHeight}.`,
+    },
+  ];
+}
+
 function a3Awd1000Faqs(listing: Listing): FaqItem[] {
   const data = listing.data;
   const body = listing.body;
@@ -1003,6 +1118,7 @@ export function faqsForListing(listing: Listing, listings: readonly Listing[] = 
   if (listing.data.slug === "yarbo-lawn-mower-pro") return yarboFaqs(listing);
   if (listing.data.slug === "segway-navimow-i110") return i110Faqs(listing);
   if (listing.data.slug === "ecovacs-goat-a2000-lidar-pro") return a2000Faqs(listing);
+  if (listing.data.slug === "anthbot-m5") return m5Faqs(listing, listings);
   if (listing.data.slug === "anthbot-m5-lidar") return m5LidarFaqs(listing);
   if (listing.data.slug === "anthbot-genie-3000") return genie3000Faqs(listing);
   if (listing.data.slug === "dreame-a3-awd-1000") return a3Awd1000Faqs(listing);
