@@ -13,12 +13,12 @@ navigation:
   - vision
 wireFree: true
 whoItsFor: Lawns up to about half an acre with moderate slopes that want network RTKⁿ plus camera obstacle awareness, no perimeter wire and no yard base station, and an edge-cutting deck that reduces trimming. The limits are a 40% slope rating, rear-wheel drive, and a half-acre-per-day capacity figure.
-verdict: "At $2,499.99 (21 Oct 2026), the KR272 is Kress's entry EyePilot: network RTKⁿ with vision-based obstacle awareness, no perimeter wire or yard base station, a ZeroTrim edge-cutting system, a 9.5 in cut, IPX6 and built-in 4G. The catch is the price for half an acre: Kress's own listed KR161 RTKⁿ covers a quarter acre for $1,050.99 on sale, and the KR272 is still rear-wheel drive with a 40% slope rating."
+verdict: "At $2,499.99 (1 Jan 2027), the KR272 is Kress's entry EyePilot for lawns up to half an acre a day: network RTKⁿ with vision-based obstacle awareness, no perimeter wire or yard base station, a ZeroTrim edge-cutting system, a 9.5 in cut, IPX6 and built-in 4G. It costs $400 more (about 1.2×) than Kress's own listed KR161 RTKⁿ, which covers a quarter acre for $2,099.99 (1 Jan 2027; it was $1,050.99 on sale on 15 Oct 2026). The limits are rear-wheel drive, a 40% slope rating and up to half an acre per day."
 cardSummary: "Network RTK for half an acre a day, with no wire and no yard base station. The catch is rear-wheel drive and a 40% slope."
 affiliateUrl: ""
 officialUrl: https://www.kress.com/en-us/kress-eyepilot-rtk%e2%81%bf-1-2-acre-robotic-lawn-mower-with-zerotrim-and-integrated-4g-kr272/
 image: /mowers/kress-eyepilot-rtkn-kr272.webp
-updated: 2026-10-21
+updated: 2027-01-01
 cuttingWidthIn: 9.5
 cuttingHeight: "1.57–3.54 in"
 noiseDb: 58
@@ -65,4 +65,4 @@ Source: [Kress EyePilot RTKⁿ KR272 US product page](https://www.kress.com/en-u
 
 At **$2,499.99** (21 Oct 2026), the KR272 is the entry EyePilot from Kress. It pairs network **RTKⁿ** with **vision-based obstacle awareness**, needs no perimeter wire or base station, cuts close to edges with **ZeroTrim**, and has a wider **9.5 in** deck, **IPX6** and **4G** with no ongoing fee.
 
-The catch is value and terrain. Kress's listed KR161 covers a quarter acre for **$1,050.99** on sale (15 Oct 2026). The KR272 costs well over twice that for twice the daily capacity, and it adds the camera system and ZeroTrim. It is still **rear-wheel drive** with a **40%** slope rating, and the EyePilot 4×4 KR282 is the same-size step up for steeper ground. Buy the KR272 for a moderate half-acre where edge finish and obstacle awareness justify the price over a basic RTK mower.
+The catch is terrain. Kress's listed KR161 covers a quarter acre for **$2,099.99** (1 Jan 2027; it was **$1,050.99** on sale on 15 Oct 2026). The KR272 costs $400 more (about 1.2×) for twice the daily capacity, and it adds the camera system and ZeroTrim. It is still **rear-wheel drive** with a **40%** slope rating, and the EyePilot 4×4 KR282 is the same-size step up for steeper ground. Buy the KR272 for a moderate half-acre where edge finish and obstacle awareness justify the price over a basic RTK mower.
