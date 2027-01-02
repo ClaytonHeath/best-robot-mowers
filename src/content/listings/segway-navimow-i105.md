@@ -5,7 +5,7 @@ slug: segway-navimow-i105
 model: i105
 status: published
 priceUsd: 799
-priceNote: Official US cart on 27 Nov 2026 (AWST) for Navimow i105 | 0.125 acre (product 7975879966857, variant 43296344014985, SKU AA.12.02.02.0001) — $799.00 with no compare-at (the $669.00 sale from a $799.00 compare-at seen on 23 Oct 2026 has ended). A guest cart/add.js accepted this variant at $799.00 USD with no discount, so it is in stock in the official guest cart, even though product.js now reports available=false. On 26 Nov 2026 a guest cart/add.js also accepted this variant at $799.00 USD with no discount, even though product.js already reported available=false. On 30 Oct 2026 product.js reported available=true and a guest cart also accepted $799.00. It was also $799.00 with no compare-at on 9 Oct 2026; the $669 sale was seen on 3 Sep and 23 Oct 2026. Tax and shipping excluded. Not labeled MSRP.
+priceNote: Official US cart on 27 Nov 2026 (AWST) for Navimow i105 | 0.125 acre (product 7975879966857, variant 43296344014985, SKU AA.12.02.02.0001) — $799.00 with no compare-at (the $669.00 sale from a $799.00 compare-at seen on 23 Oct 2026 has ended). A guest cart/add.js accepted this variant at $799.00 USD with no discount, so it is in stock in the official guest cart, even though product.js now reports available=false. On 26 Nov 2026 a guest cart/add.js also accepted this variant at $799.00 USD with no discount, even though product.js already reported available=false. On 30 Oct 2026 product.js reported available=true and a guest cart also accepted $799.00. It was also $799.00 with no compare-at on 9 Oct 2026; the $669 sale was seen on 3 Sep and 23 Oct 2026. Tax and shipping excluded. Listing updated 2 Jan 2027 for the i110 citation date. Not labeled MSRP.
 coverageAcres: 0.125
 slopePercent: 30
 navigation:
@@ -18,7 +18,7 @@ cardSummary: "Wire-free RTK and vision for lawns up to an eighth acre. The catch
 affiliateUrl: ""
 officialUrl: https://navimow.com/products/navimow-i105
 image: /mowers/segway-navimow-i105.webp
-updated: 2026-11-27
+updated: 2027-01-02
 cuttingWidthIn: 7.1
 cuttingHeight: 2–3.6 in, manual
 noiseDb: 58
@@ -37,7 +37,7 @@ Official US numbers published for this SKU: recommended mowing area 0.125 acre (
 
 People with up to one-eighth acre of lawn who want to skip a boundary wire and do not need an X-series deck or all-wheel drive. Antenna-free setup is available where Network RTK coverage exists; the i-series pages still describe a local GNSS antenna and an antenna-location finder as the fallback install. It is a weaker match for 0.25-acre lots (that is the i110), for anything in X3/X4 acreage, for work-area slopes over 30%, and for properties whose passages are under the published 100 cm width / 40 cm height minimum.
 
-Choose a listed Navimow sibling when the lawn does not match this 0.125-acre front-wheel-drive cart. The [Segway Navimow i110](/mowers/segway-navimow-i110/) is the 0.25-acre i-series cart at $1,099 (20 Nov 2026), with the same front-wheel drive, 30% work-area slope, and 7.1-inch deck. The [Segway Navimow H210](/mowers/segway-navimow-h210/) is $1,799 (16 Oct 2026) with LiDAR, RTK, and vision at 0.25 acre and a 45% slope. The [Segway Navimow H220](/mowers/segway-navimow-h220/) is the 0.5-acre cart at $2,199 (9 Oct 2026) with LiDAR, RTK, and vision and a 45% slope.
+Choose a listed Navimow sibling when the lawn does not match this 0.125-acre front-wheel-drive cart. The [Segway Navimow i110](/mowers/segway-navimow-i110/) is the 0.25-acre i-series cart at $1,099 (2 Jan 2027), with the same front-wheel drive, 30% work-area slope, and 7.1-inch deck. The [Segway Navimow H210](/mowers/segway-navimow-h210/) is $1,799 (16 Oct 2026) with LiDAR, RTK, and vision at 0.25 acre and a 45% slope. The [Segway Navimow H220](/mowers/segway-navimow-h220/) is the 0.5-acre cart at $2,199 (9 Oct 2026) with LiDAR, RTK, and vision and a 45% slope.
 
 ## Standout details
 

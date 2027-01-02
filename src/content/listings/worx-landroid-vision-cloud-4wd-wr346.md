@@ -18,7 +18,7 @@ cardSummary: "Four-wheel-drive cloud RTK for sloped lawns up to 1.5 acres, cellu
 affiliateUrl: ""
 officialUrl: https://www.worx.com/en-us/worxus/landroid-vision-cloud-4wd-1-1-2-acre
 image: /mowers/worx-landroid-vision-cloud-4wd-wr346.webp
-updated: 2026-10-29
+updated: 2027-01-02
 cuttingWidthIn: 8.7
 cuttingHeight: "1.57–3.54 in"
 weightLbs: 39.9
@@ -58,7 +58,7 @@ Check two site requirements before buying:
 1. **RTK Cloud coverage:** Run the **"Is RTK available at my address?"** tool on the Worx product page before ordering, because Worx's cloud correction network has to reach your property.
 2. **2.4 GHz Wi-Fi at the charging base:** While the WR346 includes built-in **4G** cellular, the manual's setup and troubleshooting steps still call for a usable **2.4 GHz Wi-Fi** signal at the charging station (or repositioning the station / adding a Wi-Fi booster). No boundary wire is buried, though the box includes a **19.7 ft (6 m) magnetic No-Go Line** and stakes for small hazard areas.
 
-Skip it if your mowable area is 1 acre or less (save $700 with the [WR344](/mowers/worx-landroid-vision-cloud-4wd-wr344/)), if RTK Cloud does not cover your address, or if you want a much wider deck on a 1.5-acre lawn—such as the 15.7-inch AWD [Segway Navimow X350](/mowers/segway-navimow-x350/) ($2,799) or 14-inch AWD [Sunseeker X7 Plus Gen 2](/mowers/sunseeker-x7-plus-gen-2/) ($2,999).
+Skip it if your mowable area is 1 acre or less (save $700 with the [WR344](/mowers/worx-landroid-vision-cloud-4wd-wr344/)), if RTK Cloud does not cover your address, or if you want a much wider deck on a 1.5-acre lawn—such as the 14-inch AWD [Sunseeker X7 Plus Gen 2](/mowers/sunseeker-x7-plus-gen-2/) ($2,999). The [Segway Navimow X350](/mowers/segway-navimow-x350/) ($1,599) is another 1.5-acre option, but it cuts 9.33 in, only slightly wider than the WR346's 8.7 in, and it is rear-wheel drive with a 50% work-area slope rating.
 
 ## Standout details
 

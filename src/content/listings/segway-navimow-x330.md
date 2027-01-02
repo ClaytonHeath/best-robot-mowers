@@ -4,8 +4,8 @@ brand: Segway Navimow
 slug: segway-navimow-x330
 model: X330
 status: published
-priceUsd: 2299
-priceNote: "Official Navimow US store (navimow.com) on 17 Oct 2026 (AWST) for Shopify product 7975880360073, variant 43296343720073 (Default Title, the only variant), SKU AA.12.03.05.0001, barcode 860012827510: $2,299.00, no compare-at price. A guest cart/add.js accepted that variant at 2299.0 USD for quantity 1 with no discount, and cart.js returned a total of $2,299.00 USD. product.js reports available=true. The page HTML carries no schema.org Offer. Taxes are excluded; shipping is calculated at checkout."
+priceUsd: 1299
+priceNote: "Official Navimow US store (navimow.com) on 2 Jan 2027 (AWST) for Shopify product 7975880360073, variant 43296343720073 (Default Title, the only variant), SKU AA.12.03.05.0001: $1,299.00, no compare-at price. product.js reports price 1299.0 and available=true (09:06 and 09:09 AWST), and a guest cart/add.js accepted that variant at $1,299.00 USD with no discount (cart 09:06 and 09:09 AWST). The product page (09:08 AWST, HTTP 200) shows $1,299.00 with CompareAtPrice $0.00. It was $2,299.00 with no compare-at on 17 Oct 2026. Earlier note: Official Navimow US store (navimow.com) on 17 Oct 2026 (AWST) for Shopify product 7975880360073, variant 43296343720073 (Default Title, the only variant), SKU AA.12.03.05.0001, barcode 860012827510: $2,299.00, no compare-at price. A guest cart/add.js accepted that variant at 2299.0 USD for quantity 1 with no discount, and cart.js returned a total of $2,299.00 USD. product.js reports available=true. The page HTML carries no schema.org Offer. Taxes are excluded; shipping is calculated at checkout."
 coverageAcres: 1
 slopePercent: 50
 navigation:
@@ -13,12 +13,12 @@ navigation:
   - vision
 wireFree: true
 whoItsFor: "Lawns up to about one acre with trees, narrow paths or front and back zones, where you want RTK plus triple-camera vision with no boundary wire. Antenna-free setup works where Network RTK coverage exists; otherwise the included GNSS antenna needs a sky view. The hard limit: it is rear-wheel drive, rated for 50% inside the work area and 25% at the boundary."
-verdict: "At $2,299, the X330 is Navimow's one-acre X3. It has EFLS 3.0 (RTK + VSLAM + VIO) with three HD cameras and a ToF camera, a 9.33-inch cut, 2–4 in electronic height, an 8 Ah pack rated for about 160 minutes per charge, IP66 and 60 dB(A). The catch: it is rear-wheel drive, rated for 50% inside the work area and 25% at the boundary, and a second antenna for weak-signal yards is sold separately."
+verdict: "At $1,299 (2 Jan 2027; it was $2,299 on 17 Oct 2026), the X330 is Navimow's one-acre X3. It has EFLS 3.0 (RTK + VSLAM + VIO) with three HD cameras and a ToF camera, a 9.33-inch cut, 2–4 in electronic height, an 8 Ah pack rated for about 160 minutes per charge, IP66 and 60 dB(A). The catch: it is rear-wheel drive, rated for 50% inside the work area and 25% at the boundary, and a second antenna for weak-signal yards is sold separately."
 cardSummary: "RTK and triple-camera vision for one acre and narrow paths. The catch is rear-wheel drive and a second antenna if one base is not enough."
 affiliateUrl: ""
 officialUrl: https://navimow.com/products/segway-navimow-x330
 image: /mowers/segway-navimow-x330.webp
-updated: 2026-10-17
+updated: 2027-01-02
 cuttingWidthIn: 9.33
 cuttingHeight: "2–4 in"
 noiseDb: 60
@@ -69,14 +69,14 @@ Sources: [official Navimow US product page, X330](https://navimow.com/products/s
 
 ## Honest verdict
 
-At **$2,299**, the X330 covers one acre with RTK + triple-camera navigation, a **9.33-inch** cut, **IP66** and **60 dB(A)**, with no boundary wire.
+At **$1,299** (2 Jan 2027; it was **$2,299** on 17 Oct 2026), the X330 covers one acre with RTK + triple-camera navigation, a **9.33-inch** cut, **IP66** and **60 dB(A)**, with no boundary wire.
 
 **How it differs from the listed X390 and X430:**
 
 | | X330 | [X390](/mowers/segway-navimow-x390/) | [X430](/mowers/segway-navimow-x430/) |
 |---|---|---|---|
 | Series | X3 | X3 | X4 |
-| Price | $2,299 | $4,499 ($2,200 more) | $2,499 (sold out in the US store on 17 Oct 2026) |
+| Price | $1,299 | $1,999 ($700 more) | $2,499 (sold out in the US store on 17 Oct 2026) |
 | Recommended area | 1 acre | 2.5 acres | 1 acre |
 | Drive | rear-wheel | rear-wheel | AWD |
 | Slope | 50% in the work area, 25% at the boundary | 50% / 25% | 84% (40°) |

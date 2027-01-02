@@ -18,7 +18,7 @@ cardSummary: "All-wheel-drive RTK and vision for up to 1.5 acres and steep slope
 affiliateUrl: ""
 officialUrl: https://sunseekerelite.com/us/x7-gen-2
 image: /mowers/sunseeker-x7-plus-gen-2.webp
-updated: 2026-10-20
+updated: 2027-01-02
 cuttingWidthIn: 14
 cuttingHeight: "0.8–4.0 in"
 noiseDb: 60
@@ -62,7 +62,7 @@ Sources: [Sunseeker X7 Plus Gen 2 US product page](https://sunseekerelite.com/us
 For a sloped lawn between about three-quarters of an acre and 1.5 acres, the X7 Plus Gen 2 is a strong buy at **USD 2,999** on the official US page (20 Oct 2026; dealer purchase only, it was $3,299 and sold out on 16 Oct 2026). It's AWD, rated for 70%, has wire-free RTK + vision, cuts 14 in, and includes 4G anti-theft. Other large-lawn listings:
 - The [dreame-a3-awd-pro-5000](https://yardcare.dreametech.com/products/a3-awd-pro-robot-lawn-mower?variant=48120972181761) costs $2,999.99 (16 Oct 2026; it was $3,499.99) for 1.20 acres and 80% slopes, using LiDAR instead of RTK.
 - The [worx-landroid-vision-cloud-4wd-wr344](https://www.worx.com/en-us/worxus/landroid-vision-cloud-4wd-1-acre) costs $2,999.99 for 1 acre and 84%.
-- The [segway-navimow-x390](https://navimow.com/products/segway-navimow-x390) covers 2.5 acres for $4,499 but is rated for only 50%.
+- The [segway-navimow-x390](https://navimow.com/products/segway-navimow-x390) covers 2.5 acres for $1,999 (2 Jan 2027; it was $4,499 on 9 Oct 2026) but is rated for only 50%.
 - If your grass is 0.75 acre or less, Sunseeker's own [sunseeker-x7-gen-2](https://sunseekerelite.com/us/x7-gen-2) is the same machine for USD 2,499 (20 Oct 2026; dealer purchase only, it was $2,599).
 
 The limits are the positioning setup (the page doesn't fully explain the hardware), 4G features that depend on service terms, possible edge trimming, and a US page with no weight or run-time figures. Buy it if you have a hilly acre-plus lawn and want built-in anti-theft. Otherwise, save $700 with the X7 Gen 2.
