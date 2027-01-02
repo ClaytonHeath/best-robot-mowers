@@ -146,6 +146,94 @@ export function m5LidarComparison(listings: Listing[]): ListingComparison {
 }
 
 /**
+ * Anthbot siblings for the base M5 page. Same 500 m² class first (M5 LiDAR,
+ * then M5 Pro), then the larger RTK M9. Cells are listing fields only. The
+ * build fails if a slug is missing, if a column is no longer Anthbot, or if
+ * the choosing copy drifts from those listings. M9 Pro stays off this table:
+ * it is the LiDAR + RTK variant of the M9 size class already included.
+ */
+export const M5_SLUG = "anthbot-m5";
+
+export const M5_PEER_SLUGS = ["anthbot-m5-lidar", "anthbot-m5-pro", "anthbot-m9"] as const;
+
+function requireM5Column(item: Listing, role: "subject" | "peer"): void {
+  if (item.data.brand !== "Anthbot") {
+    throw new Error(`M5 comparison ${role} ${item.data.slug} is not an Anthbot listing`);
+  }
+  if (role === "subject") {
+    if (item.data.navigation.join(",") !== "rtk,vision") {
+      throw new Error(`M5 comparison subject ${item.data.slug} is not RTK + vision`);
+    }
+    if (item.data.navigation.includes("lidar")) {
+      throw new Error(`M5 comparison subject ${item.data.slug} is a LiDAR listing`);
+    }
+  }
+}
+
+/** Spec table for the base M5 page. Values come from published listing fields. */
+export function m5Comparison(listings: Listing[]): ListingComparison {
+  const bySlug = new Map(listings.map((item) => [item.data.slug, item]));
+  const subject = bySlug.get(M5_SLUG);
+  if (!subject?.body) throw new Error("M5 comparison missing the subject listing body");
+  const lidar = bySlug.get("anthbot-m5-lidar");
+  const pro = bySlug.get("anthbot-m5-pro");
+  const m9 = bySlug.get("anthbot-m9");
+  if (!lidar?.body || !pro?.body || !m9?.body) {
+    throw new Error("M5 comparison missing a published sibling listing");
+  }
+
+  const label = "M5 comparison";
+  if (subject.data.coverageAcres !== 0.12 || subject.data.slopePercent !== 45) {
+    throw new Error(`${label} expected coverage 0.12 and slope 45`);
+  }
+  if (subject.data.cuttingWidthIn !== 7.9 || subject.data.driveType !== undefined) {
+    throw new Error(`${label} expected 7.9 in cut and no driveType`);
+  }
+  if (subject.data.weightLbs !== undefined) {
+    throw new Error(`${label} expected weight to stay unset`);
+  }
+  if (lidar.data.coverageAcres !== 0.12 || lidar.data.navigation.join(",") !== "lidar,vision") {
+    throw new Error(`${label} expected M5 LiDAR at 0.12 acre with LiDAR + vision`);
+  }
+  if (lidar.data.driveType !== "2 rear wheels" || lidar.data.weightLbs !== 22) {
+    throw new Error(`${label} expected M5 LiDAR 2 rear wheels and 22 lb`);
+  }
+  if (pro.data.coverageAcres !== 0.125 || pro.data.navigation.join(",") !== "lidar,rtk,vision") {
+    throw new Error(`${label} expected M5 Pro at 0.125 acre with LiDAR, RTK, and vision`);
+  }
+  if (pro.data.driveType !== undefined || pro.data.weightLbs !== undefined) {
+    throw new Error(`${label} expected M5 Pro drive and weight to stay unset`);
+  }
+  if (m9.data.coverageAcres !== 0.25 || m9.data.navigation.join(",") !== "rtk,vision") {
+    throw new Error(`${label} expected M9 at 0.25 acre with RTK + vision`);
+  }
+  if (m9.data.driveType !== "2 rear wheels" || m9.data.weightLbs !== 22.3) {
+    throw new Error(`${label} expected M9 2 rear wheels and 22.3 lb`);
+  }
+
+  requireText(subject.body, "up to 500 m²", `${label} note`);
+  requireText(subject.body, "0.12 acre", `${label} note`);
+  requireText(subject.body, "M9", `${label} note`);
+  requireText(subject.body, "1000 m²", `${label} note`);
+  requireText(lidar.body, "Same published footprint class as listed base M5", `${label} note`);
+  requireText(lidar.body, "up to 500 m²", `${label} note`);
+  requireText(pro.body, "500 m² (1/8 acre)", `${label} note`);
+  requireText(m9.body, "Recommended Mowing Area of 1000 m² (1/4 Acres)", `${label} note`);
+  requireText(m9.body, "0.25 acre", `${label} note`);
+
+  const coverage = formatAcres(subject.data.coverageAcres);
+  const lidarCoverage = formatAcres(lidar.data.coverageAcres);
+  const proCoverage = formatAcres(pro.data.coverageAcres);
+  const m9Coverage = formatAcres(m9.data.coverageAcres);
+  return buildComparison(listings, M5_SLUG, M5_PEER_SLUGS, "M5", requireM5Column, {
+    heading: "Compared with listed Anthbot M5 siblings and the M9",
+    lead: "The M5 is listed here next to the published M5 LiDAR, M5 Pro, and M9 listings, not every Anthbot model in this directory:",
+    caption: "Listing specs for the M5, the M5 LiDAR, the M5 Pro, and the M9",
+    note: `Coverage in this table is each listing’s coverage figure. For the M5, that figure is ${coverage}, from the published up to 500 m² footprint. The M5 LiDAR listing also records ${lidarCoverage} and the same published footprint class as the listed base M5. The M5 Pro listing records ${proCoverage} for its published 500 m² (1/8 acre) class. The M9 listing records ${m9Coverage} from the Recommended Mowing Area of 1000 m² (1/4 Acres). Drive and weight are not listed on the M5 or M5 Pro listings. The M5 LiDAR and M9 listings record 2 rear wheels. The M5 LiDAR listing records 22 lb; the M9 listing records 22.3 lb.`,
+  });
+}
+
+/**
  * Dreame A3 AWD siblings for the A3 AWD 1000 page, then two close peers
  * already published here: the same 0.25-acre LiDAR cut class, and another
  * 80% AWD LiDAR listing. Cells are listing fields only. The build fails if

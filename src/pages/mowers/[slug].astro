@@ -13,6 +13,7 @@ import {
   genie3000Comparison,
   i110Comparison,
   lymowOnePlus5aComparison,
+  m5Comparison,
   m5LidarComparison,
   x430Comparison,
 } from "../../lib/listingCompare";
@@ -54,12 +55,14 @@ const related = pickRelatedListings(
 );
 const faqs = faqsForListing(listing, published);
 const comparison =
-  d.slug === "anthbot-m5-lidar"
-    ? m5LidarComparison(published)
-    : d.slug === "anthbot-genie-3000"
-      ? genie3000Comparison(published)
-      : d.slug === "dreame-a3-awd-1000"
-        ? a3Awd1000Comparison(published)
+  d.slug === "anthbot-m5"
+    ? m5Comparison(published)
+    : d.slug === "anthbot-m5-lidar"
+      ? m5LidarComparison(published)
+      : d.slug === "anthbot-genie-3000"
+        ? genie3000Comparison(published)
+        : d.slug === "dreame-a3-awd-1000"
+          ? a3Awd1000Comparison(published)
         : d.slug === "dreame-a3-awd-2000"
           ? a3Awd2000Comparison(published)
           : d.slug === "segway-navimow-i110"
