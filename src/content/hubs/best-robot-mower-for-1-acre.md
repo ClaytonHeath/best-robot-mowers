@@ -56,9 +56,9 @@ The cards and the FAQ list every published listing at this coverage. The notes b
 ### [Segway Navimow X390](/mowers/segway-navimow-x390/)
 - **Coverage:** **2.5 acres** recommended
 - **Slope:** 50% work / 25% boundary · **Drive:** Rear-wheel drive · **Nav:** RTK + vision · wire-free
-- **Price:** $4,499 ($4,999 MSRP)
+- **Price:** $1,999 (2 Jan 2027; it was $4,499 on 9 Oct 2026; $4,999 MSRP)
 - **Who it’s for (listing):** Large, relatively open lawns up to 2.5 acres that do not need AWD.
-- **What breaks the deal:** Steep wet hills (RWD); second antenna cost if one base cannot cover; overkill budget if the lawn is a clean 1.0 acre and X430 AWD fits.
+- **What breaks the deal:** Steep wet hills (RWD); second antenna cost if one base cannot cover; fit depends on coverage and drive: the X390 is rear-wheel drive, rated for 2.5 acres and 50% work-area slopes, while the X430 AWD is rated for 1 acre and 84% slopes.
 
 ### [Yarbo Lawn Mower Pro](/mowers/yarbo-lawn-mower-pro/)
 - **Coverage:** **6 acres** max mowing size (also publishes 1.7 acres per day on the listing)

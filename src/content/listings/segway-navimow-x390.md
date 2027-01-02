@@ -4,8 +4,8 @@ brand: Segway Navimow
 slug: segway-navimow-x390
 model: X390
 status: published
-priceUsd: 4499
-priceNote: "Official navimow.com US store price on 9 Oct 2026 (AWST): $4,499 in a guest cart, in stock. The official US spec sheet lists a $4,999 MSRP; this listing previously showed that MSRP, and the store already listed $4,499 on 26 Aug 2026."
+priceUsd: 1999
+priceNote: "Official navimow.com US store price on 2 Jan 2027 (AWST): $1,999.00, no compare-at price. product.js reports price 1999.0 and available=true (09:07 and 09:10 AWST), and a guest cart/add.js accepted variant 43296344047753 (SKU AA.12.03.08.0003) at $1,999.00 USD with no discount (cart 09:07 and 09:10 AWST). The product page (09:08 AWST, HTTP 200) shows $1,999.00 with CompareAtPrice $0.00. It was $4,499 on 9 Oct 2026. The official US spec sheet lists a $4,999 MSRP. Earlier note: Official navimow.com US store price on 9 Oct 2026 (AWST): $4,499 in a guest cart, in stock. The official US spec sheet lists a $4,999 MSRP; this listing previously showed that MSRP, and the store already listed $4,499 on 26 Aug 2026."
 coverageAcres: 2.5
 slopePercent: 50
 navigation:
@@ -18,7 +18,7 @@ cardSummary: "Large-lawn RTK mower for open yards up to 2.5 acres. The catch is 
 affiliateUrl: ""
 officialUrl: https://navimow.com/products/segway-navimow-x390
 image: /mowers/segway-navimow-x390.webp
-updated: 2026-10-09
+updated: 2027-01-02
 cuttingWidthIn: 9.3
 cuttingHeight: 2–4 in, automatic
 noiseDb: 60

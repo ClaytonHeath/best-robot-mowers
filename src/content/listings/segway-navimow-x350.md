@@ -4,8 +4,8 @@ brand: Segway Navimow
 slug: segway-navimow-x350
 model: X350
 status: published
-priceUsd: 2799
-priceNote: "Official Navimow US store (navimow.com) on 18 Oct 2026 (AWST) for Shopify product 7975880392841, variant 43296343949449 (Default Title, the only variant), SKU AA.12.03.06.0001, barcode 860012827527: $2,799.00, no compare-at price. A guest cart/add.js accepted that variant at 2799.0 USD for quantity 1 with no discount, and cart.js returned a total of $2,799.00 USD. product.js reports available=true. The page HTML carries no schema.org Offer. Taxes are excluded; shipping is calculated at checkout."
+priceUsd: 1599
+priceNote: "Official Navimow US store (navimow.com) on 2 Jan 2027 (AWST) for Shopify product 7975880392841, variant 43296343949449 (Default Title, the only variant), SKU AA.12.03.06.0001: $1,599.00, with compare-at also $1,599.00 (no markdown). product.js reports price 1599.0, compare-at 1599.0 and available=true (09:06 and 09:10 AWST), and a guest cart/add.js accepted that variant at $1,599.00 USD with no discount (cart 09:06 and 09:10 AWST). The product page (09:08 AWST, HTTP 200) shows $1,599.00. It was $2,799.00 with no compare-at on 18 Oct 2026. Earlier note: Official Navimow US store (navimow.com) on 18 Oct 2026 (AWST) for Shopify product 7975880392841, variant 43296343949449 (Default Title, the only variant), SKU AA.12.03.06.0001, barcode 860012827527: $2,799.00, no compare-at price. A guest cart/add.js accepted that variant at 2799.0 USD for quantity 1 with no discount, and cart.js returned a total of $2,799.00 USD. product.js reports available=true. The page HTML carries no schema.org Offer. Taxes are excluded; shipping is calculated at checkout."
 coverageAcres: 1.5
 slopePercent: 50
 navigation:
@@ -13,12 +13,12 @@ navigation:
   - vision
 wireFree: true
 whoItsFor: "Lawns of about one to one and a half acres with trees, narrow paths or several zones, where you want RTK plus triple-camera vision and no boundary wire. Antenna-free setup works where Network RTK coverage exists; otherwise the included GNSS antenna needs a sky view. The hard limit: it is rear-wheel drive, rated for 50% inside the work area and 25% at the boundary."
-verdict: "At $2,799, the X350 is Navimow's 1.5-acre X3. It has EFLS 3.0 (RTK + VSLAM + VIO) with three HD cameras and a ToF camera, a 9.33-inch cut, 2–4 in electronic height, a 10 Ah pack rated for about 200 minutes per charge, IP66 and 60 dB(A). The catch: it is rear-wheel drive, rated for 50% inside the work area and 25% at the boundary, and a second antenna for weak-signal yards is sold separately."
+verdict: "At $1,599 (2 Jan 2027; it was $2,799 on 18 Oct 2026), the X350 is Navimow's 1.5-acre X3. It has EFLS 3.0 (RTK + VSLAM + VIO) with three HD cameras and a ToF camera, a 9.33-inch cut, 2–4 in electronic height, a 10 Ah pack rated for about 200 minutes per charge, IP66 and 60 dB(A). The catch: it is rear-wheel drive, rated for 50% inside the work area and 25% at the boundary, and a second antenna for weak-signal yards is sold separately."
 cardSummary: "RTK and triple-camera vision for 1.5 acres and several zones. The catch is rear-wheel drive and a second antenna if one base is not enough."
 affiliateUrl: ""
 officialUrl: https://navimow.com/products/segway-navimow-x350
 image: /mowers/segway-navimow-x350.webp
-updated: 2026-10-18
+updated: 2027-01-02
 cuttingWidthIn: 9.33
 cuttingHeight: "2–4 in"
 noiseDb: 60
@@ -50,7 +50,7 @@ From the **Navimow X3 series user manual** linked from the US product page (Spec
 
 Owners of about **one to one and a half acres** with front and back yards, narrow pathways, or areas under trees, which are the layouts the page names for EFLS 3.0. Setup is wire-free. Where Network RTK covers your postcode, you connect through the app with no local antenna. Elsewhere, you mount the included GNSS antenna where it can see the sky.
 
-Check two things first. The **50%** rating applies inside the work area, and the manual caps the **boundary at 25%**. Also, the mower is **rear-wheel drive**. Skip it if the yard needs AWD traction, if the lawn is an acre or less (the X330 covers that for $500 less), or if it is well over 1.5 acres (the X390 is rated for 2.5).
+Check two things first. The **50%** rating applies inside the work area, and the manual caps the **boundary at 25%**. Also, the mower is **rear-wheel drive**. Skip it if the yard needs AWD traction, if the lawn is an acre or less (the X330 covers that for $300 less; 2 Jan 2027), or if it is well over 1.5 acres (the X390 is rated for 2.5).
 
 ## Standout details
 
@@ -69,13 +69,13 @@ Sources: [official Navimow US product page, X350](https://navimow.com/products/s
 
 ## Honest verdict
 
-At **$2,799**, the X350 covers 1.5 acres with RTK + triple-camera navigation, a **9.33-inch** cut, **IP66** and **60 dB(A)**, with no boundary wire.
+At **$1,599** (2 Jan 2027; it was **$2,799** on 18 Oct 2026), the X350 covers 1.5 acres with RTK + triple-camera navigation, a **9.33-inch** cut, **IP66** and **60 dB(A)**, with no boundary wire.
 
 **How it differs from the listed X330 and X390:**
 
 | | X350 | [X330](/mowers/segway-navimow-x330/) | [X390](/mowers/segway-navimow-x390/) |
 |---|---|---|---|
-| Price | $2,799 | $2,299 ($500 less) | $4,499 ($1,700 more) |
+| Price | $1,599 | $1,299 ($300 less) | $1,999 ($400 more) |
 | Recommended area | 1.5 acres | 1 acre | 2.5 acres |
 | Battery | 10 Ah / 216 Wh | 8 Ah / 173 Wh | 12.8 Ah / 277 Wh |
 | Runtime per charge | about 200 min | about 160 min | about 240 min |
